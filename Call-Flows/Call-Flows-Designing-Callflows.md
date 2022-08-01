@@ -89,7 +89,7 @@ Once control reached the debug node, the call flow is terminated. It is indicate
 
 ## A Fun Experiment
 
-We had provided “|debug|” in the entry-handler. The | sign indicates a pipeline connecting the call flow from one point to another. The label within the pipe is the name of another node, either a user or a system node. If we provide a system node, then the call flow continues execution until we reach a user node so that we can communicate back to the user.
+We had provided &#124;debug&#124; in the entry-handler. The &#124; sign indicates a pipeline connecting the call flow from one point to another. The label within the pipe is the name of another node, either a user or a system node. If we provide a system node, then the call flow continues execution until we reach a user node so that we can communicate back to the user.
 
 **Caution:** If you aren’t careful, you can easily invent cyclic loops and crash the server. The call flow prevents this by allowing a maximum of 20 jumps.
 
