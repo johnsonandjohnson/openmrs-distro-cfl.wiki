@@ -11,7 +11,7 @@ A call flow is modeled as a series of interactions that represent the HTTP reque
 
 Modeling call flows is best demonstrated with a real example.
 
-To open call flows designer, click the “Designer” button on the module panel:
+To open the call flows designer, click the “Designer” button on the module panel.
 
 [[/uploads/cf6.1.png]]
 
@@ -105,7 +105,7 @@ Now that at entry-handler we are aware of the operator, let’s store the operat
 
 [[/uploads/cf6.11.png]]
 
-Click the “Add Interaction” button a couple of times and create the “reenter-operator” node with a field that asks for the operator again: 
+Click the “Add Interaction” button a couple of times and create the “reenter-operator” node with a field that asks for the operator again.
 
 [[/uploads/cf6.12.png]]
 
@@ -114,11 +114,11 @@ The reenter-operator-handler node simply redirects back to entry-handler, which 
 [[/uploads/cf6.13.png]]
 
 The “ask-operands” node with two fields that asks for the first operand.
-Note that the type of the field is listed as number here: 
+Note that the type of the field is listed as number here.
 
 [[/uploads/cf6.14.png]]
 
-And the second operand: 
+And the second operand.
 
 [[/uploads/cf6.15.png]]
 
@@ -126,7 +126,7 @@ The "ask-operands-handler" is where we perform our actual logic.
 
 [[/uploads/cf6.16.png]]
 
-We redirected to an |answer| node from our |ask-operands-handler|. Click on “Add Interaction” again and click on “+ Form” and “+ TTS” to speak out the result to the user. 
+We redirected to an “|answer|“ node from our “|ask-operands-handler|“. Click on “Add Interaction” again and click on “+ Form” and “+ TTS” to speak out the result to the user. 
 
 [[/uploads/cf6.17.png]]
 
