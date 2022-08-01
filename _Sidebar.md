@@ -21,7 +21,7 @@
 * [[Architecture|Call-Flows-Architecture]]
 * [[Interface|Call-Flows-Interface]]
 * [[Providers|Call-Flows-Providers]]
-* [[Designing Call Flows|Call-Flows-Designing-Callflows]]
+* [[Designer|Call-Flows-Designing-Callflows]]
 * [[Renderers|Call-Flows-Renderers]]
 * [[Troubleshooting|Call-Flows-Troubleshooting]]
 * [[FAQ|Call-Flows-FAQ]]
