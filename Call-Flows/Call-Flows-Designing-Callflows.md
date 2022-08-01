@@ -93,7 +93,7 @@ We had provided &#124;debug&#124; in the entry-handler. The &#124; sign indicate
 
 **Caution:** If you aren’t careful, you can easily invent cyclic loops and crash the server. The call flow prevents this by allowing a maximum of 20 jumps.
 
-As a fun experiment, try making the content of entry-handler as |entry-handler| to indicate that it should jump back to itself repeatedly and save the call flow and test it. The "Test Call Flow" should clearly indicate the error.
+As a fun experiment, try making the content of entry-handler as &#124;entry-handler&#124; to indicate that it should jump back to itself repeatedly and save the call flow and test it. The "Test Call Flow" should clearly indicate the error.
 
 [[/uploads/cf6.9.png]]
 
@@ -126,7 +126,7 @@ The "ask-operands-handler" is where we perform our actual logic.
 
 [[/uploads/cf6.16.png]]
 
-We redirected to an “|answer|“ node from our “|ask-operands-handler|“. Click on “Add Interaction” again and click on “+ Form” and “+ TTS” to speak out the result to the user. 
+We redirected to an &#124;answer&#124; node from our &#124;ask-operands-handler&#124;. Click on “Add Interaction” again and click on “+ Form” and “+ TTS” to speak out the result to the user. 
 
 [[/uploads/cf6.17.png]]
 
