@@ -30,6 +30,6 @@ This manual is organized into the following sections.
 	* Multiple Mappings
 	* Import Failure Logging in ETL
 * [[Reference|ETL-Lite-Reference]]
-	* List of variables available in Velocity Templates
-	* List of helpers in $util
+	* List of Variables Available in Velocity Templates
+	* List of Helpers in $util
 	* Event to Invoke ETL Mapping
