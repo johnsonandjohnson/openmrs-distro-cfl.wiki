@@ -127,7 +127,7 @@ We finally see the output of both the extract and the transformation step!
 
 Since we have done just a pass-through of the extracted data, we see that the results of both the extract and the transform steps are the same at this point in time.
 
-## Final transformation
+## Final Transformation
 
 	#set($patient_map = $util.newMap());
 	#foreach( $row in $rows )
