@@ -10,7 +10,7 @@ There are two ways to invoke the ETL process.
 
 ### Event Driven On Demand Execution
 
-Sometimes an application is required to import a single record from an external system on demand in real time. For these cases, the application can send a event using the event relay system with any parameters as required (say a user ID).
+Sometimes an application is required to import a single record from an external system on demand in real time. For these cases, the application can send an event using the event relay system with any parameters as required (say a user ID).
 
 The Extract query can access these parameters as part of it’s provided $params script variable. It then has the flexibility to actual perform two different queries:
 
@@ -38,7 +38,7 @@ For this to be really effective, typically you would need one of two conditions 
 
 The Extract query is intelligent to pick only the new data in the source system depending on say the current time. This is typically done by using a where clause filter in the Extract query.
 
-The Load template is intelligent enough to know when to insert or update data into the system, if a intelligent Extract is not possible.
+The Load template is intelligent enough to know when to insert or update data into the system, if an intelligent Extract is not possible.
 
 ### Multiple mappings
 
@@ -48,9 +48,9 @@ This can be achieved by passing a string of mappings to execute to the OpenMRS e
 
 ### Import Failure Logging in ETL
 
-Sometimes there might be failures during data import from different sources to the OpenMRS. These failures will be logged into the table etl_error_logs along stacktrace of the exception and can be analysed. For this, the parameters sourceKey and sourceValue should be set in the Load template of the mapping. sourceKey would provide the key identifier for a record from the source and sourceValue would be the record value, which would help in identifying the failed records.
+Sometimes there might be failures during data import from different sources to the OpenMRS. These failures will be logged into the table etl_error_logs along stacktrace of the exception and can be analysed. For this, the parameters *sourceKey* and *sourceValue* should be set in the Load template of the mapping. *sourceKey* would provide the key identifier for a record from the source and *sourceValue* would be the record value, which would help in identifying the failed records.
 
-For example, we can set sourceKey and sourceValue as below:
+For example, we can set *sourceKey* and *sourceValue* as below:
 
 	#set ($sourceKey = "PatientId")
 	#set ($sourceValue = $row.patientId)
