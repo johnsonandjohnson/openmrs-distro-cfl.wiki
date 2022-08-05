@@ -1,6 +1,6 @@
 # Reference
 
-## List of variables available in Velocity Templates
+## List of Variables Available in Velocity Templates
 
 | Variable | Stage | Description |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | $outs | TL | Transformation output. Empty array to start with in transformation template |
 | $util | ETL | A wrapper for handy util methods |
 
-## List of helpers in $util
+## List of Helpers in $util
 
 | Name | Description |
 | --- | --- |
@@ -21,7 +21,7 @@
 | $util.getLocale(String language) | Creates a locale object from language and country |
 | $util.today() | Returns the current date |
 
-## Event to invoke ETL mapping
+## Event to Invoke ETL Mapping
 
 Event:
 
