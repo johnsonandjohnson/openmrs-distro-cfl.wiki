@@ -16,7 +16,7 @@
 	* Set up distribution
 	* Run in development mode
 * [Stop the CfL distribution](#stop-the-cfl-distribution)
-* [Backup the distro data](#backup-the-distro-data)
+* [Backup the distribution data](#backup-the-distribution-data)
 * [Update the distribution data](#update-the-distribution-data)
 * [Delete the distribution data](#delete-the-distribution-data)
 * [How to login into server container](#how-to-login-into-server-container)
@@ -64,7 +64,7 @@ CFL is installed as a unit and this is the reason why the Docker tool was chosen
 To perform the installation process you will need the following things:
 
 * Get the docker-compose.yml file (described in the ‘[Docker compose file](#docker-compose-file)’ section)
-* Execute the following command: docker-compose up (described in the ‘Set up distribution’ section).
+* Execute the following command: docker-compose up (described in the ‘[Set up distribution](#set-up-distribution)’ section).
 
 More information about that will be described in the following subsections.
 
@@ -98,7 +98,7 @@ In the CFL distribution files (cfl/ directory) you can find the main docker-comp
 	volumes:
 		web-data:
 		
-The CFL distribution is based on the reference application distribution that’s why the configuration is similar to the configuration of refApp distribution. For distribution was prepared a several docker compose profile which can be used based on preferredconfiguration. Those profile are defined by the following docker-compose files:
+The CFL distribution is based on the reference application distribution. That’s why the configuration is similar to the configuration of refApp distribution. For the distribution several docker compose profiles, which can be used based on preferredconfiguration, are prepared. Those profile are defined by the following docker-compose files:
 
 * Docker-compose.db.yml - used to host the database in a local environment. Note: important if you don’t intend to use external Database
 * Docker-compose.dev.yml  -used to run distribution with development mode. More info: https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module
@@ -108,7 +108,7 @@ The CFL distribution is based on the reference application distribution that’s
 
 ### Docker image file
 
-In the “cfl/web/” directory can be found file used toprepare the CFL web application docker image.
+In the “cfl/web/” directory a file can be found used to prepare the CFL web application docker image.
 
 ### Environment variable - configuration
 
@@ -141,29 +141,29 @@ In order to run distribution with RDS you have to change the following environme
 
 ### Set up distribution
 
-Follow steps below to set up the cfl distribution:
+Follow the steps below to set up the cfl distribution:
 
 1. Go to downloaded CFL distribution directory
 2. Go to cfl directory
 
 		cd cfl/
 	
-3. Make sure that environment variable are set properly (in file “cfl/web/.env”)
+3. Make sure that environment variables are set properly (in file “cfl/web/.env”)
 4. Run the following command:
 
 		docker-compose -f docker-compose.yml -f docker-compose.prod.yml -f docker-compose.module-reload.yml up --build -d
 	
-	**Note:** If you want to use dockerized database then you have to run the appropriate profile and add “*-f docker-compose.db.yml*” 
+	**Note:** If you want to use dockerized database, then you have to run the appropriate profile and add “*-f docker-compose.db.yml*” 
 	
-5. (optional) if you want to show the server logs run the following command:
+5. (optional) if you want to show the server logs, run the following command:
 
 		docker-compose logs -f --tail 100
 	
-6. All required image should be downloaded and build, after that CFL distribution should be accessible under the: http://localhost/openmrs
+6. All required images should be downloaded and build, after that CFL distribution should be accessible under the: http://localhost/openmrs
 
 ### Run in development mode
 
-Follow steps below to set up the cfl distribution:
+Follow the steps below to set up the cfl distribution:
 
 1. Go to downloaded CFL distribution directory
 2. Go to cfl directory
@@ -174,13 +174,13 @@ Follow steps below to set up the cfl distribution:
 
 		docker-compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.db.yml -f docker-compose.module-reload.yml -f docker-compose.dev.yml up --build -d
 	
-4. (optional) if you want to show the server logs run the following command:
+4. (optional) if you want to show the server logs, run the following command:
 
 		docker-compose logs -f --tail 100
 	
-5. All required image should be downloaded and build, after that CFL distribution should be accessible under the: http://localhost:8080/openmrs
+5. All required images should be downloaded and build, after that CFL distribution should be accessible under the: http://localhost:8080/openmrs
 
-**Note:** you can also use a prepared bash script (“runInDevMode.sh” ) in order to run the environment in development mode. Script is located in: “cfl/runInDevMode.sh”.
+**Note:** You can also use a prepared bash script (“runInDevMode.sh” ) in order to run the environment in development mode. Script is located in: “cfl/runInDevMode.sh”.
 
 ## Stop the CfL distribution
 
@@ -188,7 +188,7 @@ Execute the following command to stop the distribution:
 
 	docker-compose stop
 	
-## Backup the distro data
+## Backup the distribution data
 
 The script placed below can be used to create the dump of the database and to copy the OpenMRS configuration files (from .OpenMRS directory). Database user and password can be placed on the top variables. 
 
@@ -228,13 +228,13 @@ In order to update the CFL distribution follow the steps below:
 	
 ## Delete the distribution data
 
-**Note:** following instruction will remove all data related to distribution docker containers including configuration files and database.
+**Note:** Following instruction will remove all data related to distribution docker containers including configuration files and database.
 
 To delete the distribution data execute the following command:
 
 	docker-compose down -v
 
-Because of the CFL distribution copied modules and related OWA apps into ~/.cfl-dev directory that’s why this directory should be removed. The following line can be used:
+Because of the CFL distribution copied modules and related OWA apps into ~/.cfl-dev directory, this directory should be removed. The following line can be used:
 
 	sudo rm -rf ~/.cfl-dev/
 
@@ -252,13 +252,13 @@ where “${container_id_or_name}” needs to be replaced by response from the fi
 
 	docker exec -it bd28d1a0a94d bash
 
-Commands above can be also concatenated:
+Commands above can also be concatenated:
 
 	docker exec -it $(docker ps --filter "name=cfl_web*" -q) bash
 
 ## How to manage the docker containers
 
-More useful information (and command) related to docker can be found on the official documentation: https://docs.docker.com/engine/reference/commandline/docker/
+More useful information (and commands) related to docker can be found in the official documentation: https://docs.docker.com/engine/reference/commandline/docker/
 
 ## Sources
 
