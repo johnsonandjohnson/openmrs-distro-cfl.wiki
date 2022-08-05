@@ -23,7 +23,7 @@
 * [How to manage the docker containers](#how-to-manage-the-docker-containers)
 * [Sources](#sources)
 
-## Description
+## Dscription
 
 The main purpose of this document is to describe the process of installation of the CFL distribution and process of maintaining this distribution.
 
