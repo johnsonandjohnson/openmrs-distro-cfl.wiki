@@ -4,7 +4,7 @@ The renderers section is used to generate one of the various formats required at
 
 The call flows module ships with two sample renderers for Voice XML and CCXML and both are completely customizable using Underscore JS Template Syntax.
 
-To access the "Renderers" page, the admin user should click the “Renderers” button on the "Call flows" page:
+To access the "Renderers" page, the admin user should click the “Renderers” button on the "Call flows" page.
 
 [[/uploads/cf7.1.png]]
 
@@ -26,8 +26,8 @@ A new tab with the renderer will be created.
 
 The renderer template can be thought of as a Javascript function that is supplied with two arguments:
 
-* node - representing the current node to render,
-* flow - representing the current flow the node resides in.
+* node - representing the current node to render
+* flow - representing the current flow the node resides in
 
 The output of the renderer template is executed on the server side for the current node that is being executed and then the string output is sent to the IVR provider’s end.
 
@@ -126,4 +126,4 @@ If the renderer is OFF, automation generation will not happen and the Underscore
 
 **Tip:** Always use the renderer initially, as the modeling information is what enables the Test Call Flow to work. Once the fields are modeled, then the renderer can be safely turned OFF and the content changed as desired. 
 
-**Attention:** Once the renderer is saved, all the call flows should be saved individually 
+**Attention:** Once the renderer is saved, all the call flows should be saved individually.
