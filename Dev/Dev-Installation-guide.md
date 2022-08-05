@@ -59,11 +59,11 @@ To load this image on the target environment the following command will be usefu
 
 ## Install CfL distribution
 
-The CFL is installed as a unit and this is the reason why the Docker tool was chosen. The main goal of this is to minimize the number of required steps that need to be performed to install the CFL distribution.
+CFL is installed as a unit and this is the reason why the Docker tool was chosen. The main goal of this is to minimize the number of required steps that need to be performed to install the CFL distribution.
 
-To perform the installation process you will need to the following things:
+To perform the installation process you will need the following things:
 
-* Get the docker-compose.yml file (described in the ‘Docker compose file’ section)
+* Get the docker-compose.yml file (described in the ‘[Docker compose file](#docker-compose-file)’ section)
 * Execute the following command: docker-compose up (described in the ‘Set up distribution’ section).
 
 More information about that will be described in the following subsections.
