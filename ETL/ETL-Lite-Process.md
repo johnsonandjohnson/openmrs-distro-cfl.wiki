@@ -52,13 +52,13 @@ We’ll now use the ETL-Lite module to setup a mapping to perform this transform
 
 ## Setup
 
-In the Settings tab, click on Add Database and setup the source database to point to our OpenMRS database and click on Save to save the setting. Once saved, ensure that the test connectivity to the source database is successful by clicking on the Test button.
+In the Settings tab, click on "Add Database" and setup the source database to point to our OpenMRS database and click on "Save" to save the setting. Once saved, ensure that the test connectivity to the source database is successful by clicking on the "Test" button.
 
 [[/uploads/etl6.1.png]]
 
 ## Extract
 
-In the Mappings tab, click on Add ETL Mapping to create a new mapping.
+In the Mappings tab, click on "Add ETL Mapping" to create a new mapping.
 
 [[/uploads/etl6.2.png]]
 
@@ -81,9 +81,9 @@ This SQL query chooses only patients with age less than 100 from the patient and
 
 The field Fetch Size is the parameter to retrieve the data in chunks and field Test Results Size is the maximum number of test results to be displayed on the interface. By default they are set with values 1000 and 10 respectively.
 
-Click on Save to save the mapping. The ETL-Lite module should respond with a successful save message.
+Click on "Save" to save the mapping. The ETL-Lite module should respond with a successful save message.
 
-The Test button should now be visible. Since we have only the extract section filled-in, click on the Test button to run only the extraction query. The results should be displayed in-screen.
+The "Test" button should now be visible. Since we only have the extract section filled-in, click on the "Test" button to only run the extraction query. The results should be displayed in-screen.
 
 We are now ready to move to stage II of the ETL process, the Transform of this data.
 
@@ -93,11 +93,11 @@ The Transform section accepts a velocity template. The Transform template provid
 
 	$rows
 	
-The output of the extracted query is available in this variable as a array of maps.
+The output of the extracted query is available in this variable as an array of maps.
 
 	$outs
 	
-This array is initially empty. The output of transformation goes into this variable againas a array of objects
+This array is initially empty. The output of transformation goes into this variable again as an array of objects.
 
 ## The simplest transform
 
@@ -105,7 +105,7 @@ In the same mapping we just created, try making the transform template contain t
 
 	$rows
 	
-Click on Save and click on the Test button. You will notice that there was no additional outputas a result of transformation.
+Click on "Save" and click on the "Test" button. You will notice that there was no additional output as a result of transformation.
 
 Even with the transform template as:
 
@@ -125,7 +125,7 @@ With the following transform template:
 	
 We finally see the output of both the extract and the transformation step!
 
-Since we have done just a pass-through of the extracted data, wesee that the results of both the extract and the transform steps are the same at this point in time.
+Since we have done just a pass-through of the extracted data, we see that the results of both the extract and the transform steps are the same at this point in time.
 
 ## Final transformation
 
@@ -158,7 +158,7 @@ Since we have done just a pass-through of the extracted data, wesee that the res
 	$outs.addAll($patient_map.values());
 	
 This transformation creates a new map, goes through each row of the table input from SQL, and puts it’s values into created mapping.
-We get the transformed output in the application
+We get the transformed output in the application.
 
 [[/uploads/etl6.4.png]]
 
@@ -166,14 +166,14 @@ We get the transformed output in the application
 
 The Load template is also velocity template driven and has access to both the extracted data as $rows as well as the transformed data $outs.
 
-**Note:** Since both the Transform template and the Load template are both velocity templates, it’s possible to completely eliminate the Transform step and perform transformation directly in the Load step, thus making the ETL a two step process. The three seperate steps however provide greater clarity when designing a mapping.
+**Note:** Since both the Transform template and the Load template are both velocity templates, it’s possible to completely eliminate the Transform step and perform transformation directly in the Load step, thus making the ETL a two step process. The three separate steps however provide greater clarity when designing a mapping.
 
 Using any service beans injected in the Settings tab, we can load the transformed data into our system. Services are injected using the following syntax:
 
 	userService:com.janssen.connectforlife.service.UserService,
 	patientService:com.janssen.connectforlife.service.PatientService
 	
-Individual services are seperated using a , and the service variable name for use in the velocity template is seperated from the fully qualified class name using a : colon character.
+Individual services are separated using a , and the service variable name for use in the velocity template is separated from the fully qualified class name using a : colon character.
 
 A hypothetical Load template might however look like this:
 
@@ -189,9 +189,9 @@ This load template loads all records from the transformation to application.
 
 1. **Data fails to import. What can I do to check what went wrong?**
 
-	Sometimes there might be failures during data import to the OpenMRS. These failures will be logged into the table etl_error_logs along stacktrace of the exception and can be analysed. For this, the parameters sourceKey and sourceValue should be set in the Load template of the mapping. sourceKey would provide the key identifier for a record from the source and sourceValue would be the record value, which would help in identifying the failed records.
+	Sometimes there might be failures during data import to the OpenMRS. These failures will be logged into the table etl_error_logs along stacktrace of the exception and can be analysed. For this, the parameters "sourceKey" and "sourceValue" should be set in the Load template of the mapping. "sourceKey" would provide the key identifier for a record from the source and "sourceValue" would be the record value, which would help in identifying the failed records.
 	
-	For example, we can set sourceKey and sourceValue as below:
+	For example, we can set "sourceKey" and "sourceValue" as below:
 
 		#set ($sourceKey = "PatientId")
 		#set ($sourceValue = $row.patientId)
