@@ -15,16 +15,14 @@ This manual is organized into the following sections.
 	* Mappings
 * [[Process|ETL-Lite-Process]]
 	* Requirement
-	* Transformations Identified
 	* Solution
 	* Setup
 	* Extract
 	* Transform
 		* The Simplest Transform
-		* Name Transformation
-		* Other Transformation
-		* Verification
-	* Load 
+		* Final transformation
+	* Load
+	* Troubleshooting
 * [[Advanced ETL|ETL-Lite-Advanced-ETL]]
 	* Velocity Template for Extract
 		* Event Driven On Demand Execution
