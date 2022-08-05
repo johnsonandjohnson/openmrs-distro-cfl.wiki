@@ -13,7 +13,7 @@ In the server nodes of the call flow, the following syntax is used to jump to ot
 
 **Note:** Though white spaces can be liberally used in the jump syntax on either side of the pipe characters, it is recommended to stick to the syntax specified here.
 
-## List of variables available in velicity templates
+## List of variables available in velocity templates
 
 | Variables | Description |
 | --- | --- |
