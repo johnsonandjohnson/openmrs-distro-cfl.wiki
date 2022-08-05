@@ -12,7 +12,7 @@
 	* Docker compose file
 	* Docker image file
 	* Environment variable - configuration
-		* To  run distribution with RDS
+		* To run distribution with RDS
 	* Set up distribution
 	* Run in development mode
 * [Stop the CfL distribution](#stop-the-cfl-distribution)
@@ -33,7 +33,7 @@ Example of dockerized architecture:
 
 [[/uploads/dev1.1.png]]
 
-Docker is a multiplatform tool you should be able to execute this instruction on your operating systems (if you will had the issue with some of docker command please check docker documentation for instance there is information about how to use docker on Windows OS https://docs.docker.com/docker-for-windows/).
+Docker is a multiplatform tool in which you should be able to execute this installation guide on your operating systems (if you have an issue with some of the docker commands please check docker documentation. For instance there is information about how to use docker on Windows OS https://docs.docker.com/docker-for-windows/).
 
 ## Install Docker and Docker Compose
 
@@ -41,7 +41,7 @@ Docker is a multiplatform tool you should be able to execute this instruction on
 
 Installation of Docker looks different according to the operating system. To install Docker choose the platform and follow the instructions placed on the official page: https://docs.docker.com/get-docker/
 
-After installation of Docker we should be able to install docker-compose which also depends on the operating system. The installation process is distributed on the following page: https://docs.docker.com/compose/install/
+After installation of Docker you should be able to install docker-compose which also depends on the operating system. The installation process is distributed on the following page: https://docs.docker.com/compose/install/
 
 ### Running Docker on remote cloud
 
@@ -53,7 +53,7 @@ Instruction how to use Docker on digitalocean can be found here: https://www.dig
 
 If the target environment requires installation offline (missing or unstable internet connection) you can use the Docker Trusted Registry. More information can be found here: https://docs.docker.com/datacenter/dtr/2.0/install/install-dtr-offline/
 
-Additionally, in that case will be required to extract and transfer Docker images using some physical memory like pen drive. To do so first you will need to download all required components on devices with stable internet connection. To extract the Docker images the following command will be useful: https://docs.docker.com/engine/reference/commandline/save/
+Additionally, in that case it will be required to extract and transfer Docker images using some physical memory like pen drive. To do so first you will need to download all required components on devices with stable internet connection. To extract the Docker images the following command will be useful: https://docs.docker.com/engine/reference/commandline/save/
 
 To load this image on the target environment the following command will be useful: https://docs.docker.com/engine/reference/commandline/load/
 
