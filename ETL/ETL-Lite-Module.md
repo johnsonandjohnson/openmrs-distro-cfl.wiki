@@ -4,7 +4,7 @@ The ETL Lite Module is used to extract data from relational databases, transform
 
 This manual is organized into the following sections.
 
-* [[Pre-requisites|ETL-Lite-PreRequisites]]
+* [[Prerequisites|ETL-Lite-PreRequisites]]
 	* Structured Query Language (SQL)
 	* Velocity Templates
 	* Cron Syntax
