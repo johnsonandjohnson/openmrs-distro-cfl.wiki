@@ -189,9 +189,9 @@ This load template loads all records from the transformation to application.
 
 1. **Data fails to import. What can I do to check what went wrong?**
 
-	Sometimes there might be failures during data import to the OpenMRS. These failures will be logged into the table etl_error_logs along stacktrace of the exception and can be analysed. For this, the parameters "sourceKey" and "sourceValue" should be set in the Load template of the mapping. "sourceKey" would provide the key identifier for a record from the source and "sourceValue" would be the record value, which would help in identifying the failed records.
+	Sometimes there might be failures during data import to the OpenMRS. These failures will be logged into the table etl_error_logs along stacktrace of the exception and can be analysed. For this, the parameters *sourceKey* and *sourceValue* should be set in the Load template of the mapping. *sourceKey* would provide the key identifier for a record from the source and *sourceValue* would be the record value, which would help in identifying the failed records.
 	
-	For example, we can set "sourceKey" and "sourceValue" as below:
+	For example, we can set *sourceKey* and *sourceValue* as below:
 
 		#set ($sourceKey = "PatientId")
 		#set ($sourceValue = $row.patientId)
