@@ -43,7 +43,7 @@ The designer has to manually persist using the #set directive in corresponding s
 
 *For example:*
 
-a user node entry plays voice files hello and welcome_test
+A user node entry plays voice files hello and welcome_test
 then in system node entry-handler, designer need to set as
 
 	#set($params.playedMessages = "hello|welcome_test")
@@ -58,7 +58,7 @@ This will be stored in db as
 	
 ## List of static classes available in velocity templates
 
-Some java classes have very useful static methods that cpuld be used to designing callflows. These classes are included in title case and since they start with an upper case character, they generally won’t clash with the variables that you create using the #set directive in your velocity templates. 
+Some java classes have very useful static methods that could be used to designing callflows. These classes are included in title case and since they start with an upper case character, they generally won’t clash with the variables that you create using the #set directive in your velocity templates.
 
 * $String, 
 * $Integer, 
