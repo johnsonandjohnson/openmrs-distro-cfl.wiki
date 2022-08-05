@@ -2,7 +2,7 @@
 
 1. **My Conditionals are not working!**
 
-	Did you forget to convert the params to an appropriate type?
+	Did you convert the params to an appropriate type?
 
 2. **Outbound calls are not working!**
 
@@ -20,6 +20,6 @@
 
 	Inspecting the Call Flow state at different points using a debug node will help in understanding the state of the specific call flow at a point in time. The debug node also works very well with the test runner for quick debugging.
 
-	Once debugged completely and the call flow adjusted, the jump nodes can be reverted. We recommend leaving the debug node as is for future use
+	Once debugged completely and the call flow adjusted, the jump nodes can be reverted. We recommend leaving the debug node as is for future use.
 
 **Note:** In debug nodes, print out the class of variables using $var.class to make sure you are dealing with the right methods!****
