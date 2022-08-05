@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-* [Description](#description)
+* [Description](#dscription)
 * [Install Docker and Docker Compose](#install-docker-and-docker-compose)
 	* Running Docker on local environment
 	* Running Docker on remote cloud
