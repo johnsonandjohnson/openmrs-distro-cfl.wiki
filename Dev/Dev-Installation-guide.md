@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-* [Description](#dscription)
+* [Description](#description)
 * [Install Docker and Docker Compose](#install-docker-and-docker-compose)
 	* Running Docker on local environment
 	* Running Docker on remote cloud
@@ -23,7 +23,7 @@
 * [How to manage the docker containers](#how-to-manage-the-docker-containers)
 * [Sources](#sources)
 
-## Dscription
+## Description
 
 The main purpose of this document is to describe the process of installation of the CFL distribution and process of maintaining this distribution.
 
