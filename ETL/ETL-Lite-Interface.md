@@ -32,7 +32,7 @@ Click on "Add ETL Mapping" to add a new mapping.
 
 [[/uploads/etl5.4.png]]
 
-For more information on how to create mappings, refer the [Process page](#etl-lite-process).
+For more information on how to create mappings, refer the [[Process page|ETL-Lite-Process]].
 
 Mappings can be saved by clicking on the "Save" button. After saving the mapping, you will see a "Test" button to test your mapping right there on the ETL-Lite interface.
 
