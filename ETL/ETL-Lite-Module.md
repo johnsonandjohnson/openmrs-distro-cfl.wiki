@@ -13,7 +13,7 @@ This manual is organized into the following sections.
 * [[Interface|ETL-Lite-Interface]]
 	* Settings
 	* Mappings
-* [[ETL Process|ETL-Lite-Process]]
+* [[Process|ETL-Lite-Process]]
 	* Requirement
 	* Transformations Identified
 	* Solution
