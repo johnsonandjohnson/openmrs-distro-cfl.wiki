@@ -1,14 +1,13 @@
 [Home](./Home)
 
 <details>
-<summary markdown="span">First level collapsible item</summary>
+<summary markdown="span">First level</summary>
 
-**Lorem ipsum dolor sit amet...**
+* [[Configuration|Admin-Config]]
 
-<details>
+<summary markdown="span">Second level </summary>
 
-<summary markdown="span">Second level collapsible item</summary>
-*Sed ut perspiciatis unde omnis iste natus...*
+* [[Configuration|Admin-Config]]
 </details>
 </details>
 
