@@ -2,13 +2,11 @@
 
 <details>
 <summary><b>Level 1</b></summary>
-Item 1<br>
-Item 2
+
 <details>
 <summary><b>Level 2a</b></summary>
 Item 1<br>
 Item 2
-</details>
 <summary><b>Level 2b</b></summary>
 Item 1<br>
 Item 2
