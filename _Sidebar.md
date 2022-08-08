@@ -1,7 +1,7 @@
 [Home](./Home)
 
 <details>
-<summary>*Level 1*</summary>
+<summary><b>Level 1</b></summary>
 Item 1  
 Item 2
 <details>
