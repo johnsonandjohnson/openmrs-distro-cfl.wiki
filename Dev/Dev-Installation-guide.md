@@ -27,7 +27,7 @@
 
 The main purpose of this document is to describe the process of installation of the CFL distribution and process of maintaining this distribution.
 
-The CFL distribution recommended using the docker to host and maintain the distribution. Docker gives the possibility to easily install and maintain the distribution through using the unit of software called a docker container. The whole distribution can be hosted as a unit based on specific docker containers (an example of docker infrastructure can be found on image 1). More information about docker can be found here: https://www.docker.com/resources/what-container
+The CFL distribution recommended using the docker to host and maintain the distribution. Docker gives the possibility to easily install and maintain the distribution through using the unit of software called a docker container. The whole distribution can be hosted as a unit based on specific docker containers (an example of docker infrastructure can be found on image 1). More information about docker can be found here: [[https://www.docker.com/resources/what-container]]
 
 Example of dockerized architecture:
 
