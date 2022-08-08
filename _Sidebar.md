@@ -1,5 +1,7 @@
 [Home](./Home)
 
+**User guide**
+
 <details>
 <summary>Administration</summary>
 
