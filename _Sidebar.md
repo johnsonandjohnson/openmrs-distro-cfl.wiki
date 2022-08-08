@@ -1,16 +1,6 @@
 [Home](./Home)
 
 <details>
-<summary markdown="span">Fl</summary>
-**Lorem1**
-<details>
-<summary markdown="span">Sl</summary>
-*Sed ut*
-</details>
-</details>
-
-
-<details>
 <summary>Administration</summary>
 
 * [[Configuration|Admin-Config]]
