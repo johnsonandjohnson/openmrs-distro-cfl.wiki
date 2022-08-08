@@ -1,5 +1,7 @@
 [Home](./Home)
 
+* [[Configuration|Admin-Config]]
+
 <details>
 <summary>Administration</summary>
 
