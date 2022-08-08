@@ -1,11 +1,11 @@
 [Home](./Home)
 
 <details>
-<summary markdown="span">First level collapsible item</summary>
-**Lorem ipsum dolor sit amet...**
+<summary markdown="span">Fl</summary>
+**Lorem1**
 <details>
-<summary markdown="span">Second level collapsible item</summary>
-*Sed ut perspiciatis unde omnis iste natus...*
+<summary markdown="span">Sl</summary>
+*Sed ut*
 </details>
 </details>
 
