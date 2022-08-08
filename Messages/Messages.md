@@ -5,7 +5,7 @@
 ##### Messages - Application user
 
 * [Introduction](#introduction)
-* [Messages - Patient](#messages-patient)
+* [Messages - Patient](#messages---patient)
 	* Messages types
 * [Messages functionalities - Patient](#messages-functionalities---patient)
 	* Calendar overview - Patient
