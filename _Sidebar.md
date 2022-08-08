@@ -3,13 +3,17 @@
 <details>
 <summary><b>Level 1</b></summary>
 
+* [[Link 1|Admin-Config]]<br>
+
 <details>
 <summary><b>Level 2a</b></summary>
+
 * [[Link 1|Admin-Config]]<br>
 * [[Link 2|Admin-Config]]<br>
 </details>
 <details>
 <summary><b>Level 2b</b></summary>
+
 * [[Link 1|Admin-Config]]<br>
 * [[Link 2|Admin-Config]]<br>
 </details>
