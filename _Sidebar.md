@@ -37,7 +37,7 @@
 <details>
 <summary>ETL Lite</summary>
 
-* [[ETL Lite Module|ETL-Lite-Module]]
+* [[Introduction|ETL-Lite-Module]]
 * [[Prerequisites|ETL-Lite-Prerequisites]]
 * [[Architecture|ETL-Lite-Architecture]]
 * [[Access Rights|ETL-Lite-Access-Rights]]
