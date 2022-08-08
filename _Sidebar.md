@@ -9,7 +9,7 @@
 * [[Managing Apps|Admin-Managing-Apps]]
 * [[Managing Locations|Admin-Managing-Locations]]
 * [[Managing Countries|Admin-Managing-Countries]]
-* [[Metadata Sharing|Admin-Metadata-Sharing]]
+* [[Managing Metadata|Admin-Metadata-Sharing]]
 * [[Managing Notification Templates|Notification-Template]]
 </details>
 
