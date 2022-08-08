@@ -5,11 +5,13 @@
 
 <details>
 <summary><b>Level 2a</b></summary>
-Item 1<br>
-Item 2
+* [[Link 1|Admin-Config]]<br>
+* [[Link 2|Admin-Config]]<br>
+</details>
+<details>
 <summary><b>Level 2b</b></summary>
-Item 1<br>
-Item 2
+* [[Link 1|Admin-Config]]<br>
+* [[Link 2|Admin-Config]]<br>
 </details>
 </details>
 
