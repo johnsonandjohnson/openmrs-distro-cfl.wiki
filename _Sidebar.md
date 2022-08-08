@@ -1,6 +1,17 @@
 [Home](./Home)
 
 <details>
+<summary>*Level 1*</summary>
+Item 1
+Item 2
+<details>
+<summary>*Level 2*</summary>
+Item 1
+Item 2
+</details>
+</details>
+
+<details>
 <summary>Administration</summary>
 
 * [[Configuration|Admin-Config]]
