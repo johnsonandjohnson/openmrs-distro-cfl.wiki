@@ -33,29 +33,29 @@ Example of dockerized architecture:
 
 [[/uploads/dev1.1.png]]
 
-Docker is a multiplatform tool in which you should be able to execute this installation guide on your operating systems (if you have an issue with some of the docker commands please check docker documentation. For instance there is information about how to use docker on Windows OS https://docs.docker.com/docker-for-windows/).
+Docker is a multiplatform tool in which you should be able to execute this installation guide on your operating systems (if you have an issue with some of the docker commands please check docker documentation. For instance there is information about how to use docker on Windows OS [[https://docs.docker.com/docker-for-windows]]).
 
 ## Install Docker and Docker Compose
 
 ### Running Docker on local environment
 
-Installation of Docker looks different according to the operating system. To install Docker choose the platform and follow the instructions placed on the official page: https://docs.docker.com/get-docker/
+Installation of Docker looks different according to the operating system. To install Docker choose the platform and follow the instructions placed on the official page: [[https://docs.docker.com/get-docker]]
 
-After installation of Docker you should be able to install docker-compose which also depends on the operating system. The installation process is distributed on the following page: https://docs.docker.com/compose/install/
+After installation of Docker you should be able to install docker-compose which also depends on the operating system. The installation process is distributed on the following page: [[https://docs.docker.com/compose/install]]
 
 ### Running Docker on remote cloud
 
-Instruction how to install Docker on AWS can be found here: https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html
+Instruction how to install Docker on AWS can be found here: [[https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html]]
 
-Instruction how to use Docker on digitalocean can be found here: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
+Instruction how to use Docker on digitalocean can be found here: [[https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04]]
 
 ### Installation Docker offline
 
-If the target environment requires installation offline (missing or unstable internet connection) you can use the Docker Trusted Registry. More information can be found here: https://docs.docker.com/datacenter/dtr/2.0/install/install-dtr-offline/
+If the target environment requires installation offline (missing or unstable internet connection) you can use the Docker Trusted Registry. More information can be found here: [[https://docs.docker.com/datacenter/dtr/2.0/install/install-dtr-offline]]
 
-Additionally, in that case it will be required to extract and transfer Docker images using some physical memory like pen drive. To do so first you will need to download all required components on devices with stable internet connection. To extract the Docker images the following command will be useful: https://docs.docker.com/engine/reference/commandline/save/
+Additionally, in that case it will be required to extract and transfer Docker images using some physical memory like pen drive. To do so first you will need to download all required components on devices with stable internet connection. To extract the Docker images the following command will be useful: [[https://docs.docker.com/engine/reference/commandline/save]]
 
-To load this image on the target environment the following command will be useful: https://docs.docker.com/engine/reference/commandline/load/
+To load this image on the target environment the following command will be useful: [[https://docs.docker.com/engine/reference/commandline/load]]
 
 ## Install CfL distribution
 
@@ -70,7 +70,7 @@ More information about that will be described in the following subsections.
 
 ## Download the distribution files
 
-The distribution files are available under the following link: https://bitbucket.org/soldevelo/cfl-openmrs/get/dev.zip
+The distribution files are available under the following link: [[https://bitbucket.org/soldevelo/cfl-openmrs/get/dev.zip]]
 
 ### Docker compose file
 
@@ -101,7 +101,7 @@ In the CFL distribution files (cfl/ directory) you can find the main docker-comp
 The CFL distribution is based on the reference application distribution. That’s why the configuration is similar to the configuration of refApp distribution. For the distribution several docker compose profiles, which can be used based on preferredconfiguration, are prepared. Those profile are defined by the following docker-compose files:
 
 * Docker-compose.db.yml - used to host the database in a local environment. Note: important if you don’t intend to use external Database
-* Docker-compose.dev.yml  -used to run distribution with development mode. More info: https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module
+* Docker-compose.dev.yml  -used to run distribution with development mode. More info: [[https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module]]
 * Docker-compose.module-reload.yml - used to reload CFL specific modules
 * Docker-compose.override.yml - default port mapping and mode used during development
 * Docker-compose.prod.yml - port mapping recommended for production mode
@@ -159,7 +159,7 @@ Follow the steps below to set up the cfl distribution:
 
 		docker-compose logs -f --tail 100
 	
-6. All required images should be downloaded and build, after that CFL distribution should be accessible under the: http://localhost/openmrs
+6. All required images should be downloaded and build, after that CFL distribution should be accessible under the: [[http://localhost/openmrs]]
 
 ### Run in development mode
 
@@ -258,14 +258,14 @@ Commands above can also be concatenated:
 
 ## How to manage the docker containers
 
-More useful information (and commands) related to docker can be found in the official documentation: https://docs.docker.com/engine/reference/commandline/docker/
+More useful information (and commands) related to docker can be found in the official documentation: [[https://docs.docker.com/engine/reference/commandline/docker]]
 
 ## Sources
 
-* https://wiki.openmrs.org/display/docs/Installing+OpenMRS
-* https://wiki.openmrs.org/display/docs/Installing+OpenMRS+on+Docker
-* https://www.docker.com/resources/what-container
-* https://docs.docker.com/get-docker/
-* https://docs.docker.com/datacenter/dtr/2.0/install/install-dtr-offline/
-* https://docs.docker.com/engine/reference/commandline/save/
-* https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module
+* [[https://wiki.openmrs.org/display/docs/Installing+OpenMRS]]
+* [[https://wiki.openmrs.org/display/docs/Installing+OpenMRS+on+Docker]]
+* [[https://www.docker.com/resources/what-container]]
+* [[https://docs.docker.com/get-docker]]
+* [[https://docs.docker.com/datacenter/dtr/2.0/install/install-dtr-offline]]
+* [[https://docs.docker.com/engine/reference/commandline/save]]
+* [[https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module]]
