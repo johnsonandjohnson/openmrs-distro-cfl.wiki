@@ -228,8 +228,6 @@
 * [[How to add and configure program widgets|How-add-and-configure-programs-widget]]
 </details>
 
-<details>
-<summary>Developer Guide</summary>
+**Developer Guide**
 
 * [[v Installation Guide|Dev-Installation-Guide]]
-</details>
