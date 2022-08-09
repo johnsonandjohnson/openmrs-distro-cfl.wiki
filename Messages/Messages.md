@@ -3,8 +3,7 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Messages - Patient](#messages---patient)
-	* Messages types
+* [Messages types](#messages---types)
 * [Messages functionalities - Patient](#messages-functionalities---patient)
 	* Calendar overview
 		* Page content
@@ -31,8 +30,6 @@
 		* Step 3 - Manage messages, best contact time
 		* Step 4 - Edit messages
 	* Status and consent
-* [Messages - Caregiver](#messages---caregiver)
-	* Messages types
 * [Messages functionalities - Caregiver](#messages-functionalities---caregiver)
 	* Calendar overview
 		* Page content
