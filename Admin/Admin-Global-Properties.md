@@ -1,8 +1,12 @@
 # Managing Global Properties
 
+## Introduction
+
 OpenMRS allows Users to set global properties (without restarting or recompiling the application), which are configuration variables that the User can set via "System Administration". To access, you need to click on „Manage Global Properties”. For accessing it from Advanced Administration,  click the "Advanced Settings” link in the "Maintenance” section. OpenMRS provides a way to add custom configuration in the form of key-value pairs.
 
 More information about Global Properties in the OpenMRS can be found [here](https://wiki.openmrs.org/pages/viewpage.action?pageId=17268820).
+
+## Managing Global Properties in CfL
 
 * cfl.supportedActorType
 * cfl.supportedActorType.actorPosition
