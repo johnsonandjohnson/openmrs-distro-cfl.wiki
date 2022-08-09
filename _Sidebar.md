@@ -126,21 +126,6 @@ v = reviewed by Geert
 
 [Home](./Home)
 
-**User Guide**
-
-* [[Registration|Registration]]
-* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
-* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
-* [[Messages|Messages]]
-* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
-* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
-* [[Programs|Patient-and-Caregiver-Interface-Programs]]
-* Visits
-    * [[Visits Module|Visits-Module]]
-    * [[Managing Visits|Visits-Manage-Visits]]
-    * [[Visit Notes|Visits-Notes]]
-    * [[Visits Overview|Visits-Visit-Overview]]
-
 **Admin Guide**
 
 <details>
@@ -229,6 +214,21 @@ v = reviewed by Geert
 * [[How to work with CfL concepts|Technical-Manuals-Concepts-for-actor-questions-and-responses]]
 * [[How to add and configure program widgets|How-add-and-configure-programs-widget]]
 </details>
+
+**User Guide**
+
+* [[Registration|Registration]]
+* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
+* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
+* [[Messages|Messages]]
+* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
+* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
+* [[Programs|Patient-and-Caregiver-Interface-Programs]]
+* Visits
+    * [[Visits Module|Visits-Module]]
+    * [[Managing Visits|Visits-Manage-Visits]]
+    * [[Visit Notes|Visits-Notes]]
+    * [[Visits Overview|Visits-Visit-Overview]]
 
 **Developer Guide**
 
