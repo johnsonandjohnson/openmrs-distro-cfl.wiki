@@ -25,17 +25,16 @@
 		* Setting adherence feedback
 		* Setting health tips
 		* Setting visit reminder
-* [Messages functionalities - Patient](#messages-functionalities---patient)
-	* Scheduling messages - step by step
-		* Step 1 - Patient dashboard
-		* Step 2 - Calendar overview
-		* Step 3 - Manage messages, best contact time
-		* Step 4 - Edit messages
-	* Status and consent
+* [Scheduling messages](#scheduling-messages)
+	* Step 1 - Patient dashboard
+	* Step 2 - Calendar overview
+	* Step 3 - Manage messages
+	* Step 4 - Edit messages
+* [Status and consent](#status-and-consent)
 
 ## Introduction
 
-Connect for Life™ allows sending messages to the phones of patients and caregivers. The system administrator defines the type and content of those messages according to the specific needs. The message schedule for each patient and their caregiver(s) is configurable adjustable to the individual treatment plan.
+Connect for Life™ allows sending messages to the phones of patients and caregivers. The system administrator defines the type and content of those messages according to the specific needs. The message schedule for each patient and their caregiver(s) is configurable to the individual treatment plan.
 
 The Messages module is an outreach module. It facilitates staying in touch with patients and encouraging them to take care of themselves throughout the therapy with regularly sent messages like pill reminders, visit reminders or adherence reporting. 
 
@@ -136,7 +135,7 @@ Manage Messages for caregivers provides an overview of the message schedule in t
 
 ##### Best contact time
 
-The user can set the best contact time for the patient or caregivers. A default best contact time is set by the application administrator. 
+The application user can set the best contact time for the patient or caregivers. A default best contact time is set by the application administrator. 
 
 The purpose of best contact time functionality is to establish the exact time of delivering the scheduled messages.
 If both call and SMS are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time.
@@ -162,7 +161,7 @@ The list of available message types is shown on the left pane. Every tab in this
 
 ##### Setting adherence report daily
 
-The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a daily basis. The feedback is delivered either via an IVR call or SMS. Users can check on which days those messages are sent to the patient or caregiver.
+The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a daily basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which days those messages are sent to the patient or caregiver.
 
 The values to be defined are:
 
@@ -179,7 +178,7 @@ Parameters to set:
 
 ##### Setting adherence report weekly
 
-The basic usage of this service is sending a reminder of taking pills and gathering info of regularity of taking prescribed medication on a weekly basis. The feedback is delivered either via an IVR call or SMS. Users can check on which day of the week those messages are sent to the patient or caregivers.
+The basic usage of this service is sending a reminder of taking pills and gathering info of regularity of taking prescribed medication on a weekly basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which day of the week those messages are sent to the patient or caregivers.
 
 The values to be defined are:
 
@@ -269,91 +268,89 @@ Parameters to set:
 
 [[/uploads/mes7.png]]
 
-## Messages functionalities - Patient
+### Scheduling messages
 
-### Scheduling messages - step by step
-
-This section explains in detail how to schedule messages for a Patient for the first time when their message schedule is created. 
+This section explains in detail how to schedule messages for a patient for the first time when their message schedule is created.
 
 [[/uploads/mes8.png]]
 
-#### Step 1 - Patient dashboard
+#### Step 1 - Patient Dashboard
 
 [[/uploads/mes9.png]]
 
 In the Patient Dashboard page, select Messages link in the right General Actions menu. The link navigates to the Calendar Overview page.
 
-#### Step 2 - Calendar overview
+#### Step 2 - Calendar Overview
 
 [[/uploads/mes10.png]]
 
-In the Calendar Overview page, click the Manage Message button. The button navigates to the Manage Messages page.
+In the Calendar Overview page, click the Manage Messages button. The button navigates to the Manage Messages page.
 
-#### Step 3 - Manage messages, best contact time
+#### Step 3 - Manage Messages
 
 [[/uploads/mes11.png]]
 
-On the manage messages page, the Best Contact Time is chosen from the time picker (1.). It is important to click the “Save” button (2.) before changing the page to save the chosen contact time.
+On the Manage Messages page, the Best Contact Time is chosen from the time picker (1.). It is important to click the “Save” button (2.) before changing the page to save the chosen contact time.
 
 The default settings of the implementation are shown as long as no specific patient schedule is saved. 
 
-**Note:** No messages are sent until a Patient’s schedule is saved. The application users can decide to just save the default settings for this patient. Or, if the patient requires a different schedule for a specific message type, theapplication users can click the pen icon on the right to edit the settings. 
+**Note:** No messages are sent until a patient’s schedule is saved. The application user can decide to just save the default settings for this patient. Or, if the patient requires a different schedule for a specific message type, The application Application users can click the pen icon on the right to edit the settings. 
 
-Pen icons navigate to the messages settings (3.). Icons are placed accordingly, so to set adherence report weekly the user should click the pen icon in the adherence report weekly row.
+Pen icons navigate to the messages settings (3.). Icons are placed accordingly, so to set adherence report weekly The application user should click the pen icon in the adherence report weekly row.
 
-#### Step 4 - Edit messages
+#### Step 4 - Edit Messages
 
 [[/uploads/mes12.png]]
 
-From this page, the user can set desired settings for the chosen message type.
+From this page, The application user can set desired settings for the chosen message type.
 
-To navigate between message types, the panel on the left (1.) or the “Next” button (2.) can be used. “Save” button (2.)saves settings from all of the messages types and navigates the user to the Calendar Overview, where all of the set services are displayed. 
+To navigate between message types, the panel on the left (1.) or the “Next” button (2.) can be used. “Save” button (2.) saves settings from all of the messages types and navigates The application user to the Calendar Overview, where all of the set services are displayed. 
 
-**Note:** It’s not possible to save settings if at least one of the services is marked with a red indicator –it means that required fields are missing and need to be completed.
+**Note:** It’s not possible to save settings if at least one of the services is marked with a red indicator. This means that required fields are missing and need to be completed.
 
-The “Cancel” button(3.) doesn't save the settings and navigates the user to the Manage Messages page.
+The “Cancel” button (3.) doesn't save the settings and navigates The application user to the Manage Messages page.
 
 *Example:*
 
-A doctor wants to set a Health tip message for a Patient and the Adherence report weekly message for their Caregiver. A Health tipfor the Patient should be sent from Monday to Thursday via call at 7 pm. The Adherence report weekly for the Caregiver should be sent every Friday via IVR call at 8:30 am.
+A doctor wants to set a Health Tip message for a patient and the Adherence Report Weekly message for their caregiver. A Health tip for the patient should be sent from Monday to Thursday via call at 7 pm. The Adherence Report Weekly for the caregiver should be sent every Friday via IVR call at 8:30 am.
 
 Steps to achieve this:
 
 1. Open the Patient Dashboard.
 2. Click the “Messages” link in the General Actions menu on the right side of the Patient Dashboard.
 3. On the Calendar Overview page click the “Manage Messages” button.
-4. Choose 19:00 as the Best Contact Time for the patient. 
-5. Choose 8:30 as the Best Contact Time for the Caregiver. 
+4. Choose 19:00 as the Best Contact Time for the patient.
+5. Choose 8:30 as the Best Contact Time for the caregiver.
 6. Click the “Save” button.
 7. Click the pen icon in the row where the Health tip data are displayed.
-8. Fill out the form for a Health tip for the Patient as follows:
-	* Select  “Call” as the service type.
+8. Fill out the form for a Health tip for the patient as follows:
+	* Select “Call” as the service type.
 	* Select the Frequency of delivering messages to “Daily”.
-	* Select “Monday”, “Tuesday”, “Wednesday”, “Thursday” as the week days of delivering a message.
+	* Select “Monday”, “Tuesday”, “Wednesday”, “Thursday” as the weekdays of delivering a message.
 	* Select a Start date from the date picker.
 	* Select the categories of Health tips to be delivered from the dropdown.
 	* Select the End date from the date picker.
-9. For the Caregiver select “Deactivate service” in the Service type section of Health tip message type.
-10. Click the Adherence report daily section in the left menu panel of the Edit Messages page.
-11. For the Patient select “Deactivate service” in the Service type section of the Adherence report weekly message type.
-12. Fill out the form for the Adherence report weekly for the Caregiver as follows:
+9. For the caregiver select “Deactivate service” in the Service type section of Health tip message type.
+10. Click the Adherence Report Daily section in the left menu panel of the Edit Messages page.
+11. For the patient select “Deactivate service” in the Service type section of the Adherence Report Weekly message type.
+12. Fill out the form for the Adherence Report Weekly for the caregiver as follows:
 	* Select “Call” as the service type.
-	* Select “Friday” as the week day of delivering a message.
+	* Select “Friday” as the weekday of delivering a message.
 	* Select a Start date from the date picker.
 	* Select an End date from the date picker.
-13. Go through the rest of the message types and check the “Deactivate” radio button for the Patient and caregiver for each one of them.
+13. Go through the rest of the message types and check the “Deactivate” radio button for the patient and caregiver for each one of them.
 14. Click on the “Save” button to save all the changes. 
 
 This will result in the services being configured for the patient & caregiver pair and will now start running.
 
 ### Status and consent
 
-To make sure that messages are received by the person, the status of this person should be “Activated”. The status is shown in the header. If the person’s status is “No consent” or “Deactivated” messages will be scheduled, but not sent.
+To make sure that messages are received by the person, the status of this person should be “Activated”. The status is shown in the header. If the person’s status is “No consent” or “Deactivated”, messages will be scheduled, but not sent.
 
-The concept of consent is implemented so that neither Patients nor Caregivers receive unwanted messages. The requirement of obtaining consent before sending messages can be enabled or disabled by the Application administrator. Newly registered Patients or Caregivers have a “No consent” status set by default. 
+The concept of consent is implemented so that neither patients nor caregivers receive unwanted messages. The requirement of obtaining consent before sending messages can be enabled or disabled by the application administrator. Newly registered patients or caregivers have a “No consent” status set by default. 
 
-To obtain consent, a doctor initiates a phone call by clicking “Initiate call” in the general actions panel. The call is initiated immediately and allows theperson to provide (or deny) consent to receive messages. 
+To obtain consent, a doctor initiates a phone call by clicking “Initiate call” in the general actions panel. The call is initiated immediately and allows the person to provide (or deny) consent to receive messages. 
 
 In case of providing consent, the person’s status changes to “Activated”. In the other case, the status remains “No consent”.
 
-If the Application administrator disables the consent feature, the doctor changes manually the Patient’s or Caregiver’s status from “Deactivated” to “Active” with no additional confirmation required from them.
+If the application administrator disables the consent feature, the doctor changes manually the patient’s or caregiver’s status from “Deactivated” to “Active” with no additional confirmation required from them.
