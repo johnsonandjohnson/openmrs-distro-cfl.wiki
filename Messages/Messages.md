@@ -3,15 +3,17 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Messages types](#messages---types)
+* [Messages types](#messages-types)
+* [Calendar overview](#calendar-overview)
+	* Patients
+	* Caregivers
+	* Page content
+		* Calendar settings
+		* Displayed messages
+		* Filtering
+		* Tabs
+		* Action buttons
 * [Messages functionalities - Patient](#messages-functionalities---patient)
-	* Calendar overview
-		* Page content
-			* Calendar settings
-			* Displayed messages
-			* Filtering
-			* Tabs
-			* Action buttons
 	* Manage messages
 		* Page content
 			* Best contact time
@@ -31,13 +33,6 @@
 		* Step 4 - Edit messages
 	* Status and consent
 * [Messages functionalities - Caregiver](#messages-functionalities---caregiver)
-	* Calendar overview
-		* Page content
-			* Calendar settings
-			* Displayed messages
-			* Filtering
-			* Tabs
-			* Action buttons
 	* Manage messages
 		* Page content
 			* Best contact time
