@@ -125,15 +125,15 @@
 [Home](./Home)
 
 **User Guide**
-
-> [[Registration|Registration]]
-> [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
-> [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
-> [[Messages|Messages]]
-> [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
-> [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
-> [[Programs|Patient-and-Caregiver-Interface-Programs]]
-> Visits
+ac
+* [[Registration|Registration]]
+* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
+* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
+* [[Messages|Messages]]
+* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
+* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
+* [[Programs|Patient-and-Caregiver-Interface-Programs]]
+* Visits
     * [[Visits Module|Visits-Module]]
     * [[Managing Visits|Visits-Manage-Visits]]
     * [[Visit Notes|Visits-Notes]]
