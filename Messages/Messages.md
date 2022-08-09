@@ -85,7 +85,7 @@ The above parameters are manually adjustable for every particular patient’s/ca
 
 This Calendar Overview screen displays all the scheduled messages regarding a selected Patient. The first tab of the Calendar, which is selected by default, shows all the messages sent directlyto the Patient. If the Patient has Caregivers, their message schedules regarding this Patient are placed in the following tabs of the Calendar. 
 
-[[/uploads/mes1.png]]
+[[/uploads/COP.png]]
 
 #### Page content
 
@@ -357,7 +357,7 @@ If the Application administrator disables the consent feature, the doctor change
 
 The Caregiver’s Calendar Overview screen displays all the scheduled messages that a Caregiver receives about each of their Patient. The message schedule for each Patient is stored in a separate tab visible on the Calendar Overview screen. A Caregiver can have multiple Patients assigned.
 
-[[/uploads/mes13.png]]
+[[/uploads/COC.png]]
 
 #### Page content
 
