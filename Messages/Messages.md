@@ -2,20 +2,18 @@
 
 ## Table of contents
 
-##### Messages - Application user
-
 * [Introduction](#introduction)
 * [Messages - Patient](#messages---patient)
 	* Messages types
 * [Messages functionalities - Patient](#messages-functionalities---patient)
-	* Calendar overview - Patient
+	* Calendar overview
 		* Page content
 			* Calendar settings
 			* Displayed messages
 			* Filtering
 			* Tabs
 			* Action buttons
-	* Manage messages - Patient
+	* Manage messages
 		* Page content
 			* Best contact time
 			* Time zone
@@ -36,57 +34,53 @@
 * [Messages - Caregiver](#messages---caregiver)
 	* Messages types
 * [Messages functionalities - Caregiver](#messages-functionalities---caregiver)
-	* Calendar overview - Caregiver
+	* Calendar overview
 		* Page content
 			* Calendar settings
 			* Displayed messages
 			* Filtering
 			* Tabs
 			* Action buttons
-	* Manage messages - Caregiver
+	* Manage messages
 		* Page content
 			* Best contact time
 			* Time zone
 		* Edit messages
-		
-# Messages - Application user
 
 ## Introduction
 
-Connect for Life allows sending messages to the phones of patients and caregivers. The system administrator defines the type and content of those messages according to the specific needs. The message schedule for each patient and their caregiver is configurable adjustable to the individual treatment plan.
+Connect for Life™ allows sending messages to the phones of patients and caregivers. The system administrator defines the type and content of those messages according to the specific needs. The message schedule for each patient and their caregiver(s) is configurable adjustable to the individual treatment plan.
 
-The Messages module is an outreach module. It facilitates staying in touch with patients and encouraging them to take care of themselves throughout the therapy with regularly sent messages like pill reminders, visit reminders, or adherence reporting. 
+The Messages module is an outreach module. It facilitates staying in touch with patients and encouraging them to take care of themselves throughout the therapy with regularly sent messages like pill reminders, visit reminders or adherence reporting. 
 
-All of the message types can be scheduled for patients and their caregivers (or other related persons), both as interactive voice response calls (IVR) or SMS messages. When and how the messages types are sent is defined in a call flow. The Messages module interacts with the Callflow module in order to achieve that.
+All of the message types can be scheduled for patients and their caregiver(s) (or other related persons), both as interactive voice response calls (IVR) or SMS messages. When and how the messages types are sent is defined in a call flow. The Messages module interacts with the Call flow module in order to achieve that.
 
-## Messages - Patient
+## Message types
 
-### Message types
+Each patient/caregiver who is registered in the system can receive a set of configured messages of different types and content. Connect for Life™ allows both: using pre-configured messages already implemented in the application and creating new message types when required. 
+The Connect for Life™ distribution comes with the following pre-configured messages types:
 
-Each patient who is registered in the system can receive a set of configured messages of different types and content. Connect for Life allows both: using pre-configured messages already implemented in the application and creating new message types when required. 
+* **Adherence report daily** - checks on a daily basis with the patient/caregiver whether the patient has taken the prescribed medication and reminds the patient about doing so.
+* **Adherence report weekly** - checks on a weekly basis with the patient/caregiver whether the patient has taken the prescribed medication and reminds the patient about doing so.
+* **Adherence feedback** - informs the patient/caregiver about the patient’s compliance with their medication schedule based on the answers provided to the adherence report daily and weekly.
+* **Visit Reminders** - informs the patient/caregiver about an upcoming visit scheduled in the medical facility. The message reminds about the date, the time and the location of the appointment.
+* **Health Tips** - empowers patients/caregivers, motivates them while on treatment and helps them to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance and healthy eating.
 
-The Connect for Life distribution comes with predefined messages types:
+The list of message types shown in the implementation can be reduced or extended by the system administrator.
 
-- **Adherence report daily** - its purpose is to daily check with the patient whether they have taken the prescribed medication and to remind them about doing so.
-- **Adherence report weekly** - its purpose is to weekly check with the patient whether they have taken the prescribed medication and to remind them about doing so
-- **Adherence feedback** - informs about the Patient’s compliance with their medication schedule based on the answers provided to the adherence daily and adherence weekly reports.
-- **Visit Reminders** - informs about an upcoming visit scheduled for the Patient in the medical facility. The message reminds a Patient about the date, the time, and the location of the appointment.
-- **Health Tips** - empower Patients, motivate them while on treatment, and help them to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance, and healthy eating. The list of message types shown in implementation can be reduced or extended by the system administrator.
+For every particular patient/caregiver, there is a possibility to modify the following parameters of received messages:
 
-For every particular patient, there is a possibility to modify the following parameters of received messages:
+* **Service type** - allows selecting whether the given message type is delivered via IVR call or SMS or wether the given message type is deactivated.
+* **Frequency of the message** - allows setting how frequently the given message type is delivered, for example daily, weekly or monthly. Messages scheduled on a monthly basis are scheduled for the first chosen weekday of the month.
+* **Weekday of delivering a message** - allows selecting on which days in the week the given message type will be sent. Days can be checked and unchecked.
+* **Start of messages** - allows picking the initial date for sending the given message type. The default setting is Today.
+* **End of messages** - allows defining when the given message type is no longer sent. The messages can stop after a fixed number of times, on a certain date or can have ‘no end date’.
+* **Health tips categories** - allows selecting topics for health tips that should be sent. This parameter is specific for health tips message type.
 
-- **Service type** - allows selecting whether the message is delivered via IVR call or SMS. 
-**Note:** To deactivate the given message type for a selected patient completely, please select the “Deactivate service” option here.
-- **Frequency of the message** - allows setting how frequently the given message type is delivered, for example daily, weekly, or monthly. Messages scheduled on a monthly basis are scheduled for the first chosen weekday of the month.
-- **Week day of delivering a message** - allows selecting on which days in the week a given message type will be sent to the Patient. Days can be checked and unchecked. 
-- **Start of messages** - allows picking the initial date for sending a given message type for a Patient. The default setting is Today. 
-**Note:** To start sending messages to Patients, please also make sure that their status in the system is set to “Active”. 
-- **End of messages** - allows defining when the given message type is no longer sent to the Patient. The messages can stop after a fixed number of times or on a certain date or can have ‘no end date’.
-- **Health tips categories** - it is the parameter specific for health tips message type. It allows selecting topics for health tips sent to the Patient.
+The above parameters are manually adjustable for every particular patient’s/caregiver's messages if needed. To make the process of creating a message schedule faster, Connect for Life™ offers an option to use a default message schedule, which can be defined by the system administrator. The default message schedule allows applying the same message settings to all the patients/caregivers registered in the system at once.
 
-The above parameters are adjustable manually for every particular patient’s messages if needed. To make the process of creating a message schedule for a patient faster, Connect for Life offers an option to use a default message schedule, which can be defined by the system admin. The default message schedule allows applying the same message settings to all the Patients registered in the system at once. 
-
-**Note:** If the Caregiver is enabled for a Patient, the same settings need to be configured for each Caregiver of the Patient.
+**Note:** To start sending messages to patients/caregivers, please also make sure that their status in the system is set to “Active”.
+**Note:** If the patient has more than one caregiver, the appropriate message settings should be configured for each of them.
 
 ## Messages functionalities - Patient
 
@@ -359,34 +353,6 @@ To obtain consent, a doctor initiates a phone call by clicking “Initiate call�
 In case of providing consent, the person’s status changes to “Activated”. In the other case, the status remains “No consent”.
 
 If the Application administrator disables the consent feature, the doctor changes manually the Patient’s or Caregiver’s status from “Deactivated” to “Active” with no additional confirmation required from them.
-
-## Messages - Caregiver
-
-### Message types
-Each Caregiver who is registered in the system can receive a set of configured messages of different types and content. Connect for Life allows both: using pre-configured messages already implemented in the application and creating new message types when required. 
-
-The Connect for Life distribution comes with predefined messages types:
-
-* **Adherence report daily** - its purpose is to daily check with the Caregiver whether they have taken the prescribed medication and to remind them about doing so.
-* **Adherence report weekly** - its purpose is to weekly check with the Caregiver whether they have taken the prescribed medication and to remind them about doing so
-* **Adherence feedback** - informs about the Caregiver’s compliance with their medication schedule based on the answers provided to the adherence daily and adherence weekly reports.
-* **Visit Reminders** - informs about an upcoming visit scheduled for the Caregiver in the medical facility. The message reminds a Caregiver about the date, the time, and the location of the appointment.
-* **Health Tips** - empower Caregivers, motivate them while on treatment, and help them to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance, and healthy eating. The list of message types shown in implementation can be reduced or extended by the system administrator.
-
-For every particular Caregiver, there is a possibility to modify the following parameters of received messages:
-
-* **Service type** - allows selecting whether the message is delivered via IVR call or SMS. 
-**Note:** To deactivate the given message type for a selected Caregiver completely, please select the “Deactivate service” option here.
-* **Frequency of the message** - allows setting how frequently the given message type is delivered, for example daily, weekly, or monthly. Messages scheduled on a monthly basis are scheduled for the first chosen weekday of the month.
-* **Week day of delivering a message** - allows selecting on which days in the week a given message type will be sent to the Caregiver. Days can be checked and unchecked. 
-* **Start of messages** - allows picking the initial date for sending a given message type for a Caregiver. The default setting is Today. 
-**Note:** To start sending messages to Caregivers, please also make sure that their status in the system is set to “Active”. 
-* **End of messages** - allows defining when the given message type is no longer sent to the Caregiver. The messages can stop after a fixed number of times or on a certain date or can have ‘no end date’.
-* **Health tips categories** - it is the parameter specific for health tips message type. It allows selecting topics for health tips sent to the Caregiver.
-
-The above parameters are adjustable manually for every particular Caregiver’s messages if needed. To make the process of creating a message schedule for a Caregiver faster, Connect for Life offers an option to use a default message schedule, which can be defined by the system administrator. The default message schedule allows applying the same message settings to all the Caregivers registered in the system at once. 
-
-**Note:** If the Patient has more than one Caregiver, the appropriate message settings should be configured for each of them. 
 
 ## Messages functionalities - Caregiver
 
