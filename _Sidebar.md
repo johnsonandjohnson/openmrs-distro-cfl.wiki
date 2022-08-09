@@ -144,7 +144,6 @@
 <details>
 <summary>Messages</summary>
 
-* [[Registration|Registration-Administration]]
 * [[Messages|Messages-Administration]]
 * [[Ad Hoc Messages|Ad-Hoc-Messages]]
 * [[Responsive Messaging|Messages-Responsive-Messaging]]
@@ -206,6 +205,7 @@
 <summary>General Administration</summary>
 
 * [[v Configuration|Admin-Config]]
+* [[Managing Registration|Registration-Administration]]
 * [[v Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[v Managing Global Properties|Admin-Global-Properties]]
 * [[v Managing Relationships|Admin-Relationships]]
