@@ -14,6 +14,8 @@
 		* Tabs
 		* Action buttons
 * [Manage messages](#manage-messages)
+	* Patient
+	* Caregiver
 	* Page content
 		* Best contact time
 		* Time zone
@@ -119,28 +121,28 @@ There might be more than one tab available:
 
 * Manage messages button navigates to the screen where the message schedule can be altered.
 
-### Manage messages
+## Manage messages
 
-#### Patient
+### Patient
 
 Manage Messages for patients provides an overview of the message schedule in the form of a table. The table depicts the patient and, if added, their caregivers. On this page, it is possible to edit the message schedules for patient and caregivers.
 
-#### Caregiver
+### Caregiver
 
 Manage Messages for caregivers provides an overview of the message schedule in the form of a table. The table depicts all the caregiver’s patients. On this page, it is only possible to edit a caregiver’s Best Contact Time. The caregiver’s message schedule for each patient can’t be edited on this page, because the message schedule for both patient and their caregiver(s) should be set and edited in the **patient’s Manage Messages** page.
 
-#### Page content
+### Page content
 
 [[/uploads/mes1.1.png]]
 
-##### Best contact time
+#### Best contact time
 
 The application user can set the best contact time for the patient or caregivers. A default best contact time is set by the application administrator. 
 
 The purpose of best contact time functionality is to establish the exact time of delivering the scheduled messages.
 If both call and SMS are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time.
 
-##### Time zone
+#### Time zone
 
 The Time zone is depicted in a 24-hour format and is customizable for the application administrator. This best contact time is displayed below the header on the Calendar Overview page, Manage messages page, and Messages settings page.
 
@@ -148,18 +150,18 @@ The message schedule as well as the best contact time are always displayed in th
 
 [[/uploads/mes2.png]]
 
-#### Edit messages
+### Edit messages
 
-##### Page content
+#### Page content
 
 It is not possible to edit caregiver’s message schedule in caregiver’s Manage Messages. The messages for the caregiver regarding a particular patient should be edited in the patient’s Manage Messages screen.
 The Edit Messages page contains information about each patient’s or caregiver's message schedule. Every message type needs to have its parameters set appropriately to initiate the process of delivering the message. If the fields like servicetype, frequency, start or end date, etc. are not filled, the message won’t be scheduled nor sent. The start date of messages setting is set to the patient’s registration day by default. The default values for the other parameters are set by the application administrator.
 
-##### Setting available message types
+#### Setting available message types
 
 The list of available message types is shown on the left pane. Every tab in this pane allows configuring the settings for the patient or caregiver. The application administrator can define default values for the settings of every message type.
 
-##### Setting adherence report daily
+#### Setting adherence report daily
 
 The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a daily basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which days those messages are sent to the patient or caregiver.
 
@@ -176,7 +178,7 @@ Parameters to set:
 
 [[/uploads/mes3.png]]
 
-##### Setting adherence report weekly
+#### Setting adherence report weekly
 
 The basic usage of this service is sending a reminder of taking pills and gathering info of regularity of taking prescribed medication on a weekly basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which day of the week those messages are sent to the patient or caregivers.
 
@@ -195,7 +197,7 @@ Parameters to set:
 
 [[/uploads/mes4.png]]
 
-##### Setting adherence feedback
+#### Setting adherence feedback
 
 The basic usage of this service is to give feedback to patients/caregivers about the compliance of the patient with the medication schedule based on the adherence they have reported. A motivational message can be added to the feedback. For instance: the ‘Adherence Report Daily’ is activated for a patient. The patient receives a call every day and reports every time they have taken the medication. At the end of the week, the adherence feedback message will tell the patient, their adherence is 100% and they are doing fantastic.
 
@@ -235,7 +237,7 @@ Parameters to set:
 
 [[/uploads/mes5.png]]
 
-##### Setting health tips
+#### Setting health tips
 
 Health tip messages empower patients or caregivers, motivate them while on treatment, and help to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance and healthy eating. This message type contains useful hints on health-related topics organized into categories. Each health tip provides a patient/caregiver with one piece of advice. Every patient/caregiver can receive a personalized set of health tips from selected categories.
 
@@ -256,7 +258,7 @@ Parameters to set:
 
 [[/uploads/mes6.png]]
 
-##### Setting visit reminder
+#### Setting visit reminder
 
 A patient/caregiver can receive a message whenever they have an upcoming visit scheduled in the medical facility. 
 
@@ -268,25 +270,25 @@ Parameters to set:
 
 [[/uploads/mes7.png]]
 
-### Scheduling messages
+## Scheduling messages
 
 This section explains in detail how to schedule messages for a patient for the first time when their message schedule is created.
 
 [[/uploads/mes8.png]]
 
-#### Step 1 - Patient Dashboard
+### Step 1 - Patient Dashboard
 
 [[/uploads/mes9.png]]
 
 In the Patient Dashboard page, select Messages link in the right General Actions menu. The link navigates to the Calendar Overview page.
 
-#### Step 2 - Calendar Overview
+### Step 2 - Calendar Overview
 
 [[/uploads/mes10.png]]
 
 In the Calendar Overview page, click the Manage Messages button. The button navigates to the Manage Messages page.
 
-#### Step 3 - Manage Messages
+### Step 3 - Manage Messages
 
 [[/uploads/mes11.png]]
 
@@ -298,7 +300,7 @@ The default settings of the implementation are shown as long as no specific pati
 
 Pen icons navigate to the messages settings (3.). Icons are placed accordingly, so to set adherence report weekly The application user should click the pen icon in the adherence report weekly row.
 
-#### Step 4 - Edit Messages
+### Step 4 - Edit Messages
 
 [[/uploads/mes12.png]]
 
@@ -343,7 +345,7 @@ Steps to achieve this:
 
 This will result in the services being configured for the patient & caregiver pair and will now start running.
 
-### Status and consent
+## Status and consent
 
 To make sure that messages are received by the person, the status of this person should be “Activated”. The status is shown in the header. If the person’s status is “No consent” or “Deactivated”, messages will be scheduled, but not sent.
 
