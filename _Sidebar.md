@@ -139,15 +139,6 @@
     * [[Visit Notes|Visits-Notes]]
     * [[Visits Overview|Visits-Visit-Overview]]
 
-<details>
-<summary>Visits</summary>
-
-* [[Visits Module|Visits-Module]]
-* [[Managing Visits|Visits-Manage-Visits]]
-* [[Visit Notes|Visits-Notes]]
-* [[Visits Overview|Visits-Visit-Overview]]
-</details>
-
 **Admin Guide**
 
 <details>
