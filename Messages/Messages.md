@@ -17,7 +17,7 @@
 			* Action buttons
 	* Manage messages - Patient
 		* Page content
-			* Best contant time
+			* Best contact time
 			* Time zone
 		* Edit messages
 			* Page content
