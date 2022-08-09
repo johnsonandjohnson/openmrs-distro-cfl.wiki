@@ -1,6 +1,6 @@
 # Managing Countries
 
-## Managing countries
+## Introduction
 
 To go to the manage countries, navigate to "System Administration", then to "Advanced Administration". Under "CFL Module", you find the manage countries page.
 
