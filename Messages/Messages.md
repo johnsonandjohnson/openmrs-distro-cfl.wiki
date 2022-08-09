@@ -79,47 +79,59 @@ The above parameters are manually adjustable for every particular patient’s/ca
 **Note:** To start sending messages to patients/caregivers, please also make sure that their status in the system is set to “Active”.
 **Note:** If the patient has more than one caregiver, the appropriate message settings should be configured for each of them.
 
-## Messages functionalities - Patient
+## Calendar overview
 
-### Calendar overview - Patient
+### Patient
 
-This Calendar Overview screen displays all the scheduled messages regarding a selected Patient. The first tab of the Calendar, which is selected by default, shows all the messages sent directlyto the Patient. If the Patient has Caregivers, their message schedules regarding this Patient are placed in the following tabs of the Calendar. 
+The patient's Calendar Overview screen displays all the scheduled messages that a patient receives. The first tab of the calendar, which is selected by default, shows all the messages sent directly to the patient. If the patient has caregivers, their message schedules regarding this patient are placed in the following tabs of the calendar. 
 
-[[/uploads/COP.png]]
+[[/uploads/mes22.png]]
 
-#### Page content
+### Caregiver
 
-##### 1. Calendar settings
+The caregiver’s Calendar Overview screen displays all the scheduled messages that a caregiver receives about each of their patients. The message schedule for each patient is stored in a separate tab visible on the Calendar Overview screen. A caregiver can have multiple patients assigned.
+
+[[/uploads/mes23.png]]
+
+### Page content
+
+#### 1. Calendar settings
 
 * It's possible to set the displayed period to a month, week or day.
 * The default time frame displayed in the calendar is a month.
 * The current month is displayed by default.
 
-##### 2. Displayed messages
+#### 2. Displayed messages
 
 * The calendar is always empty before saving any message on the Manage Messages page.
 * When the messages are already saved and scheduled, they appear in the calendar as tiles.
 * Every tile contains information about the message type and the message’s result indicator. 
-* The result indicator notifies whether the message has been already received by the patient (green icon), missed (red icon), or scheduled in the future (grey icon).
-* The messages scheduled for a Patient whose status is deactivated appear as greyed out.
+* The result indicator notifies whether the message has been already received (green icon), missed (red icon), or scheduled in the future (grey icon).
+* The scheduled messages scheduled whose status is deactivated appear as greyed out.
 * The time of delivering the message is always displayed above the name of the message type in the tile.
 
-##### 3. Filtering
+#### 3. Filtering
 
 * The filtering feature is placed on the right side of the calendar.
 * It allows selecting message types that will be displayed on the calendar.
 * To be able to see a particular message type on the calendar, make sure that its checkbox in the filtering panel is checked. To hide a particular message type from the calendar, uncheck its checkbox.
 * Checkboxes for all available message types are checked by default.
 
-##### 4. Tabs
+#### 4. Tabs
 
-* In the Calendar Overview page for Patient, there might be more than one tab available.
-* If the Patient has a Caregiver registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each Caregiver separately.
-* There are no additional tabs displayed if the Patient has no registered Caregiver or the Caregiver functionality is disabled.
+There might be more than one tab available:
+* Patient
+** If the patient has a caregiver registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each caregiver separately.
+** There are no additional tabs displayed if the patient has no registered caregiver or the caregiver functionality is disabled.
+* Caregiver
+* If the caregiver has multiple patients registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each patient separately.
+* There are no additional tabs displayed if the caregiver has only one patient.
 
-##### 5. Action buttons
+#### 5. Action buttons
 
-* Manage messages button navigates to the screen where the message schedule can be altered. It is further described in the next section.
+* Manage messages button navigates to the screen where the message schedule can be altered.
+
+## Messages functionalities - Patient
 
 ### Manage messages - Patient
 
@@ -352,46 +364,6 @@ In case of providing consent, the person’s status changes to “Activated”. 
 If the Application administrator disables the consent feature, the doctor changes manually the Patient’s or Caregiver’s status from “Deactivated” to “Active” with no additional confirmation required from them.
 
 ## Messages functionalities - Caregiver
-
-### Calendar overview - Caregiver
-
-The Caregiver’s Calendar Overview screen displays all the scheduled messages that a Caregiver receives about each of their Patient. The message schedule for each Patient is stored in a separate tab visible on the Calendar Overview screen. A Caregiver can have multiple Patients assigned.
-
-[[/uploads/COC.png]]
-
-#### Page content
-
-##### 1. Calendar settings
-
-* It's possible to set the displayed period to a month, week or day.
-* The default time frame displayed in the calendar is a month.
-* The current month is displayed by default.
-
-##### 2.Displayed messages
-
-* The calendar is always empty before saving any message in the Manage Message page.
-* When the messages are already saved and scheduled, they appear in the calendar as tiles.
-* Every tile contains information about the message type and the message’s result indicator. 
-* The result indicator notifies whether the message has been already received by the Caregiver (green icon), missed (red icon), or scheduled in the future (grey icon).
-* The messages scheduled for a Caregiver whose status is deactivated appear as greyed out.
-* The time of delivering the message is always displayed above the name of the message type in the tile. 
-
-##### 3. Filtering
-
-* The filtering feature is placed on the right side of the calendar.
-* It allows selecting message types that will be displayed on the calendar.
-* To be able to see a particular message type on the calendar, make sure that its checkbox in the filtering panel is checked. To hide a particular message type from the calendar, uncheck its checkbox.
-* Checkboxes for all available message types are checked by default.
-
-##### 4. Tabs
-
-* In the Calendar Overview page for Caregiver, there might be more than one tab available.
-* If the Caregiver has multiple Patients, there will be additional tabs in the Calendar Overview page to display the message schedule for each Patient separately.
-* There are no additional tabs displayed if the Caregiver has only one Patient.
-
-##### 5. Action buttons
-
-* Manage messages button navigates to the screen where the message schedule can be altered. It is further described in the next section.
 
 ### Manage messages - Caregiver
 
