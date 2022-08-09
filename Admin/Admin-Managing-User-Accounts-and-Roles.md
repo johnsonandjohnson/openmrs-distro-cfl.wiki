@@ -1,6 +1,6 @@
 # Managing User Accounts And Roles
 
-## Managing user accounts
+## Introduction
 
 Page allowing to manage user accounts is available from the "System Administration" page.
 
