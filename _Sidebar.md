@@ -167,29 +167,29 @@
 <details>
 <summary>Call Flows</summary>
 
-* [[Introduction|Call-Flows-Intro]]
-* [[Prerequisites|Call-Flows-Prerequisites]]
-* [[Architecture|Call-Flows-Architecture]]
-* [[Interface|Call-Flows-Interface]]
-* [[Providers|Call-Flows-Providers]]
-* [[Designer|Call-Flows-Designing-Callflows]]
-* [[Renderers|Call-Flows-Renderers]]
-* [[Troubleshooting|Call-Flows-Troubleshooting]]
-* [[FAQ|Call-Flows-FAQ]]
-* [[Reference|Call-Flows-Reference]]
+* [[v Introduction|Call-Flows-Intro]]
+* [[v Prerequisites|Call-Flows-Prerequisites]]
+* [[v Architecture|Call-Flows-Architecture]]
+* [[v Interface|Call-Flows-Interface]]
+* [[v Providers|Call-Flows-Providers]]
+* [[v Designer|Call-Flows-Designing-Callflows]]
+* [[v Renderers|Call-Flows-Renderers]]
+* [[v Troubleshooting|Call-Flows-Troubleshooting]]
+* [[v FAQ|Call-Flows-FAQ]]
+* [[v Reference|Call-Flows-Reference]]
 </details>
 
 <details>
 <summary>ETL Lite</summary>
 
-* [[Introduction|ETL-Lite-Module]]
-* [[Prerequisites|ETL-Lite-Prerequisites]]
-* [[Architecture|ETL-Lite-Architecture]]
-* [[Access Rights|ETL-Lite-Access-Rights]]
-* [[Interface|ETL-Lite-Interface]]
-* [[Process|ETL-Lite-Process]]
-* [[Advanced ETL|ETL-Lite-Advanced-ETL]]
-* [[Reference|ETL-Lite-Reference]]
+* [[v Introduction|ETL-Lite-Module]]
+* [[v Prerequisites|ETL-Lite-Prerequisites]]
+* [[v Architecture|ETL-Lite-Architecture]]
+* [[x Access Rights|ETL-Lite-Access-Rights]]
+* [[v Interface|ETL-Lite-Interface]]
+* [[v Process|ETL-Lite-Process]]
+* [[v Advanced ETL|ETL-Lite-Advanced-ETL]]
+* [[v Reference|ETL-Lite-Reference]]
 </details>
 
 <details>
@@ -205,19 +205,19 @@
 <details>
 <summary>General Administration</summary>
 
-* [[Configuration|Admin-Config]]
-* [[Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[Managing Global Properties|Admin-Global-Properties]]
-* [[Managing Relationships|Admin-Relationships]]
-* [[Managing Apps|Admin-Managing-Apps]]
-* [[Managing Locations|Admin-Managing-Locations]]
-* [[Managing Countries|Admin-Managing-Countries]]
-* [[Managing Metadata|Admin-Metadata-Sharing]]
-* [[Managing Notification Templates|Notification-Template]]
+* [[v Configuration|Admin-Config]]
+* [[v Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[v Managing Global Properties|Admin-Global-Properties]]
+* [[v Managing Relationships|Admin-Relationships]]
+* [[v Managing Apps|Admin-Managing-Apps]]
+* [[v Managing Locations|Admin-Managing-Locations]]
+* [[v Managing Countries|Admin-Managing-Countries]]
+* [[v Managing Metadata|Admin-Metadata-Sharing]]
+* [[v Managing Notification Templates|Notification-Template]]
 </details>
 
 <details>
-<summary>Technical Manuals (How to)</summary>
+<summary>FAQ</summary>
 
 * [[How to work with messaging services|Technical-Manuals-How-do-messaging-services-work]]
 * [[How to add a new service to the Messages Module|Technical-Manuals-Adding-a-new-service-to-the-messages-module]]
@@ -231,5 +231,5 @@
 <details>
 <summary>Developer Guide</summary>
 
-* [[Installation Guide|Dev-Installation-Guide]]
+* [[v Installation Guide|Dev-Installation-Guide]]
 </details>
