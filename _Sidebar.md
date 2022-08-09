@@ -125,7 +125,7 @@
 [Home](./Home)
 
 **User Guide**
-ac
+
 * [[Registration|Registration]]
 * [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
 * [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
