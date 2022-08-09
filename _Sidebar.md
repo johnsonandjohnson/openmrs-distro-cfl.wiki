@@ -129,6 +129,21 @@ v = reviewed by Geert
 **Admin Guide**
 
 <details>
+<summary>General Management</summary>
+
+* [[v Configuration|Admin-Config]]
+* [[Managing Registration|Registration-Administration]]
+* [[v Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[v Managing Global Properties|Admin-Global-Properties]]
+* [[v Managing Relationships|Admin-Relationships]]
+* [[v Managing Apps|Admin-Managing-Apps]]
+* [[v Managing Locations|Admin-Managing-Locations]]
+* [[v Managing Countries|Admin-Managing-Countries]]
+* [[v Managing Metadata|Admin-Metadata-Sharing]]
+* [[v Managing Notification Templates|Notification-Template]]
+</details>
+
+<details>
 <summary>Messages</summary>
 
 * [[Messages|Messages-Administration]]
@@ -186,21 +201,6 @@ v = reviewed by Geert
 * [[SMS Settings|SMS-Settings]]
 * [[SMS Logs|SMS-Logs]]
 * [[SMS Events|SMS-Events]]
-</details>
-
-<details>
-<summary>General Administration</summary>
-
-* [[v Configuration|Admin-Config]]
-* [[Managing Registration|Registration-Administration]]
-* [[v Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[v Managing Global Properties|Admin-Global-Properties]]
-* [[v Managing Relationships|Admin-Relationships]]
-* [[v Managing Apps|Admin-Managing-Apps]]
-* [[v Managing Locations|Admin-Managing-Locations]]
-* [[v Managing Countries|Admin-Managing-Countries]]
-* [[v Managing Metadata|Admin-Metadata-Sharing]]
-* [[v Managing Notification Templates|Notification-Template]]
 </details>
 
 <details>
