@@ -1,5 +1,7 @@
 # Managing Apps
 
+## Introduction
+
 To open managing apps page, click the “Manage Apps” button on the "System Administration" page.
 
 More information about OpenMRS apps can be found here:
