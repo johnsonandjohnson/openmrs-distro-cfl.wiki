@@ -1,5 +1,7 @@
 # Managing Notification Templates
 
+## Introduction
+
 This page allows you to configure Velocity Templates -  define the content of built-in SMS and Whatsapp messages that will be sent to the patients. To read more on messages functionalities, go to [Messages functionalities - Calendar overview](https://github.com/ConnectForLife/cfl-distribution/wiki/Messages#messages-functionalities---patient) 
 
 To access the “Manage Notification Templates” page, you need to select the “Configure Metadata” and click the ‘Manage Notification Templates’ link in the ‘CFL’ section. 
@@ -8,7 +10,7 @@ To access the “Manage Notification Templates” page, you need to select the �
 
 [[/uploads/Notification-Templates-2.png]]
 
-You will be then redirected to the “Manage Notification Templates” page. 
+You will then be redirected to the “Manage Notification Templates” page. 
 
 [[/uploads/Notification-Templates-3.png]]
 
