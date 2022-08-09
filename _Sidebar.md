@@ -124,7 +124,7 @@
 
 [Home](./Home)
 
-*User Guide*
+**User Guide**
 
 * [[Registration|Registration]]</br>
 * [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]</br>
@@ -142,7 +142,7 @@
 * [[Visits Overview|Visits-Visit-Overview]]</br>
 </details>
 
-*Admin Guide*
+**Admin Guide**
 
 <details>
 <summary>Messages</summary>
