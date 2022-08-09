@@ -1,6 +1,6 @@
 # Configuration
 
-## Initial statement
+## Introduction
 
 All modules need to be configured in either system administration or advanced administration module. 
 
