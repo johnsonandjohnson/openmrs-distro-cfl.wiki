@@ -132,7 +132,7 @@ v = reviewed by Geert
 <summary>General Management</summary>
 
 * [[v Configuration|Admin-Config]]
-* [[Managing Registration|Registration-Administration]]
+* [[v Managing Registration|Registration-Administration]]
 * [[v Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[v Managing Global Properties|Admin-Global-Properties]]
 * [[v Managing Relationships|Admin-Relationships]]

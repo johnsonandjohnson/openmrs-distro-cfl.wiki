@@ -1,13 +1,6 @@
-# Registration Administration
+# Managing Administration
 
-## Table of contents
-
-* [Administration](#administration)
-	* [Adding a new registration app](#adding-a-new-registration-app)
-	* [Consent validation](#consent-validation)
-	* [Patient identifiers](#patient-identifiers)
-	
-## Administration
+## Introduction
 
 Both register apps are available from the "System Administration" page on the "Manage apps" page.
 
@@ -259,7 +252,6 @@ For example, Aadhar number available in this implementation, includes UUID for t
 Managing patients identifiers is available from advanced administration page in patients' section:
 
 [[/uploads/reg29.1.png]]
-
 
 [[/uploads/reg30.png]]
 
