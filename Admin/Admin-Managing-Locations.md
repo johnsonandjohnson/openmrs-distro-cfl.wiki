@@ -1,5 +1,7 @@
 # Managing Locations
 
+## Introduction
+
 Locations settings are available from the "Configure Metadata" page. Once in the "Configure Metadata" page, go to "Manage Locations" link
 
 [[/uploads/adminlocation1_1.png]]
