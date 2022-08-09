@@ -133,7 +133,13 @@
 * [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
 * [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
 * [[Programs|Patient-and-Caregiver-Interface-Programs]]
-* <details>
+* Visits
+    * [[Visits Module|Visits-Module]]
+    * [[Managing Visits|Visits-Manage-Visits]]
+    * [[Visit Notes|Visits-Notes]]
+    * [[Visits Overview|Visits-Visit-Overview]]
+
+<details>
 <summary>Visits</summary>
 
 * [[Visits Module|Visits-Module]]
