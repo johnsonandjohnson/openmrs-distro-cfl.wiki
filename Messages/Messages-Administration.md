@@ -70,24 +70,9 @@ The following bulleted list presents the list of Global Properties used by defau
 
 * **messages.notificationTemplate.injectedServices**
 
-| *Description* | List of Spring beans which can be used in the SMS Velocity template inorder to be create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name. |
-| *Property format* | \<name\>:\<bean name\>,... |
-| *Default value* | patientService:patientService, cflPersonService:cflPersonService, messagesService:messages.messagingService, personService:personService, personDAO:personDAO, conceptDAO:conceptDAO, locationService:locationService, messagingGroupService:messages.messagingGroupService, openmrsContext:context, patientTemplateService:messages.patientTemplateService |
-| *Example of using* | Assume that this is the value of the global property: *“patSer:patientService”*, where *“patSer”* is the user-friendly name which can be used in Velocity template and *“patientService”* is the ID of the Spring Bean component.
->
->The service defined in that way can be used in the Velocity template. For instance:
->
->Hello patient with ID 7, your age is $patSer.getPatient(7).getAge()
->
->**Note:** the above can be replaced with:
->
->Hello patient this message is sent to, your age is $patient.getAge()
->
->This is because the variable $patientid always set to the patient being targeted in the message. |
-
 *Description:*
 
-list of Spring beans which can be used in the SMS Velocity template inorder to be create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name. 
+List of Spring beans which can be used in the SMS Velocity template in order to create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name.
 
 *Property format:*
 
@@ -99,23 +84,23 @@ list of Spring beans which can be used in the SMS Velocity template inorder to b
 	
 *Example of using:*
 
-Assume that this is the value of the global property: *“patSer:patientService”*, where *“patSer”* is the user-friendly name which can be used in Velocity template and *“patientService”* is the ID of the Spring Bean component.
+Assume that this is the value of the global property: *“patSer:patientService”*, where *“patSer”* is the user-friendly name which can be used in the velocity template and *“patientService”* is the ID of the Spring Bean component.
 
-The service defined in that way can be used in the Velocity template. For instance:
+The service defined in that way can be used in the velocity template. For instance:
 
 	Hello patient with ID 7, your age is $patSer.getPatient(7).getAge()
 	
-**Note:** the above can be replaced with:
+**Note:** The above can be replaced with:
 
 	Hello patient this message is sent to, your age is $patient.getAge()
 	
-This is because the variable $patientid always set to the patient being targeted in the message.
+This is because the variable $patientid is always set to the patient being targeted in the message.
 
 * **messages.notificationTemplate.adherence-feedback**
 
 *Description:*
 
-responsible for presenting calculated adherence feedback. This property takes a Velocity templates as the value. The output of that template will be used as a notification message.
+Responsible for presenting calculated adherence feedback. This property takes a velocity templates as the value. The output of that template will be used as a notification message.
 
 *Property format:*
 
@@ -137,7 +122,7 @@ responsible for presenting calculated adherence feedback. This property takes a 
 
 *Description:*
 
-responsible for the daily pill reminder message. This property takes a Velocity templates as the value. The output of that template will be used as a notification message.
+Responsible for the daily pill reminder message. This property takes a velocity templates as the value. The output of that template will be used as a notification message.
 
 *Property format:*
 
@@ -157,7 +142,7 @@ responsible for the daily pill reminder message. This property takes a Velocity 
 
 *Description:*
 
-responsible for weekly pill reminder message. This property takes a Velocity templates as the value. The output of that template will be used as anotification message.
+Responsible for weekly pill reminder message. This property takes a velocity templates as the value. The output of that template will be used as anotification message.
 
 *Property format:*
 
@@ -177,7 +162,7 @@ responsible for weekly pill reminder message. This property takes a Velocity tem
 
 *Description:*
 
-responsible for presenting a health tip from category chosen for person the person. Id of the health tip is available as **$HEALTH_TIP_ID**, more information can be retrieved through the usage of beans (see default value below). This property takes a Velocity templates as the value. The output of that template will be used as a notification message.
+Responsible for presenting a health tip from the category chosen for the person. Id of the health tip is available as **$HEALTH_TIP_ID**, more information can be retrieved through the usage of beans (see default value below). This property takes a velocity templates as the value. The output of that template will be used as a notification message.
 
 *Property format:*
 
@@ -196,7 +181,7 @@ responsible for presenting a health tip from category chosen for person the pers
 
 *Description:*
 
-responsible for the message used for reminding about scheduled Visits. This property takes a Velocity templates as the value. The output of that template will be used as a notification message.
+Responsible for the message used for reminding about scheduled Visits. This property takes a velocity templates as the value. The output of that template will be used as a notification message.
 
 *Property format:*
 
@@ -221,7 +206,7 @@ responsible for the message used for reminding about scheduled Visits. This prop
 	
 Other properties can be defined for other templates defined in the system.
 
-## Adding new message types
+## Add message types
 
 Administrators with database access are able to create a new message type at the implementation level. This will involve primarily writing an SQL query that will be used by the module in order to define how the service behaves.
 
@@ -229,7 +214,7 @@ Administrators with database access are able to create a new message type at the
 
 Database level queries need to be used in order to define a new service. These can be executed by hand or implemented as a Liquibase migration if your implementation utilizes a specialized configuration module.
 
-The process of define SQL can be represented as the following steps list:
+The process of define SQL can be represented as follows:
 
 1. Prepare service SQL script
 2. Prepare customizable fields for the service
@@ -241,7 +226,7 @@ The process of define SQL can be represented as the following steps list:
 **Note:**
 
 * All steps from the list above were described below
-* A final SQL example can be found in the Messages module. Which adds default messages types.
+* A final SQL example, which adds default messages types, can be found in the "Messages" module.
 
 #### 1. Prepare service SQL script
 
@@ -418,11 +403,11 @@ JOIN
 				WHERE patient_id = :patientId)dates_of_visit
 ```
 					
-**Note:** that the alias you set in service query will be the key for parameter map sent to the call flow module.
+**Note:** The alias you set in service query will be the key for parameter map sent to the call flow module.
 
 ##### 5. Final limiting of prediction
 
-Right now you need to make sure that all returns you have are in range of startDateTime and endDateTime (time in that case) and also check that the service is not deactivated.  Example:
+Right now you need to make sure that all returns you have are in range of startDateTime and endDateTime (time in that case) and also check that the service is not deactivated. Example:
 
 ```sql
 WHERE execution_date <= :endDateTime
@@ -505,11 +490,11 @@ With defined SQL put in the database, to create a fully working service, followi
 
 Consent validation is activated by default, but by the suitable global property it can be turned off.
 
-To access global property, click “Manage Global Properties” button on the admin panel:
+To access global property, click “Manage Global Properties” button on the admin panel.
 
 [[/uploads/mes20.png]]
 
-Next, find “message.consent.validation” on the list and click pen icon in the property’s row:
+Next, find “message.consent.validation” on the list and click pen icon in the property’s row.
 
 [[/uploads/mes21.png]]
 
