@@ -19,59 +19,58 @@
 
 ### Add visit type
 
-The "Visit Types" can be added per implementation by the admin user. To achieve this, the user needs to access System Administration -> Advanced Administration –> Visits -> Manage Visit Types page.
+The "Visit Types" can be added per implementation by the application administrator. To achieve this click on the "Manage Visit Types" link in the "Visits" section on the "Advanced Administration" page.
 
 [[/uploads/vis5.1.png]]
 
-On this page a list active and retired visit types is available. The link allowing to create a new visit type is available as well.
+On this page a list of active and retired visit types is available. Click on the "Add Visit Type" button to create a new visit type.
 
 [[/uploads/vis5.2.png]]
 
-To create a new visit type, name and optionally description need to be provided. Saved visit type will be displayed on current visit types list.
+To create a new visit type, name and optionally description need to be provided. Saved visit types will be displayed in the current visit types list.
 
 [[/uploads/vis5.3.png]]
 
-Created visit type will be accessible on the "Visit type" dropdowns on the scheduling and editing visit pages at the patient profile.Documentation regarding creating visit form is available [here](https://wiki.openmrs.org/display/docs/Html+Form+Entry+Module).
+Created visit types will be accessible on the visit type dropdowns on the scheduling and editing visit pages in visits module available on general actions panel on patient’s dashboard. Documentation regarding creating a visit form is available [here](https://wiki.openmrs.org/display/docs/Html+Form+Entry+Module).
 
 ### Edit visit type
 
-To edit the visit type the user needs to click the "Name" of the visit type that needs changes. On this page, the user can edit the "Name" and the "Description" of the "Visit type".
+To edit the visit type the application administrator needs to click the "Name" of the visit type that needs changes. On this page, the application administrator can edit the "Name" and the "Description" of the "Visit type".
 
 [[/uploads/vis5.4.png]]
 
-Edited visit type will be accessible on the visit type dropdowns on the scheduling and editing visit pages in visits module available on general actions panel on patient’s dashboard.
+Edited visit types will be accessible on the visit type dropdowns on the scheduling and editing visit pages in visits module available on general actions panel on patient’s dashboard.
 
 ### Retire visit type
 
-On editing visit type page, the user can retire desired visit type. This means that visit type won’t be available on schedule/edit visit pages for patients.
+On the editing visit type page, the application administrator can retire visit types. This means that those visit types won’t be available on schedule/edit visit pages for patients.
 
 [[/uploads/vis5.5.png]]
 
-Retired visit type is displayed on managing visit types list, but the name of this type is crossed out.
+Retired visit types are displayed on the "Visit Type Management" page, but the name of this type is crossed out.
 
 [[/uploads/vis5.6.png]]
 
-Retired visit type can be unretired on editing visit type page.
+Retired visit types can be unretired on the editing visit type page.
 
 [[/uploads/vis5.7.png]]
 
 ### Delete visit type
 
-Visit type can be deleted from the system on editing visit type page. This means complete removal of visit type and its form. 
+Visit types can be deleted from the system on the editing visit type page. This means complete removal of the visit type and its form.
 
-Deleted visit type won’t be displayed on managing visit types page nor scheduling/editing visit pages for patients.
+Deleted visit types won’t be displayed on the "Visit Type Management" page nor scheduling/editing visit pages for patients.
 
-**Note:** Visit type cannot be deleted if it is selected for any past visits. error “This object is being referenced and cannot be deleted forever “ will be shown in the UI screen.
+**Note:** A visit type cannot be deleted if it is selected for any past visits. Error “This object is being referenced and cannot be deleted forever“ will be shown in the UI screen.
 
 ## Visit times
 
 The default available visit times consist of:
+* Morning
+* Afternoon
+* Evening
 
-* morning
-* afternoon
-* evening
-
-Dropdown options for visit times can be edited by “visits.visit-times” global property. The value includes a comma-separated list of visit times. Those types are available on the visit time dropdown on scheduling and editing visit pages for patients.
+Dropdown options for visit times can be edited by the global property “visits.visit-times”. The value includes a comma-separated list of visit times. Those types are available on the visit time dropdown on scheduling and editing visit pages for patients.
 
 Exemplary value:
 
@@ -85,11 +84,11 @@ The effect:
 
 ## Visit locations
 
-The "Visit locations" available on the dropdown on scheduling and editing visit pages for patients are configured by adding visit tag to desired location. To acquire this, the user needs to open “Manage locations” link on the advanced administration page.
+The "Visit locations" available on the dropdown on scheduling and editing visit pages for patients are configured by adding visit tag to desired location. To acquire this, the application administrator needs to click the link “Manage Locations” in the "Locations" section on the "Advanced Administration" page.
 
 [[/uploads/vis5.10.png]]
 
-On the displayed locations list, the user needs to click the name of the desired location and on the editing location page, check the “Visit location” checkbox.
+On the displayed locations list, the application administrator needs to click the name of the desired location and on the editing location page, check the “Visit location” checkbox.
 
 [[/uploads/vis5.11.png]]
 
@@ -98,16 +97,15 @@ All of the locations tagged this way will be available on the scheduling and edi
 ## Visit statuses
 
 The default visit statuses available consist of:
+* Scheduled
+* Occurred
+* Missed
 
-* scheduled
-* occurred
-* missed.
-
-The list of statuses can be edited by “visits.visit-statuses” global property. In the value field should be provided a comma-separated list of desired statuses. Note that for newly created visit, the first status on the list is displayed.
+The list of statuses can be edited by the global property “visits.visit-statuses”. The value includes a comma-separated list of statuses. Note that for a newly created visit, the first status on the list is displayed.
 
 Exemplary value input:
 
-	SCHEDULED,OCCURRED,MISSED,newVisitStatus,testStatus
+	Scheduled,Occurred,Missed
 	
 [[/uploads/vis5.12.png]]
 
@@ -115,17 +113,17 @@ Statuses provided for this global property are used on the "Managing visits" pag
 
 ### Global properties for visit statuses customization
 
-Below the list of global properties that need to be edited due to change desired status appearance.
+Below the list of global properties that need to be edited to change the desired status appearance.
 
 | Name | Description | Global properties |
 | --- | --- | --- |
-| Missed| By default, if visit note for scheduled visit was not filled to the 1 day after planned date, the status will change to MISSED. | “visits.visit-statuses”; “visits.statusOfMissedVisit” |
-| Occurred | By default, if visit note for scheduled visit was filled, the status will change to OCCURRED. | “visits.visit-statuses”; “visits.statusOfOccurredVisit”|
-| Ended | By default, the status of ended visit will change to OCCURRED. | “visits.visit-statuses"; “visits.statusesEndingVisit” |
+| Missed| By default, if visit note for scheduled visit was not filled 1 day after the planned date, the status will change to "Missed". | “visits.visit-statuses”; “visits.statusOfMissedVisit” |
+| Occurred | By default, if visit note for scheduled visit was filled, the status will change to Occurred. | “visits.visit-statuses”; “visits.statusOfOccurredVisit”|
+| Ended | By default, the status of ended visit will change to Occurred. | “visits.visit-statuses"; “visits.statusesEndingVisit” |
 
-**Note:** the status name needs to be implemented in both global properties above, in the same spelling for this feature to work.
+**Note:** The status name needs to be implemented in both global properties above, in the same spelling for this feature to work.
 
-To change amount of days to mark visit as missed, the value of “visits.minimumVisitDelayToAutomaticallyMarkItAsMissed” global property needs to be changed. The input should consist of integers, for example: 
+To change the amount of days to mark a visit as missed, the value of the global property “visits.minimumVisitDelayToAutomaticallyMarkItAsMissed” needs to be changed. The input should consist of integers, for example: 
 
 	5
 	
@@ -135,7 +133,7 @@ To enable visit notes availability (stethoscope icon on the manage visit page fo
 
 [[/uploads/vis5.13.png]]
 
-The first global property, “visits.visit-form-uri", should have value with the URI leading to current visit form, which consists of patient and visit uuid.
+The first global property, “visits.visit-form-uri", should have a value with the URI leading to current visit form, which consists of patient and visit uuid.
 
 Exemplary value input for “visits.visit-form-uri" global property:
 
@@ -146,10 +144,9 @@ The second global property, “visits.visit-form-uris“, should be implemented 
 The key in the map could be visitTypeUuid or visitTypeName or 'default'. The value is a nested JSON map which could consists of 2 entries -'create' and 'edit' URI templates. The template could consist of {{patientId}},{{encounterId}} and {{visitId}} variables which will be replaced if URLs are used. 
 
 **Note:** 
-
-* if invalid URI is set, no form will be used
-* if URI is no specified, the form from 'default' settings will be used
-* if specific and default URIs are not defined, no form will be used.
+* If invalid URI is set, no form will be used
+* If URI is not specified, the form from 'default' settings will be used
+* If specific and default URIs are not defined, no form will be used
 
 Exemplary input for “visits.visit-form-uris“ global property:
 
@@ -157,11 +154,11 @@ Exemplary input for “visits.visit-form-uris“ global property:
 	
 ## Actual date validation
 
-By default, the actual visit date on visit note page cannot be set in the past. This validation can be turned off by changing “visits.encounterDatetimeValidation” global property value from “true” to “false”.
+By default, the actual visit date on visit note page cannot be set in the past. This validation can be turned off by changing the global property “visits.encounterDatetimeValidation” from “true” to “false”.
 
 ## Enabling non-coded diagnoses
 
-To enable providing non-coded diagnoses on the follow-up visit note, the UUID of non-coded concept needs to be provided into “conditionList.nonCodedUuid” global property value.
+To enable providing non-coded diagnoses on the follow-up visit note, the UUID of non-coded concept needs to be provided into the global property “conditionList.nonCodedUuid”.
 
 Exemplary UUID of non-coded concept:
 
