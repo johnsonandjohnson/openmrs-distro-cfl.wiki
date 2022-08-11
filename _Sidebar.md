@@ -1,3 +1,88 @@
+Newly proposed menu
+
+v = reviewed by Geert
+
+[Home](./Home)
+
+**Admin Guide**
+
+* [[v Introduction|Admin-Config]]
+* [[v Registration|Registration-Administration]]
+* [[v User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[v Relationships|Admin-Relationships]]
+* [[v Locations|Admin-Managing-Locations]]
+* [[v Countries|Admin-Managing-Countries]]
+* [[v Metadata|Admin-Metadata-Sharing]]
+* [[v Notification Templates|Notification-Template]]
+* [[v Apps|Admin-Managing-Apps]]
+* [[v Global Properties|Admin-Global-Properties]]
+* Messages
+	* [[Messages|Messages-Administration]]
+	* [[Ad Hoc Messages|Ad-Hoc-Messages]]
+	* [[Responsive Messaging|Messages-Responsive-Messaging]]
+* [[Visits|Visits-Administration]]
+* Reports/Visualization
+	* [[Configure Reports|Reporting-ExcelTemplates]]
+	* [[Configure Report UI|Reporting-ReportInUI]]
+	* [[Data Visualization|Data-Visualization]]
+* Call Flows
+	* [[v Introduction|Call-Flows-Intro]]
+	* [[v Prerequisites|Call-Flows-Prerequisites]]
+	* [[v Architecture|Call-Flows-Architecture]]
+	* [[v Interface|Call-Flows-Interface]]
+	* [[v Providers|Call-Flows-Providers]]
+	* [[v Designer|Call-Flows-Designing-Callflows]]
+	* [[v Renderers|Call-Flows-Renderers]]
+	* [[v Troubleshooting|Call-Flows-Troubleshooting]]
+	* [[v FAQ|Call-Flows-FAQ]]
+	* [[v Reference|Call-Flows-Reference]]
+* ETL Lite
+	* [[v Introduction|ETL-Lite-Module]]
+	* [[v Prerequisites|ETL-Lite-Prerequisites]]
+	* [[v Architecture|ETL-Lite-Architecture]]
+	* [[x Access Rights|ETL-Lite-Access-Rights]]
+	* [[v Interface|ETL-Lite-Interface]]
+	* [[v Process|ETL-Lite-Process]]
+	* [[v Advanced ETL|ETL-Lite-Advanced-ETL]]
+	* [[v Reference|ETL-Lite-Reference]]
+* SMS
+	* [[SMS Module|SMS-Module]]
+	* [[Sending SMS|SMS-Sending-SMS]]
+	* [[SMS Settings|SMS-Settings]]
+	* [[SMS Logs|SMS-Logs]]
+	* [[SMS Events|SMS-Events]]
+* FAQ
+	* [[How to work with messaging services|Technical-Manuals-How-do-messaging-services-work]]
+	* [[How to add a new service to the Messages Module|Technical-Manuals-Adding-a-new-service-to-the-messages-module]]
+	* [[How to use CFL Service Parameters|Technical-Manuals-CfL-service-parameters]]
+	* [[How to create new charts on the patient dashboard|Technical-Manuals-Creating-new-charts-on-the-patient-dashboard]]
+	* [[How to use Metadata sharing|Technical-Manuals-Metadata-Export-in-CfL]]
+	* [[How to work with CfL concepts|Technical-Manuals-Concepts-for-actor-questions-and-responses]]
+	* [[How to add and configure program widgets|How-add-and-configure-programs-widget]]
+
+**User Guide**
+
+* [[Registration|Registration]]
+* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
+* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
+* [[Messages|Messages]]
+* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
+* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
+* [[Programs|Patient-and-Caregiver-Interface-Programs]]
+* Visits
+	* [[Visits Module|Visits-Module]]
+	* [[Managing Visits|Visits-Manage-Visits]]
+	* [[Visit Notes|Visits-Notes]]
+	* [[Visits Overview|Visits-Visit-Overview]]
+
+**Developer Guide**
+
+* [[v Installation Guide|Dev-Installation-Guide]]
+
+=============
+
+Old menu
+
 [Home](./Home)
 
 <details>
@@ -119,84 +204,3 @@
 
 * [[Data Visualization|Data-Visualization]]
 </details>
-
-==================
-
-v = reviewed by Geert
-
-[Home](./Home)
-
-**Admin Guide**
-
-* [[v Introduction|Admin-Config]]
-* [[v Registration|Registration-Administration]]
-* [[v User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[v Relationships|Admin-Relationships]]
-* [[v Locations|Admin-Managing-Locations]]
-* [[v Countries|Admin-Managing-Countries]]
-* [[v Metadata|Admin-Metadata-Sharing]]
-* [[v Notification Templates|Notification-Template]]
-* [[v Apps|Admin-Managing-Apps]]
-* [[v Global Properties|Admin-Global-Properties]]
-* Messages
-	* [[Messages|Messages-Administration]]
-	* [[Ad Hoc Messages|Ad-Hoc-Messages]]
-	* [[Responsive Messaging|Messages-Responsive-Messaging]]
-* [[Visits|Visits-Administration]]
-* Reports/Visualization
-	* [[Configure Reports|Reporting-ExcelTemplates]]
-	* [[Configure Report UI|Reporting-ReportInUI]]
-	* [[Data Visualization|Data-Visualization]]
-* Call Flows
-	* [[v Introduction|Call-Flows-Intro]]
-	* [[v Prerequisites|Call-Flows-Prerequisites]]
-	* [[v Architecture|Call-Flows-Architecture]]
-	* [[v Interface|Call-Flows-Interface]]
-	* [[v Providers|Call-Flows-Providers]]
-	* [[v Designer|Call-Flows-Designing-Callflows]]
-	* [[v Renderers|Call-Flows-Renderers]]
-	* [[v Troubleshooting|Call-Flows-Troubleshooting]]
-	* [[v FAQ|Call-Flows-FAQ]]
-	* [[v Reference|Call-Flows-Reference]]
-* ETL Lite
-	* [[v Introduction|ETL-Lite-Module]]
-	* [[v Prerequisites|ETL-Lite-Prerequisites]]
-	* [[v Architecture|ETL-Lite-Architecture]]
-	* [[x Access Rights|ETL-Lite-Access-Rights]]
-	* [[v Interface|ETL-Lite-Interface]]
-	* [[v Process|ETL-Lite-Process]]
-	* [[v Advanced ETL|ETL-Lite-Advanced-ETL]]
-	* [[v Reference|ETL-Lite-Reference]]
-* SMS
-	* [[SMS Module|SMS-Module]]
-	* [[Sending SMS|SMS-Sending-SMS]]
-	* [[SMS Settings|SMS-Settings]]
-	* [[SMS Logs|SMS-Logs]]
-	* [[SMS Events|SMS-Events]]
-* FAQ
-	* [[How to work with messaging services|Technical-Manuals-How-do-messaging-services-work]]
-	* [[How to add a new service to the Messages Module|Technical-Manuals-Adding-a-new-service-to-the-messages-module]]
-	* [[How to use CFL Service Parameters|Technical-Manuals-CfL-service-parameters]]
-	* [[How to create new charts on the patient dashboard|Technical-Manuals-Creating-new-charts-on-the-patient-dashboard]]
-	* [[How to use Metadata sharing|Technical-Manuals-Metadata-Export-in-CfL]]
-	* [[How to work with CfL concepts|Technical-Manuals-Concepts-for-actor-questions-and-responses]]
-	* [[How to add and configure program widgets|How-add-and-configure-programs-widget]]
-
-**User Guide**
-
-* [[Registration|Registration]]
-* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
-* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
-* [[Messages|Messages]]
-* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
-* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
-* [[Programs|Patient-and-Caregiver-Interface-Programs]]
-* Visits
-	* [[Visits Module|Visits-Module]]
-	* [[Managing Visits|Visits-Manage-Visits]]
-	* [[Visit Notes|Visits-Notes]]
-	* [[Visits Overview|Visits-Visit-Overview]]
-
-**Developer Guide**
-
-* [[v Installation Guide|Dev-Installation-Guide]]
