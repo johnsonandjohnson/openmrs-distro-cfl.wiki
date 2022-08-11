@@ -70,8 +70,9 @@ The following bulleted list presents the list of Global Properties used by defau
 
 * **messages.notificationTemplate.injectedServices**
 
+| **messages.notificationTemplate.injectedServices** |
 | *Description:* | List of Spring beans which can be used in the SMS Velocity template inorder to be create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name. |
-| *Property format:* | <name>:<bean name>,... |
+| *Property format:* | \<name\>:\<bean name\>,... |
 | *Default value:* | patientService:patientService, cflPersonService:cflPersonService, messagesService:messages.messagingService, personService:personService, personDAO:personDAO, conceptDAO:conceptDAO, locationService:locationService, messagingGroupService:messages.messagingGroupService, openmrsContext:context, patientTemplateService:messages.patientTemplateService |
 
 
