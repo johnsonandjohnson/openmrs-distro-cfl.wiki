@@ -17,7 +17,7 @@ v = reviewed by Geert
 * [[v Apps|Admin-Managing-Apps]]
 * [[v Global Properties|Admin-Global-Properties]]
 * Messages
-	* [[Messages|Messages-Administration]]
+	* [[v Messages|Messages-Administration]]
 	* [[Ad Hoc Messages|Ad-Hoc-Messages]]
 	* [[Responsive Messaging|Messages-Responsive-Messaging]]
 * [[Visits|Visits-Administration]]
