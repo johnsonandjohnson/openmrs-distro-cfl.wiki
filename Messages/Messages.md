@@ -5,33 +5,33 @@
 * [Introduction](#introduction)
 * [Message types](#message-types)
 * [Calendar overview](#calendar-overview)
-** Patients
-** Caregivers
-** Page content
-** Calendar settings
-** Displayed messages
-** Filtering
-** Tabs
-** Action buttons
+    * Patients
+    * Caregivers
+    * Page content
+    * Calendar settings
+    * Displayed messages
+    * Filtering
+    * Tabs
+    * Action buttons
 * [Manage messages](#manage-messages)
-** Patient
-** Caregiver
-** Page content
-** Best contact time
-** Time zone
-** Edit messages
-** Page content
-** Setting available message types
-** Setting adherence report daily
-** Setting adherence report weekly
-** Setting adherence feedback
-** Setting health tips
-** Setting visit reminder
+    * Patient
+    * Caregiver
+    * Page content
+    * Best contact time
+    * Time zone
+    * Edit messages
+    * Page content
+    * Setting available message types
+    * Setting adherence report daily
+    * Setting adherence report weekly
+    * Setting adherence feedback
+    * Setting health tips
+    * Setting visit reminder
 * [Scheduling messages](#scheduling-messages)
-** Step 1 - Patient dashboard
-** Step 2 - Calendar overview
-** Step 3 - Manage messages
-** Step 4 - Edit messages
+    * Step 1 - Patient dashboard
+    * Step 2 - Calendar overview
+    * Step 3 - Manage messages
+    * Step 4 - Edit messages
 * [Status and consent](#status-and-consent)
 
 ## Introduction
