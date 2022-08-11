@@ -1,4 +1,4 @@
-# Managing Administration
+# Managing Registration
 
 ## Introduction
 
