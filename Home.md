@@ -9,11 +9,10 @@ New features and additions are continuously being developed and added, as requir
 
 # **External sources**
 
-| Resource         | Location                                                                                          |
-| ---------------  | ------------------------------------------------------------------------------------------------- |
-| Official website | [www.connect-for-life.org](https://www.connect-for-life.org)                                      |
-| Downloads        | [Releases](https://github.com/ConnectForLife/cfl-distribution/releases)            |
-| Source code      | [GitHub](https://github.com/ConnectForLife)                                                       |
+| Resource         | Location                                                                                           |
+| ---------------  | -------------------------------------------------------------------------------------------------  |
+| Official website | [www.connect-for-life.org](https://www.connect-for-life.org)                                       |
+| Source code      | [GitHub](https://github.com/johnsonandjohnson/openmrs-distro-cfl)                                  |
 | Demo Site        | [Public AWS Demo](https://demo.jnj.connect-for-life.org/openmrs)<br/>Credentials: admin / Admin123 |
 
 # **Get started**
