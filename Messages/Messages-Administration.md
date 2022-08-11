@@ -1,8 +1,8 @@
-# Messages Administration
+# Managing Messages
 
 ## Table of contents
 
-* [Patient and Caregiver relation](#patient-and-caregiver-relation)
+* [Patient and caregiver relation](#patient-and-caregiver-relation)
 * [Default message templates](#default-message-templates)
 * [Time zone](#time-zone)
 * [Flow and content of messages](#flow-and-content-of-messages)
@@ -11,58 +11,52 @@
 	* Steps after SQL implementation
 * [Consent validation](#consent-validation)
 	
-## Patient and Caregiver relation
+## Patient and caregiver relation
 
-Messages module allows scheduling messages for Patients and Caregivers. The Application administrator determines if the use of Caregiver functionality is available for the particular Connect for Life implementation.
+The messages module allows scheduling messages for patients and caregivers. The application administrator determines if the caregiver functionality is available for the particular Connect for Life™ implementation.
 
-The Caregiver is an OpenMRS relation configured as usable in this context through OpenMRS properties. Implementations can configure other, custom relations to be included as potential message targets (for example doctors). A Caregiver is registered as a Patient’s relative.  Although multiple relations of a single Patient can be added in OpenMRS, we will use the term Caregiver to refer to these relations throughout the documentation.
+The caregiver is an OpenMRS relation, configured as usable in this context through OpenMRS properties. Implementations can configure other, custom relations to be included as potential message targets (for example doctors). A caregiver is registered as a patient’s relative. Although multiple relations of a single patient can be added in OpenMRS, we will use the term caregiver to refer to these relations throughout the documentation.
 
-Managing relationship types can be accessed from the Advanced System Administration page. 
-
-[[/uploads/mes16.png]]
+Managing relationship types can be accessed from the "Advanced Administration" page.
 
 [[/uploads/mes17.png]]
 
-Each Caregiver can be related to numerous patients (eg. a mother can be the Caregiver for multiple children) and can have different messages schedules for every related Patient. The purpose of registering a Caregiver is to be able to reach not only the Patients, but also people responsible for them (Patients can be incapable of taking good care of themselves in multiple scenarios).
+Each caregiver can be related to numerous patients (eg. a mother can be the caregiver for multiple children) and can have different messages schedules for every related patient. The purpose of registering a caregiver is to be able to reach not only the patients, but also people responsible for them (patients can be incapable of taking good care of themselves in multiple scenarios).
 
 ## Default message templates
 
-The settings are slightly different for every message type. It is the message template that dictates what input fields are available in a particular message type, and how they affect the messages that are sent to patient.
+The settings are slightly different for every message type. It is the message template that dictates what input fields are available in a particular message type, and how they affect the messages that are sent to the patient.
 
-A message template is a set of parameters suitable for message type, like frequency, start date of messages, end date of messages, call or SMS, etc. It can be added, edited and deleted by injecting proper SQL. Templates are customizable at the implementation level. 
+A message template is a set of parameters suitable for a message type, like frequency, start date of messages, end date of messages, call or SMS, etc. It can be added, edited and deleted by injecting proper SQL. Templates are customizable at the implementation level. 
 
-Setting default templates feature is only accessible by the Application administrator. It allows to set default values for best contact time and message settings for Patients and Caregivers –excluding the start date of messages. Options set on this page are the default settings for the message schedule of a new Patient.
+Setting default templates feature is only accessible by the application administrator. It allows to set default values for best contact time and message settings for patients and caregivers – excluding the start date of messages. Options set on this page are the default settings for the message schedule of a new patient.
 
 Default settings are set for the particular implementation. 
-How to get to the Administration messages view:
 
-1. Log in as an admin 
-2. Click on the System Administration button
-3. Click on the Messages button
+Go to the "Administration Messages" page via "System Administration" - Messages.
 
 [[/uploads/mes18.png]]
 
-Messages Administration view includes:
-
+"Messages Administration" page includes:
 * Information about the time zone (UTC)
 * Best contact time for patients, caregivers and other relations (time picker)
 * Tabs with available messages types where you set the global defaults same as at the patient level
 
 [[/uploads/mes19.png]]
 
-One difference between messages settings in the Application administrator view and the Patient view is the form of the “Other” option in the End date of sending messages section.
+One difference between messages settings in the application administrator view and the user view is the form of the “Other” option in the "End date" of sending messages section.
 
-On the Application administration view, the dropdown with time options is available. On the Patient view, this period is calculated to the exact date, counted from the registration date.
+In the application administration view, the dropdown with time options is available. In the user view, this period is calculated to the exact date, counted from the registration date.
 
 *Example:*
 
-According to the default settings set by the Application administrator for adherence report daily,  this message type should end by default after 1 month. If a patient is registered on May the 1st and messages are activated with the default settings, the last day of sending the adherence report daily is June the 1st.
+According to the default settings set by the application administrator for adherence report daily, this message type should end by default after 1 month. If a patient is registered on May the 1st and messages are activated with the default settings, the last day of sending the adherence report daily is June the 1st.
 
-**Note:** The dropdown content for the End of messages **is not **customizable.
+**Note:** The dropdown content for the "End of messages" **is not** customizable.
 
 ## Time zone
 
-The Time zone is depicted in a 24hour format and is customizable by the “messages.defaultUserTimezone” global OpenMRS property . This information is displayed below the Patient and Caregiver header on the Calendar Overview page, Manage Messages page,and Messages settings page.
+The time zone is depicted in a 24hour format and is customizable by the “messages.defaultUserTimezone” global OpenMRS property. This information is displayed below the patient and caregiver header on the "Calendar Overview" page, "Manage Messages" page and "Messages Settings" page.
 
 ## Flow and content of messages
 
@@ -70,11 +64,16 @@ Message flows are sets of messages types combined into ordered strings.
 
 Composing phone call flows takes part through the call flows module and is described in the [[Call flows designer section|Call-Flows-Designing-Callflows]] of the Call Flow module documentation.
 
-Composing SMS flows is available through global properties. All of the presented below global properties are customizable.
+Composing SMS flows is available through global properties. All of the global properties presented below are customizable.
 
-The following bulleted list presents list of Global Property used by default by the Messages module.
+The following bulleted list presents the list of Global Properties used by default by the "Messages" module.
 
 * **messages.notificationTemplate.injectedServices**
+
+| *Description:* | List of Spring beans which can be used in the SMS Velocity template inorder to be create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name. |
+| *Property format:* | "<name>:<bean name>,...” |
+| *Default value:* | patientService:patientService,cflPersonService:cflPersonService,messagesService:messages.messagingService,personService:personService,personDAO:personDAO,conceptDAO:conceptDAO,locationService:locationService,messagingGroupService:messages.messagingGroupService,openmrsContext:context,patientTemplateService:messages.patientTemplateService |
+
 
 *Description:*
 
