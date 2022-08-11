@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Both register apps are available from the "System Administration" page on the "Manage apps" page.
+Both registerPatient and registerCaregiver apps are available from the "System Administration" page on the "Manage apps" page.
 
 [[/uploads/reg24.png]]
 
