@@ -1,19 +1,19 @@
 # Managing Visits
 
 ## Table of contents
-* [Visit types|visit-types]
+* [Visit types](#visit-types)
 	* Add visit type
 	* Edit visit type
 	* Retire visit type
 	* Delete visit type
-* [Visit times|visit-times]
-* [Visit locations|visit-locations]
-* [Visit statuses|visit-statuses]
+* [Visit times](#visit-times)
+* [Visit locations](#visit-locations)
+* [Visit statuses](#visit-statuses)
 	* Global properties for visit statuses customization
-* [Visit notes availability|visit-notes-availability]
-* [Actual date validation|actual-date-validation]
-* [Enabling non-coded diagnoses|enabling-non-coded-diagnoses]
-* [Medication list|medication-list]
+* [Visit notes availability](#visit-notes-availability)
+* [Actual date validation](#actual-date-validation)
+* [Enabling non-coded diagnoses](#enabling-non-coded-diagnoses)
+* [Medication list](#medication-list)
 
 ## Visit types
 
