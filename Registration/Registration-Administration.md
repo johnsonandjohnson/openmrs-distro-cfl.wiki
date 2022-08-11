@@ -6,17 +6,17 @@ Both registerPatient and registerCaregiver apps are available from the "System A
 
 [[/uploads/reg24.png]]
 
-Registration forms are built-in apps and are not customizable. To provide a changed registration form, built-in app has to be stopped by the “stop” icon and a new app needs to be created.
+Registration forms are built-in apps and are not customizable. To provide a changed registration form, the built-in app has to be stopped by the “stop” icon and a new app needs to be created.
 
 [[/uploads/reg25.png]]
 
 ### Adding a new registration app
 
-At the top of managing apps page, the user can find the “Add App Definition” button which allows to add a new, customizable app to the implementation:
+At the top of "Managing Apps Definition" page, the user can find the “Add App Definition” button which allows to add a new, customizable app to the implementation.
 
 [[/uploads/reg26.png]]
 
-This button sends to the page allowing to add a new app, in this case, registration app:
+This button sends you to the page allowing to add a new app, in this case we added a new app for registration.
 
 [[/uploads/reg27.png]]
 
@@ -207,29 +207,29 @@ Exemplary app definition json for patient registration:
 	]
 	}
 	
-At this point, sections order, validation, type of fields (text fields, dropdowns, available options), fields names in the form can be applied –and edited in any moment.
+In this json object the order, validation, type of fields (text fields, dropdowns, available options) and fields names in the form can be applied –and edited in any moment.
 
 ### Consent validation
 
 Consent validation is activated by default, but by the suitable global property it can be turned off.
 
-To access global property, click “Manage Global Properties” button on the admin panel:
+To access the global property, click “Manage Global Properties” button on the admin panel.
 
 [[/uploads/reg28.png]]
 
-Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row:
+Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row.
 
 [[/uploads/reg29.png]]
 
-On the edit global property page change value from “true” to “false” and save it. This action will remove consent validation for both patient and caregiver.
+On the edit global property page change the value from “true” to “false” and save it. This action will remove consent validation for both patient and caregiver.
 
 ### Patient identifiers
 
 Some sections of the registration form allow adding identifiers to the patient profile.
 
-To connect desired fields with identifier, the UUID needs to be included in the part of app definition json referring to identifier.
+To connect the desired fields with the identifier, the UUID needs to be included in the part of the app definition json referring to the identifier.
 
-For example, Aadhar number available in this implementation, includes UUID for this identifier:
+For example, Aadhar number includes UUID for this identifier.
 
 	{
 		"legend":"Aadhar Number",
@@ -249,14 +249,14 @@ For example, Aadhar number available in this implementation, includes UUID for t
 	},
 	
 	
-Managing patients identifiers is available from advanced administration page in patients' section:
+Managing patients identifiers is available from the Advanced Administration page in patients' section.
 
 [[/uploads/reg29.1.png]]
 
 [[/uploads/reg30.png]]
 
-Manage identifier types page consists of a list of created identifier types that can be used in the OpenMRS implementation. This page allows creating a new identifier type as well.
+Manage Identifier Types page consists of a list of created identifier types that can be used in the OpenMRS implementation. This page allows creating a new identifier type as well.
 
-Mentioned Aadhar number is implemented with regex format. UUID for this patient identifier is marked on the screenshot below:
+Mentioned Aadhar number is implemented with regex format. UUID for this patient identifier is marked on the screenshot below.
 
 [[/uploads/reg31.png]]
