@@ -6,9 +6,9 @@
 * [Default message templates](#default-message-templates)
 * [Time zone](#time-zone)
 * [Flow and content of messages](#flow-and-content-of-messages)
-	* Adding new messages types
-		* How to define SQL for a service
-	* Steps after SQL implementation
+* [Add messages types](#add-message-types)
+	* How to define SQL for a service
+    * Steps after SQL implementation
 * [Consent validation](#consent-validation)
 	
 ## Patient and caregiver relation
