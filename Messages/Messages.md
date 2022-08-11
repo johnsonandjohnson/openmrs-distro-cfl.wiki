@@ -8,11 +8,11 @@
     * Patients
     * Caregivers
     * Page content
-    * Calendar settings
-    * Displayed messages
-    * Filtering
-    * Tabs
-    * Action buttons
+        * Calendar settings
+        * Displayed messages
+        * Filtering
+        * Tabs
+        * Action buttons
 * [Manage messages](#manage-messages)
     * Patient
     * Caregiver
@@ -20,13 +20,13 @@
     * Best contact time
     * Time zone
     * Edit messages
-    * Page content
-    * Setting available message types
-    * Setting adherence report daily
-    * Setting adherence report weekly
-    * Setting adherence feedback
-    * Setting health tips
-    * Setting visit reminder
+        * Page content
+        * Setting available message types
+        * Setting adherence report daily
+        * Setting adherence report weekly
+        * Setting adherence feedback
+        * Setting health tips
+        * Setting visit reminder
 * [Scheduling messages](#scheduling-messages)
     * Step 1 - Patient dashboard
     * Step 2 - Calendar overview
