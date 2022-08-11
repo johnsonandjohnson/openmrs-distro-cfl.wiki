@@ -73,17 +73,17 @@ The following bulleted list presents the list of Global Properties used by defau
 | *Description* | List of Spring beans which can be used in the SMS Velocity template inorder to be create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name. |
 | *Property format* | \<name\>:\<bean name\>,... |
 | *Default value* | patientService:patientService, cflPersonService:cflPersonService, messagesService:messages.messagingService, personService:personService, personDAO:personDAO, conceptDAO:conceptDAO, locationService:locationService, messagingGroupService:messages.messagingGroupService, openmrsContext:context, patientTemplateService:messages.patientTemplateService |
-| *Example of using* | Assume that this is the value of the global property: *“patSer:patientService”*, where *“patSer”* is the user-friendly name which can be used in Velocity template and *“patientService”* is the ID of the Spring Bean component.  
-  
-The service defined in that way can be used in the Velocity template. For instance:  
-  
-	Hello patient with ID 7, your age is $patSer.getPatient(7).getAge()  
-  
-**Note:** the above can be replaced with:  
-  
-	Hello patient this message is sent to, your age is $patient.getAge()  
-  
-This is because the variable $patientid always set to the patient being targeted in the message. |
+| *Example of using* | Assume that this is the value of the global property: *“patSer:patientService”*, where *“patSer”* is the user-friendly name which can be used in Velocity template and *“patientService”* is the ID of the Spring Bean component.
+>
+>The service defined in that way can be used in the Velocity template. For instance:
+>
+>Hello patient with ID 7, your age is $patSer.getPatient(7).getAge()
+>
+>**Note:** the above can be replaced with:
+>
+>Hello patient this message is sent to, your age is $patient.getAge()
+>
+>This is because the variable $patientid always set to the patient being targeted in the message. |
 
 *Description:*
 
