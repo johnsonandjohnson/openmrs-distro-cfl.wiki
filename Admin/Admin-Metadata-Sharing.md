@@ -2,9 +2,9 @@
 
 ## Introduction
 
-The metadata sharing module allows the exchange of all kinds of metadata (concepts, HTML forms, locations, roles, programs, etc.) between different OpenMRS installations. It supports metadata defined in the core as well as in modules provided appropriate handlers are registered. Conflicts between local and incoming metadata can be identified and resolved. The module can be used through both an API, and a web interface both.
+The metadata sharing module allows the exchange of all kinds of metadata (concepts, HTML forms, locations, roles, programs, etc.) between different OpenMRS installations. It supports metadata defined in the core as well as in modules provided appropriate handlers are registered. Conflicts between local and incoming metadata can be identified and resolved. The module can be used through both an API and a web interface.
 
-Any dependent metadata will be packaged along with the selected item. For example, if you select a concept with coded answers, it will package the initial concept with all of the coded answer concepts, class and datatype. If you select an HTML form, it will package the form along with the encounter type, and all concepts used on that form.
+Any dependent metadata will be packaged along with the selected item. For example, if you select a concept with coded answers, it will package the initial concept with all of the coded answer concepts, class and datatype. If you select an HTML form, it will package the form along with the encounter type and all concepts used on that form.
 
 More information about the Metadata Sharing module can be found on [the OpenMRS wiki page](https://wiki.openmrs.org/display/docs/metadata+sharing+module).
 
@@ -14,7 +14,7 @@ To export metadata, you need to go to "Export metadata” from "Advanced Adminis
 
 [[/uploads/admin8.1.png]]
 
-To create a metadata package you, need to click the "Create Package” button. 
+To create a metadata package, you need to click the "Create Package” button. 
 
 [[/uploads/admin8.2.png]]
 
@@ -27,16 +27,15 @@ Fill in the fields and click the "Next” button at the bottom. The "Select item
 [[/uploads/admin8.4.png]]
 
 From each item, you can choose export elements:
-
-* All, 
-* Non-retired, 
-* choose individually (if choosing this option, a table with metadata details is opened).
+* All
+* Non-retired
+* Choose individually (if choosing this option, a table with metadata details is opened)
 
 To add metadata, you need to mark a checkbox on its left side. After marking all the desired metadata, click "Save" to add them. 
 
 [[/uploads/admin8.5.png]]
 
-Selected item should be displayed in reviewed items with the rest of the links. Click the “Export” button to finish exporting the package. 
+The selected item should be displayed in reviewed items with the rest of the links. Click the “Export” button to finish exporting the package. 
 
 [[/uploads/admin8.6.png]]
 
