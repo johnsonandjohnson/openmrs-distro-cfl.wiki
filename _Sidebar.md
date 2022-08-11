@@ -2,7 +2,7 @@ Newly proposed menu
 
 v = reviewed by Geert
 
-[Home](/Home)
+[Home](./Home)
 
 **Admin Guide**
 
