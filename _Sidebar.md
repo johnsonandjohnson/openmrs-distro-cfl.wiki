@@ -19,7 +19,7 @@ v = reviewed by Geert
 * Messages
 	* [[v Messages|Messages-Administration]]
 	* [[v Ad Hoc Messages|Ad-Hoc-Messages]]
-	* [[Responsive Messaging|Messages-Responsive-Messaging]]
+	* [[v Responsive Messaging|Messages-Responsive-Messaging]]
 * [[Visits|Visits-Administration]]
 * Reports/Visualization
 	* [[Configure Reports|Reporting-ExcelTemplates]]
