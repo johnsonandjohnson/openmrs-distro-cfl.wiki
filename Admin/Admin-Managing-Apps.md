@@ -2,13 +2,12 @@
 
 ## Introduction
 
-To open managing apps page, click the “Manage Apps” button on the "System Administration" page.
+To open "Manage Apps" page, click the “Manage Apps” button on the "System Administration" page.
 
 More information about OpenMRS apps can be found here:
-
-* [System Administration - Manage Apps](https://wiki.openmrs.org/display/docs/System+Administration%3A+Manage+Apps) 
+* [System Administration - Manage Apps](https://wiki.openmrs.org/display/docs/System+Administration%3A+Manage+Apps)
 * [App Framework - Step by Step  Tutorial](https://wiki.openmrs.org/display/docs/App+Framework+Step+by+Step+Tutorial) 
-* [App Framework Module](https://wiki.openmrs.org/display/docs/App+Framework+Module) 
+* [App Framework Module](https://wiki.openmrs.org/display/docs/App+Framework+Module)
 
 [[/uploads/admin6.1.png]]
 
@@ -45,13 +44,13 @@ Below you can find a list of the built-in apps provided with implementation.
 | callflowsapp.basicCallflows | This app adds a Call Flows button under the System Administration subpage |
 | cfl.conditions | This app adds conditions widget on the patient dashboard |
 
-## Enabling/Disabling Apps
+## Enable/Disable apps
 
-Apps can be enabled by clicking the "play" icon and, on the other side, can be disabled by clicking the "stop" icon. Information about app status is displayed in the table.
+Apps can be enabled by clicking the "Play" icon and, on the other side, can be disabled by clicking the "Stop" icon. Information about app status is displayed in the table.
 
 [[/uploads/admin6.2.png]]
 
-## Adding a new App
+## Add app
 
 To add a new app, you need to click the "Add App Definition” button at the top. 
 
@@ -61,17 +60,17 @@ Add app definition screen appears with two fields – app ID and definition. To 
 
 [[/uploads/admin6.4.png]]
 
-## Editing Apps
+## Edit apps
 
-Custom defined apps are editable. You can edit an app by clicking the "pen" icon in the app definition row.
+Custom defined apps are editable. You can edit an app by clicking the "Pen" icon in the app definition row.
 
 [[/uploads/admin6.5.png]]
 
-Edit app definition page displays with editable app definition field where changes can be provided.
+"Edit App Definition" page displays with editable app definition field where changes can be provided.
 
 [[/uploads/admin6.6.png]]
 
-## Deleting Apps
+## Delete apps
 
 Custom-defined apps can be deleted by clicking the "X” icon in the row of the app.
 
