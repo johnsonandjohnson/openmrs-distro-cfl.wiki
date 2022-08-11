@@ -1,8 +1,23 @@
-# Visits Administration
+# Managing Visits
 
-## Managing visit types
+## Table of contents
+* [Visit types|visit-types]
+	* Add visit type
+	* Edit visit type
+	* Retire visit type
+	* Delete visit type
+* [Visit times|visit-times]
+* [Visit locations|visit-locations]
+* [Visit statuses|visit-statuses]
+	* Global properties for visit statuses customization
+* [Visit notes availability|visit-notes-availability]
+* [Actual date validation|actual-date-validation]
+* [Enabling non-coded diagnoses|enabling-non-coded-diagnoses]
+* [Medication list|medication-list]
 
-### Adding visit types
+## Visit types
+
+### Add visit type
 
 The "Visit Types" can be added per implementation by the admin user. To achieve this, the user needs to access System Administration -> Advanced Administration –> Visits -> Manage Visit Types page.
 
@@ -18,7 +33,7 @@ To create a new visit type, name and optionally description need to be provided.
 
 Created visit type will be accessible on the "Visit type" dropdowns on the scheduling and editing visit pages at the patient profile.Documentation regarding creating visit form is available [here](https://wiki.openmrs.org/display/docs/Html+Form+Entry+Module).
 
-### Editing visit type
+### Edit visit type
 
 To edit the visit type the user needs to click the "Name" of the visit type that needs changes. On this page, the user can edit the "Name" and the "Description" of the "Visit type".
 
@@ -26,7 +41,7 @@ To edit the visit type the user needs to click the "Name" of the visit type that
 
 Edited visit type will be accessible on the visit type dropdowns on the scheduling and editing visit pages in visits module available on general actions panel on patient’s dashboard.
 
-### Retiring visit type
+### Retire visit type
 
 On editing visit type page, the user can retire desired visit type. This means that visit type won’t be available on schedule/edit visit pages for patients.
 
@@ -40,7 +55,7 @@ Retired visit type can be unretired on editing visit type page.
 
 [[/uploads/vis5.7.png]]
 
-### Deleting visit type
+### Delete visit type
 
 Visit type can be deleted from the system on editing visit type page. This means complete removal of visit type and its form. 
 
@@ -48,13 +63,13 @@ Deleted visit type won’t be displayed on managing visit types page nor schedul
 
 **Note:** Visit type cannot be deleted if it is selected for any past visits. error “This object is being referenced and cannot be deleted forever “ will be shown in the UI screen.
 
-## Editing visit times
+## Visit times
 
 The default available visit times consist of:
 
 * morning
 * afternoon
-* evening.
+* evening
 
 Dropdown options for visit times can be edited by “visits.visit-times” global property. The value includes a comma-separated list of visit times. Those types are available on the visit time dropdown on scheduling and editing visit pages for patients.
 
@@ -68,7 +83,7 @@ The effect:
 
 [[/uploads/vis5.9.png]]
 
-## Editing visit locations
+## Visit locations
 
 The "Visit locations" available on the dropdown on scheduling and editing visit pages for patients are configured by adding visit tag to desired location. To acquire this, the user needs to open “Manage locations” link on the advanced administration page.
 
