@@ -22,7 +22,7 @@ In the "User Account Details"" section, "Username", "Locations", "User Role" and
 
 Username must be between 2 and 50 characters and only letters, digits, '.', '-', and '_' are allowed.
 It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox. This location will determine to which location this user can login and view visits.
-The user role will determine the type of account:
+The user role will determine the type of account.
 
 |     |  User Role |
 | --- | --- |
@@ -30,7 +30,7 @@ The user role will determine the type of account:
 | Analyst | Privilege Level: Analyst |
 | Doctor | Privilege Level: Doctor |
 
-Password needs to be at least 8 characters long and it should have at least one uppercase, one lowercase, one digit. Password should be retyped in the “Confirm Password” field.
+Password needs to be at least 8 characters long and it should have at least one uppercase, one lowercase and one digit. The password should be retyped in the “Confirm Password” field.
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login.
 
@@ -52,7 +52,7 @@ After clicking it, a user is redirected to the "Role Management" Page.
 
 [[/uploads/admin2.8.png]]
 
-### Adding New Role
+### Adding new role
 
 By clicking the “Add Role” link, you can add a new role.
 
@@ -62,25 +62,25 @@ On the "Add role" page, you need to fill in the “Role” and “Description”
 
 Each inherited role has some privileges, but you can also add privileges manually by marking appropriate checkboxes in the "Privileges" section.
 
-**Note:** privileges from inherited roles are visible only after the role is added).
+**Note:** Privileges from inherited roles are visible only after the role is added.
 
 [[/uploads/admin2.10.png]]
 
-After that, click the “Save Role” button at the bottom to add the Role.
+After that, click the “Save Role” button at the bottom to add the role.
 
-### Editing a Role
+### Edit role
 
-By clicking a link in the “Current Roles” table, you can edit a role which is represented in the link. After clicking the link, "Edit Role" page is displayed. On the "Edit Role" page, "Role description", "Inherited Roles" and "Privileges" can be changed. Privileges from Inherited Roles are greyed out and can’t be changed.
+By clicking a link in the “Current Roles” table, you can edit a role which is represented in the link. After clicking the link, the "Edit Role" page is displayed. On the "Edit Role" page, "Role description", "Inherited Roles" and "Privileges" can be changed. Privileges from inherited roles are greyed out and can’t be changed.
 
 [[/uploads/admin2.11.png]]
 
 [[/uploads/admin2.12.png]]
 
-After that, click “Save Role” button at the bottom to finish editing the Role.
+After that, click “Save Role” button at the bottom to finish editing the role.
 
-### Deleting a Role
+### Delete role
 
-To delete a Role, you need to mark the checkbox on the left from the Role link and click the “Delete Selected Roles” button at the bottom. If there is a user in the system that has a particular Role, this Role cannot be deleted.
+To delete a role, you need to mark the checkbox on the left from the Role link and click the “Delete Selected Roles” button at the bottom. If there is a user in the system that has a particular role, this role cannot be deleted.
 
 [[/uploads/admin2.13.png]]
 
@@ -102,7 +102,7 @@ Table below is created based on the requirements listed above and shows an overv
 | manage all the patient related activities (registration, adding diseases, treatment, messages, visits, lab results etc. also has permission to view patient alerts) | + |     | + |
 | configure the system | + |     |     |
 
-Based on the information above, the next table shows the relation between rolesand privileges. The reference application provides a default set of roles/privileges which can be used/extended as well.
+Based on the information above, the next table shows the relation between roles and privileges. The reference application provides a default set of roles/privileges which can be used/extended as well.
 
 | Permissions | Admin | Analyst | Doctor |
 | --- | --- | --- | --- |
