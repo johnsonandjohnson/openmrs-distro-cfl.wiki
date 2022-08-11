@@ -1,16 +1,12 @@
 # Ad Hoc Messages
 
-This page allows you to send ad hoc messages and define the content of built-in SMS and Calls that will be sent to the target patient population. 
+This page allows you to send ad hoc messages and define the content of built-in SMS and Calls that will be sent to the target patient population.
 
-To access the “Ad hoc Message” page, you need to select the “System Administration” and click the "Advanced Administration". In the legacy UI, navigate to "'"Ad hoc message"'" link in the "CFL Module" section.
-
-[[/uploads/adhoc-1.png]]
-
-[[/uploads/adhoc-2.png]]
+To access the “Ad hoc Message” page, go to the "Advanced Administration" page and clickon the "Ad hoc Message" link in the "CFL Module" section.
 
 [[/uploads/adhoc-3.png]]
 
-You will be then redirected to the “Ad hoc message” page.
+You will be  redirected to the “Ad hoc Message” page.
 
 [[/uploads/adhoc-4.png]]
 
@@ -24,18 +20,18 @@ First you have to define when you want to send the message. Choose a date from t
 
 For channel you can pick sms and/or call.
 
-For call, you need to pass the call Flow name of the message voicefile. This file will then be used for the call.
+For call, you need to pass the Call Flow name of the message voicefile. This file will then be used for the call.
 
-For SMS, you need to input the text using velocity template.
+For SMS, you need to input the text using a velocity template.
 
 [[/uploads/adhoc-6.png]]
 
-## Target Patients
+## Target patients
 
 Generally, there will be 3 types of filters from backend perspective (from user's perspective there will be no difference):
-1. Filters on Patient fields, e.g.: gender, date of birth
+1. Filters on patient fields, e.g.: gender, date of birth
    * Configurable via global parameter
-2. Filters on any Person Attribute, e.g.: Regimen ('Vaccination program'), LocationAttribute
+2. Filters on any person attribute, e.g.: Regimen ('Vaccination program'), LocationAttribute
    * Configurable via global parameter
 3. Special, calculated filters, e.g.: Number of received dosages (related to Regimen, calculated based on occurred visits of visit type configured by special global parameter, the parameter defines vaccination process - how many dosages, what visits, during which visit a vaccination is done)
 
