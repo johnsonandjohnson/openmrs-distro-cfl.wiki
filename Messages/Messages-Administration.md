@@ -37,7 +37,7 @@ Go to the "Messages" page via "System Administration" - Messages.
 
 [[/uploads/mes18.png]]
 
-"Messages Administration" page includes:
+"Messages" page includes:
 * Information about the time zone (UTC)
 * Best contact time for patients, caregivers and other relations (time picker)
 * Tabs with available messages types where you set the global defaults same as at the patient level
