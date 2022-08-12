@@ -1,6 +1,6 @@
 Newly proposed menu
 
-- = to be reviewed
+x = to be reviewed
 
 [Home](./Home)
 
@@ -20,28 +20,28 @@ Newly proposed menu
 	* [[Messages|Messages-Admin]]
 	* [[Visits|Visits-Administration]]
 	* Reports/Visualization
-		* [[- Configure Reports|Reporting-ExcelTemplates]]
-		* [[- Configure Report UI|Reporting-ReportInUI]]
-		* [[- Data Visualization|Data-Visualization]]
+		* [[x Configure Reports|Reporting-ExcelTemplates]]
+		* [[x Configure Report UI|Reporting-ReportInUI]]
+		* [[x Data Visualization|Data-Visualization]]
 	* [[Call Flows|Callflows]]
 	* [[ETL Lite|ETLLite]]
 	* [[SMS|SMS]]
-* [[- FAQ|FAQ]]
+* [[x FAQ|FAQ]]
 
 **User Guide**
 
-* [[- Registration|Registration]]
-* [[- Search|Patient-and-Caregiver-Interface-Searching-Feature]]
-* [[- Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
-* [[- Messages|Messages]]
-* [[- Allergies|Patient-and-Caregiver-Interface-Allergies]]
-* [[- Conditions|Patient-and-Caregiver-Interface-Conditions]]
-* [[- Programs|Patient-and-Caregiver-Interface-Programs]]
+* [[x Registration|Registration]]
+* [[x Search|Patient-and-Caregiver-Interface-Searching-Feature]]
+* [[x Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
+* [[x Messages|Messages]]
+* [[x Allergies|Patient-and-Caregiver-Interface-Allergies]]
+* [[x Conditions|Patient-and-Caregiver-Interface-Conditions]]
+* [[x Programs|Patient-and-Caregiver-Interface-Programs]]
 * Visits
-	* [[- Visits Module|Visits-Module]]
-	* [[- Managing Visits|Visits-Manage-Visits]]
-	* [[- Visit Notes|Visits-Notes]]
-	* [[- Visits Overview|Visits-Visit-Overview]]
+	* [[x Visits Module|Visits-Module]]
+	* [[x Managing Visits|Visits-Manage-Visits]]
+	* [[x Visit Notes|Visits-Notes]]
+	* [[x Visits Overview|Visits-Visit-Overview]]
 
 **Developer Guide**
 
