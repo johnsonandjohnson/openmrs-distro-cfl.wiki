@@ -1,4 +1,4 @@
-# Adding a new service to the Messages module
+# How to add a new service to the Messages module?
 
 ## Overview
 
