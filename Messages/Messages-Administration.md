@@ -33,7 +33,7 @@ Setting default templates feature is only accessible by the application administ
 
 Default settings are set for the particular implementation. 
 
-Go to the "Administration Messages" page via "System Administration" - Messages.
+Go to the "Messages" page via "System Administration" - Messages.
 
 [[/uploads/mes18.png]]
 
