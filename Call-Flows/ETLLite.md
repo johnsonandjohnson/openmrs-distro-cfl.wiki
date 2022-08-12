@@ -18,14 +18,10 @@
 	* Setup
 	* Extract
 	* Transform
-		* The Simplest Transform
-		* Final transformation
 	* Load
 	* Troubleshooting
 * [Advanced ETL](#advanced-etl)
 	* Velocity Template for Extract
-		* Event Driven On Demand Execution
-		* Scheduled Execution
 	* Multiple Mappings
 	* Import Failure Logging in ETL
 * [Reference](#reference)
