@@ -25,12 +25,7 @@ v = reviewed by Geert
 		* [[Data Visualization|Data-Visualization]]
 	* [[v Call Flows|Callflows]]
 	* [[v ETL Lite|ETLLite]]
-	* SMS
-		* [[SMS Module|SMS-Module]]
-		* [[Sending SMS|SMS-Sending-SMS]]
-		* [[SMS Settings|SMS-Settings]]
-		* [[SMS Logs|SMS-Logs]]
-		* [[SMS Events|SMS-Events]]
+	* [[SMS|SMS]]
 * FAQ
 	* [[How to work with messaging services|Technical-Manuals-How-do-messaging-services-work]]
 	* [[How to add a new service to the Messages Module|Technical-Manuals-Adding-a-new-service-to-the-messages-module]]
