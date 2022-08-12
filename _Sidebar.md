@@ -6,6 +6,9 @@ x = to be reviewed
 
 **Admin Guide**
 
+<details>
+<summary>Configuration</summary>
+
 * [[Introduction|Admin-Config]]
 * [[Registration|Registration-Administration]]
 * [[User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
@@ -16,17 +19,27 @@ x = to be reviewed
 * [[Notification Templates|Notification-Template]]
 * [[Apps|Admin-Managing-Apps]]
 * [[Global Properties|Admin-Global-Properties]]
-* Modules
-	* [[Messages|Messages-Admin]]
-	* [[Visits|Visits-Administration]]
-	* Reports/Visualization
-		* [[x Configure Reports|Reporting-ExcelTemplates]]
-		* [[x Configure Report UI|Reporting-ReportInUI]]
-		* [[x Data Visualization|Data-Visualization]]
-	* [[Call Flows|Callflows]]
-	* [[ETL Lite|ETLLite]]
-	* [[SMS|SMS]]
+</details>
+
+<details>
+<summary>Modules</summary>
+
+* [[Messages|Messages-Admin]]
+* [[Visits|Visits-Administration]]
+* Reports/Visualization
+	* [[x Configure Reports|Reporting-ExcelTemplates]]
+	* [[x Configure Report UI|Reporting-ReportInUI]]
+	* [[x Data Visualization|Data-Visualization]]
+* [[Call Flows|Callflows]]
+* [[ETL Lite|ETLLite]]
+* [[SMS|SMS]]
+</details>
+
+<details>
+<summary>Modules</summary>
+
 * [[x FAQ|FAQ]]
+</details>
 
 **User Guide**
 
