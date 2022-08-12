@@ -96,43 +96,39 @@ The next step is to write the service query itself - the logic behind the servic
 
 The query is executed by the system with a specific list of parameters set. At this stage, the difference between optimized and regular query (should_use_optimized_query column) comes to play.
 
-Regular service query parameters
+#### Regular service query parameters
 
 The regular service query will have the following parameter set during execution:
+* :patientId - the id of the patient. When the service executes it happens in the context of a patient - the message is intended for this patient or someone related to them.
+* :actorId - the actor id. The actor is the person that should physically receive the message. Often this will be the patient (so the value will be the same as for patientId), however in some cases this can be a caretaker for the patient. **Important:** Do not assume actorId will equal patientId. Actors have to have their entry in the person table, so this is the id of the person table.
+* :startDateTime/:endDateTime - **required**, parameters come from calendar view/scheduler or from patient_template_field_value. The query should return only the messages that need to be delivered in this time range.
+* :bestContactTime - this is the best contact time in a day for the given actor, and should be used as guidance when selecting the contact time.
+* All parameters from messages_template_field_value created in the previous step 
 
-- :patientId - the id of the patient. When the service executes it happens in the context of a patient - the message is intended for this patient or someone related to them.
-- :actorId - the actor id. The actor is the person that should physically receive the message. Often this will be the patient (so the value will be the same as for patientId), however in some cases this can be a caretaker for the patient. **Important:** Do not assume actorId will equal patientId. Actors have to have their entry in the person table, so this is the id of the person table.
-- :startDateTime/:endDateTime - **required**, parameters come from calendar view/scheduler or from patient_template_field_value. The query should return only the messages that need to be delivered in this time range.
-- :bestContactTime - this is the best contact time in a day for the given actor, and should be used as guidance when selecting the contact time.
-- All parameters from messages_template_field_value created in the previous step 
-
-Optimized service query parameters
+#### Optimized service query parameters
 
 The optimized service query will have the following parameter set during execution:
 
-- :startDateTime/:endDateTime - **required**, parameters come from calendar view/scheduler or from patient_template_field_value. The query should return only the messages that need to be delivered in this time range.
+* :startDateTime/:endDateTime - **required**, parameters come from calendar view/scheduler or from patient_template_field_value. The query should return only the messages that need to be delivered in this time range.
 
 The difference here is that the query is expected to return executions for all patients that should receive them – it will not be executed on a per patient basis.
 
 ### 4. Query construction
 
-Regular service query construction
+#### Regular service query construction
 
 Now we can start construction of the service query - its purpose is to return message executions in the given context (patient, actor, date range, etc. - see parameter descriptions in the previous section).
 
 Following example will show the creation of an Adherence report daily service.
 
-1. Returned value 
+#### 1. Returned value 
 
 The top level select has to return at least 4 parameters EXECUTION_DATE, MESSAGE_ID, CHANNEL_ID, STATUS_ID in that spelling. The query can return any number of parameters without specific order. 
 
-EXECUTION_DATE is the date time at which the message should be sent to the recipient through the appropriate channel.
-
-CHANNEL_ID is the channel through which this message should be delivered: SMS, Callflow or ‘Deactivate Service’ are options.
-
-STATUS_ID for new message should be null.
-
-The MESSAGE_ID is reserved for future use, and for now, it should always be equal to 1.
+* EXECUTION_DATE is the date time at which the message should be sent to the recipient through the appropriate channel.
+* CHANNEL_ID is the channel through which this message should be delivered: SMS, Callflow or ‘Deactivate Service’ are options.
+* STATUS_ID for new message should be null.
+* MESSAGE_ID is reserved for future use, and for now, it should always be equal to 1.
 
 All values of the extra columns returned by the query will be available to use as-is in the call flow and SMS templates.
 
@@ -145,16 +141,15 @@ SELECT EXECUTION_DATE,
         null AS STATUS_ID 
 ```
 
-Note that the service can execute in two context:
+Note that the service can execute in two contexts:
+* Scheduler
+* Calendar
 
-- Scheduler
-- Calendar
-
-The scheduler context will come with a date range in the future, and the service is expected to return upcoming executions in that period. These executions will be saved in the database and then executed.
+The scheduler context will come with a date range in the future and the service is expected to return upcoming executions in that period. These executions will be saved in the database and then executed.
 
 The calendar context is when a user looks at the messages for a given patient on the GUI. In that case, the date range can span over the future, past or both. The service should return past executions from the executions table instead of creating new ones – the reason being is that these message executions might have their fields such as status changed, for example (i.e. they were delivered to the recipient).
 
-2. DATES_LIST_10_DAYS 
+#### 2. DATES_LIST_10_DAYS 
 
 **1) What is it?**
 
