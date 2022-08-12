@@ -24,15 +24,7 @@ v = reviewed by Geert
 		* [[Configure Report UI|Reporting-ReportInUI]]
 		* [[Data Visualization|Data-Visualization]]
 	* [[v Call Flows|Callflows]]
-	* ETL Lite
-		* [[v Introduction|ETL-Lite-Module]]
-		* [[v Prerequisites|ETL-Lite-Prerequisites]]
-		* [[v Architecture|ETL-Lite-Architecture]]
-		* [[x Access Rights|ETL-Lite-Access-Rights]]
-		* [[v Interface|ETL-Lite-Interface]]
-		* [[v Process|ETL-Lite-Process]]
-		* [[v Advanced ETL|ETL-Lite-Advanced-ETL]]
-		* [[v Reference|ETL-Lite-Reference]]
+	* [[v ETL Lite|ETL-Lite]]
 	* SMS
 		* [[SMS Module|SMS-Module]]
 		* [[Sending SMS|SMS-Sending-SMS]]
