@@ -183,7 +183,7 @@ C) Next, we should merge the DATE with the best contact time. It should happen i
 SELECT TIMESTAMP(selected_date, :bestContactTime) AS EXECUTION_DATE 
 ```
 
-##### 3. Set other parameters
+#### 3. Set other parameters
 
 If you need additional fields (for example for the call flow that will process the messages), now is the time to get them by joining tables. Example: 
 
@@ -206,7 +206,7 @@ JOIN (
 
 Remember that the alias you set in the service query will be the key in the parameter map sent to the call flow.**
 
-##### 4. Final limiting of prediction
+#### 4. Final limiting of prediction
 
 You need to make sure that the data you return is in the range of startDateTime, endDateTime and there is no already scheduled message for the exact same time or later on the day, also you need to check if the service is not deactivated.  
 
@@ -247,7 +247,7 @@ BEGIN
 $$ 
 ```
 
-##### 5. Get all already scheduled messages to print on the calendar view
+#### 5. Get all already scheduled messages to print on the calendar view
 
 Finally, we need to get all already scheduled messages to print them on the calendar view if necessary – for the case when this query gets executed in the calendar context, where the date range can cover past dates. In that case we get the information from the message executions already scheduled instead of doing any calculations. Example:
 
@@ -277,7 +277,7 @@ UNION
         1 desc; 
 ```
 
-###### 6. Let's put it all together
+#### 6. Let's put it all together
 
 The complete regular service query for an Adherence report daily is below.
 
