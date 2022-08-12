@@ -1,8 +1,8 @@
 # How to add a new service to the Messages module?
 
-## Overview
+## Introduction
 
-This manual describes how to create a new Service in the Messages module. These services represent communication programs, such as pill reminders, visit reminders, etc., and allow enrolling patients into them. Patients enrolled in these services will receive communication from CFL based on the service definition through channels such as IVR, SMS, or WhatsApp.
+This manual describes how to create a new service in the Messages module. These services represent communication programs, such as pill reminders, visit reminders, etc., and allow enrolling patients into them. Patients enrolled in these services will receive communication from CFL based on the service definition through channels such as IVR, SMS or WhatsApp.
 
 CFL allows great flexibility when creating these services. This is done through creating appropriate SQL queries that will represent the service - this can be done at runtime, without any need of modifying the code or redeploying the platform.
 
@@ -10,9 +10,9 @@ CFL allows great flexibility when creating these services. This is done through 
 
 ### 1. Connect with the desired database
 
-Since you are most likely using MySQL as the database, you need to connect with it through an administration tool. This can be the *mysql* command line tool, but a graphical management tool , such as [MySQL Workbench](https://www.mysql.com/products/workbench/) can be used. 
+Since you are most likely using MySQL as the database, you need to connect with it through an administration tool. This can be the *mysql* command line tool, but also a graphical management tool, such as [MySQL Workbench](https://www.mysql.com/products/workbench/), can be used. 
 
-You need to connect with the *openmrs* database*.*
+You need to connect with the *openmrs* database.
 
 ### 2. Prepare service template entry
 
@@ -21,27 +21,26 @@ Managed services are defined within the *messages_template* table. You can take 
 ```mysql
 SELECT service_query, should_use_optimized_query, calendar_service_query, service_query_type, name FROM openmrs.messages_template; 
 ```
-Columns to set with their descriptions
+#### Columns to set with their descriptions
 
 The following columns need to be set in the message template you are going to create:
+* uuid - required by OpenMRS, UUID of the entry, unique, e.g. ***uuid()***
+* creator - required by OpenMRS, id of the user that created this entry, e.g. ***1*** (admin)
+* service_query - the query used for this template. Query construction will be described further in the document.
+* should_use_optimized_query – whether the service query is optimized to be executed once to get data for all patients, or its regular query executed once for each patient. Details are described in the query construction section.
+* calendar_service_query – the optional query to use when getting data to show on messages calendar view.
+* service_query_type - type of the query, currently only ***‘SQL’*** is supported.
+* date_created - required by OpenMRS, e.g.  ***‘2020-01-17 16:32:55’*** or ***now()*** 
+* name - the name of the service, e.g. ***‘Visit reminder’***
 
-- uuid - required by OpenMRS, UUID of the entry, unique, e.g. ***uuid()***
-- creator - required by OpenMRS, id of the user that created this entry, e.g. ***1*** (admin)
-- service_query - the query used for this template. Query construction will be described further in the document.
-- should_use_optimized_query – whether the service query is optimized to be executed once to get data for all patients, or its regular query executed once for each patient. Details are described in the query construction section.
-- calendar_service_query – the optional query to use when getting data to show on messages calendar view.
-- service_query_type - type of the query, currently only ***‘SQL’*** is supported.
-- date_created - required by OpenMRS, e.g.  ***‘2020-01-17 16:32:55’*** or ***now()*** 
-- name - the name of the service, e.g. ***‘Visit reminder’***
-
-Example query without optional columns:
+#### Example query without optional columns
 
 ```mysql
 INSERT INTO openmrs.messages_template 
 (uuid, service_query, service_query_type, date_created, name) 
 VALUES ( uuid(), 'SELECT \'empty\' FROM dual WHERE false;', 'SQL', now(), Visit reminder'); 
 ```
-Example query with optional columns:
+#### Example query with optional columns
 
 ```mysql
 INSERT INTO openmrs.messages_template 
@@ -60,40 +59,38 @@ SELECT name, mandatory, default_value, template_id, template_field_type
 FROM openmrs.messages_template_field; 
 ```
 
-The columns to set with their descriptions
+#### The columns to set with their descriptions
 
 These columns need to be set for each template field we create:
+* uuid - required by OpenMRS, UUID of the entry, unique, e.g. ***uuid()***
+* creator - required by OpenMRS, id of the user that created this entry, e.g. ***1*** (admin)
+* mandatory - tells us if this field is required, e.g. ***true***  
+* default_value - the default value of the field, e.g. ***‘Call’***
+* date_created - required by OpenMRS, e.g.  ***‘2020-01-17 16:32:55’*** or ***now()*** 
+* name - the name of the field, e.g. ***‘Start of messages’** will be displayed on the Messages edit site; also, that name will be used in the service query as a parameter - in the parameter name, spaces will be replaced by underscores (‘_’)*
+* template_id - the id the template, this should be the id of the template we created earlier
+* template_field_type - the type of the field, e.g. ***‘START_OF_MESSAGES’***. It defines the type of input shown for this field on the Messages *edit site.* The list of possible types is below.
 
-- uuid - required by OpenMRS, UUID of the entry, unique, e.g. ***uuid()***
-- creator - required by OpenMRS, id of the user that created this entry, e.g. ***1*** (admin)
-- mandatory - tells us if this field is required, e.g. ***true***  
-- default_value - the default value of the field, e.g. ***‘Call’***
-- date_created - required by OpenMRS, e.g.  ***‘2020-01-17 16:32:55’*** or ***now()*** 
-- name - the name of the field, e.g. ***‘Start of messages’** will be displayed on the Messages edit site; also, that name will be used in the service query as a parameter - in the parameter name, spaces will be replaced by underscores (‘_’)*
-- template_id - the id the template, this should be the id of the template we created earlier
-- template_field_type - the type of the field, e.g. ***‘START_OF_MESSAGES’***. It defines the type of input shown for this field on the Messages *edit site.* The list of possible types is below.
-
-Available field types
+#### Available field types
 
 These are the available field types that can be used by message template fields:
+* SERVICE_TYPE - radio button: Call/SMS/Deactivate service 
+* MESSAGING_FREQUENCY_DAILY_OR_WEEKLY_OR_MONTHLY - radio button Daily/Weekly/Monthly
+* MESSAGING_FREQUENCY_WEEKLY_OR_MONTHLY radio button Weekly/Monthly
+* DAY_OF_WEEK - checkbox multichoice Monday/Tuesday/Wednesday/Thursday/Friday/Saturday/Sunday
+* DAY_OF_WEEK_SINGLE - radio button Monday/Tuesday/Wednesday/Thursday/Friday/Saturday/Sunday
+* START_OF_MESSAGES - date picker
+* END_OF_MESSAGES  radio button No end date/date picker/After X times
+* CATEGORY_OF_MESSAGE - multichoice drop-down list of Health tip category
 
-- SERVICE_TYPE - radio button: Call/SMS/Deactivate service 
-- MESSAGING_FREQUENCY_DAILY_OR_WEEKLY_OR_MONTHLY - radio button Daily/Weekly/Monthly
-- MESSAGING_FREQUENCY_WEEKLY_OR_MONTHLY radio button Weekly/Monthly
-- DAY_OF_WEEK - checkbox multichoice Monday/Tuesday/Wednesday/Thursday/Friday/Saturday/Sunday
-- DAY_OF_WEEK_SINGLE - radio button Monday/Tuesday/Wednesday/Thursday/Friday/Saturday/Sunday
-- START_OF_MESSAGES - date picker
-- END_OF_MESSAGES  radio button No end date/date picker/After X times
-- CATEGORY_OF_MESSAGE - multichoice drop-down list of Health tip category
-
-Example query:
+#### Example query
 
 ```mysql
 INSERT INTO openmrs.messages_template_field 
 (name, mandatory, default_value, template_id, uuid, creator, date_created, template_field_type) 
 VALUES('Start of messages', false, '2020-01-30', 34, uuid(), 1, now(), 'START_OF_MESSAGES'); 
 ```
-Service query parameters
+#### Service query parameters
 
 The next step is to write the service query itself - the logic behind the service. The query is responsible for returning messages that should be sent to a given actor in a given time period.
 
