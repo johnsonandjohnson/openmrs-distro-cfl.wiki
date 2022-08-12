@@ -17,10 +17,7 @@ v = reviewed by Geert
 * [[v Apps|Admin-Managing-Apps]]
 * [[v Global Properties|Admin-Global-Properties]]
 * Modules
-	* Messages
-		* [[v Messages|Messages-Administration]]
-		* [[v Ad Hoc Messages|Ad-Hoc-Messages]]
-		* [[v Responsive Messages|Messages-Responsive-Messaging]]
+	* [[v Messages|Messages-Admin]]
 	* [[v Visits|Visits-Administration]]
 	* Reports/Visualization
 		* [[Configure Reports|Reporting-ExcelTemplates]]
