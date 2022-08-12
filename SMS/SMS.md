@@ -251,7 +251,7 @@ To any message received by the system, a following message will be sent:
 
 The example below shows the script with different response text depending on whether the sender's phone number is registered in the system or not.
  
-The global property `sms.velocity-template.context.beans.map` must be used to configure `cflPersonService` to be added to the Velocity context:
+The global parameter `sms.velocity-template.context.beans.map` must be used to configure `cflPersonService` to be added to the Velocity context:
 
     cflPersonService:cflPersonService
 
