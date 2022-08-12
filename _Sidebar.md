@@ -1,7 +1,3 @@
-Newly proposed menu
-
-x = to be reviewed
-
 [Home](./Home)
 
 **Admin Guide**
@@ -36,7 +32,7 @@ x = to be reviewed
 </details>
 
 <details>
-<summary>Modules</summary>
+<summary>FAQ</summary>
 
 * [[x FAQ|FAQ]]
 </details>
