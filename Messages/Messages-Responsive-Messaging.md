@@ -1,4 +1,4 @@
-# Responsive messaging
+# Responsive messages
 
 ## Two-way communication with WhatsApp
 
