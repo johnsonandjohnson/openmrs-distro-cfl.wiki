@@ -8,7 +8,7 @@
     * [Time zone](#time-zone)
     * [Flow and content of messages](#flow-and-content-of-messages)
     * [Add messages types](#add-message-types)
-    	* How to define SQL for a service
+        * How to define SQL for a service
         * Steps after SQL implementation
     * [Consent validation](#consent-validation)
 * [Adhoc messages](#ad-hoc-messages)
