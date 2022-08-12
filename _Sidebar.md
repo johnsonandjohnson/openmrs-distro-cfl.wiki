@@ -23,17 +23,7 @@ v = reviewed by Geert
 		* [[Configure Reports|Reporting-ExcelTemplates]]
 		* [[Configure Report UI|Reporting-ReportInUI]]
 		* [[Data Visualization|Data-Visualization]]
-	* Call Flows
-		* [[v Introduction|Call-Flows-Intro]]
-		* [[v Prerequisites|Call-Flows-Prerequisites]]
-		* [[v Architecture|Call-Flows-Architecture]]
-		* [[v Interface|Call-Flows-Interface]]
-		* [[v Providers|Call-Flows-Providers]]
-		* [[v Designer|Call-Flows-Designing-Callflows]]
-		* [[v Renderers|Call-Flows-Renderers]]
-		* [[v Troubleshooting|Call-Flows-Troubleshooting]]
-		* [[v FAQ|Call-Flows-FAQ]]
-		* [[v Reference|Call-Flows-Reference]]
+	* [[v Call Flows|Callflows]]
 	* ETL Lite
 		* [[v Introduction|ETL-Lite-Module]]
 		* [[v Prerequisites|ETL-Lite-Prerequisites]]
