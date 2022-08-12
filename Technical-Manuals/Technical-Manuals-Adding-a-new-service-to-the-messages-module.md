@@ -151,13 +151,13 @@ The calendar context is when a user looks at the messages for a given patient on
 
 #### 2. DATES_LIST_10_DAYS 
 
-**1) What is it?**
+##### 1) What is it?
 
 It is a view with one column of DATE type in format yyyy-mm-dd, the column name is *selected_date*. To prepare predictions of future messages sent to patients we have to generate Dates from now to a future time. When choosing the dates for messages, we should select them from this view. This view is limited to 10 days in the future. 
 
 There exists also a different view, a DATES_LIST, which contains 2000 days in the future. The usage of that view is discouraged because of the performance impact. 
 
-**2) Operation:**
+##### 2) Operation:
 
 A) First of all, we have to filter all of the dates from the DATE_LIST view by dateStartTime and dateEndTime params. Example:
 
