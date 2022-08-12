@@ -1,8 +1,7 @@
 # Managing Call Flows
 
-* [Scheduled messages](#scheduled-messages)
-* [Introduction](#Introduction) 
-* [Prerequisites](#Prerequisites) 
+* [Introduction](#introduction) 
+* [Prerequisites](#prerequisites) 
 	* Understanding of HTTP request-response cycle 
 	* Velocity Templates Primer 
 	* Underscore JS Templates Primer 
