@@ -22,13 +22,13 @@
 
 * [[Messages|Messages-Admin]]
 * [[Visits|Visits-Administration]]
+* [[Call Flows|Callflows]]
+* [[SMS|SMS]]
+* [[ETL Lite|ETLLite]]
 * Reports/Visualization
 	* [[x Configure Reports|Reporting-ExcelTemplates]]
 	* [[x Configure Report UI|Reporting-ReportInUI]]
 	* [[x Data Visualization|Data-Visualization]]
-* [[Call Flows|Callflows]]
-* [[ETL Lite|ETLLite]]
-* [[SMS|SMS]]
 </details>
 
 <details>
