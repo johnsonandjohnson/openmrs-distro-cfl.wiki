@@ -1,51 +1,51 @@
 Newly proposed menu
 
-v = reviewed by Geert
+- = to be reviewed
 
-[v Home](./Home)
+[Home](./Home)
 
 **Admin Guide**
 
-* [[v Introduction|Admin-Config]]
-* [[v Registration|Registration-Administration]]
-* [[v User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[v Relationships|Admin-Relationships]]
-* [[v Locations|Admin-Managing-Locations]]
-* [[v Countries|Admin-Managing-Countries]]
-* [[v Metadata|Admin-Metadata-Sharing]]
-* [[v Notification Templates|Notification-Template]]
-* [[v Apps|Admin-Managing-Apps]]
-* [[v Global Properties|Admin-Global-Properties]]
+* [[Introduction|Admin-Config]]
+* [[Registration|Registration-Administration]]
+* [[User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[Relationships|Admin-Relationships]]
+* [[Locations|Admin-Managing-Locations]]
+* [[Countries|Admin-Managing-Countries]]
+* [[Metadata|Admin-Metadata-Sharing]]
+* [[Notification Templates|Notification-Template]]
+* [[Apps|Admin-Managing-Apps]]
+* [[Global Properties|Admin-Global-Properties]]
 * Modules
-	* [[v Messages|Messages-Admin]]
-	* [[v Visits|Visits-Administration]]
+	* [[Messages|Messages-Admin]]
+	* [[Visits|Visits-Administration]]
 	* Reports/Visualization
-		* [[Configure Reports|Reporting-ExcelTemplates]]
-		* [[Configure Report UI|Reporting-ReportInUI]]
-		* [[Data Visualization|Data-Visualization]]
-	* [[v Call Flows|Callflows]]
-	* [[v ETL Lite|ETLLite]]
-	* [[v SMS|SMS]]
-* [[FAQ|FAQ]]
+		* [[- Configure Reports|Reporting-ExcelTemplates]]
+		* [[- Configure Report UI|Reporting-ReportInUI]]
+		* [[- Data Visualization|Data-Visualization]]
+	* [[Call Flows|Callflows]]
+	* [[ETL Lite|ETLLite]]
+	* [[SMS|SMS]]
+* [[- FAQ|FAQ]]
 
 **User Guide**
 
-* [[Registration|Registration]]
-* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
-* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
-* [[Messages|Messages]]
-* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
-* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
-* [[Programs|Patient-and-Caregiver-Interface-Programs]]
+* [[- Registration|Registration]]
+* [[- Search|Patient-and-Caregiver-Interface-Searching-Feature]]
+* [[- Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
+* [[- Messages|Messages]]
+* [[- Allergies|Patient-and-Caregiver-Interface-Allergies]]
+* [[- Conditions|Patient-and-Caregiver-Interface-Conditions]]
+* [[- Programs|Patient-and-Caregiver-Interface-Programs]]
 * Visits
-	* [[Visits Module|Visits-Module]]
-	* [[Managing Visits|Visits-Manage-Visits]]
-	* [[Visit Notes|Visits-Notes]]
-	* [[Visits Overview|Visits-Visit-Overview]]
+	* [[- Visits Module|Visits-Module]]
+	* [[- Managing Visits|Visits-Manage-Visits]]
+	* [[- Visit Notes|Visits-Notes]]
+	* [[- Visits Overview|Visits-Visit-Overview]]
 
 **Developer Guide**
 
-* [[v Installation Guide|Dev-Installation-Guide]]
+* [[Installation Guide|Dev-Installation-Guide]]
 
 =============
 
