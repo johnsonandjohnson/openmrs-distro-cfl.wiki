@@ -5,30 +5,30 @@
 	* Understanding of HTTP request-response cycle 
 	* Velocity Templates Primer 
 	* Underscore JS Templates Primer 
-* [Architecture](#Architecture) 
+* [Architecture](#architecture) 
 	* VoiceXML Interaction Sequence 
 	* CCXML Interaction Sequence 
-* [Interface](#Interface) 
-* [Providers](#Providers)
+* [Interface](#interface) 
+* [Providers](#providers)
 	* Minimal configuration required 
 	* Outbound call configuration 
 	* Call Queueing
 	* Deleting Providers 
-* [Designer](#Designer) 
+* [Designer](#designer) 
 	* Modelling the Call Flow 
 	* Using the inbuilt Test Runner 
 	* A Fun Experiment 
 	* Handling Conditionals 
 	* Call Flows Mastery 
-* [Renderers](#Renderers)
+* [Renderers](#renderers)
 	* Adding a Renderer 
 	* Building the Renderer Template 
 	* Flow Object Structure 
 	* Node Object Structure 
 	* Turning off Renderer
-* [Troubleshooting](#Troubleshooting) 
-* [FAQ](#FAQ) 
-* [Reference](#Reference) 
+* [Troubleshooting](#troubleshooting) 
+* [FAQ](#faq) 
+* [Reference](#reference) 
 	* Jump Syntax 
 	* List of variables available in Velocity Templates 
 	* List of static classes available in Velocity Templates 
@@ -143,7 +143,7 @@ It’s also possible to create a pure CCXML based interaction without Voice XML 
 8. Whenever call status change events happen, CCXML can be configured to invoke an HTTP request to the call flows module to update the current status:
     http://{server}:{port}/openmrs/ws/callflows/status/{callId}.vxml?status=..&reason=..
 
-See [Reference](#Reference) for a list of statusses that can be passed. The reason can be any textual string.
+See [Reference](#reference) for a list of statusses that can be passed. The reason can be any textual string.
 
 ## Interface
 
@@ -155,9 +155,9 @@ This adds the ability to design the call flows and to configure the IVR provider
 
 The interface includes links to:
 
-* [Designer](#Designer) to create and model call flows.
-* [Providers](#Providers) to configure IVR provider information and to inject Spring services.
-* [Renderers](#Renderers) to configure renderer templates that work in tandem with the call flow model in the designer view.
+* [Designer](#designer) to create and model call flows.
+* [Providers](#providers) to configure IVR provider information and to inject Spring services.
+* [Renderers](#renderers) to configure renderer templates that work in tandem with the call flow model in the designer view.
 
 [[/uploads/cf4.2.png]]
 
@@ -280,7 +280,7 @@ Enter the name of the node, for example, “entry” and click “+ Form”, fol
 
 [[/uploads/cf6.4.png]]
 
-You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the call flow model and generates the content of the user node. Check out [Renderers](#Renderers) for more information.
+You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the call flow model and generates the content of the user node. Check out [Renderers](#renderers) for more information.
 
 Since we want the caller to enter their preference for addition or multiplication, we need to add a field element. In the entry node, click the “+ Field” button. Enter field as operator and text as in the figure and watch the vxml interface as you type.
 
@@ -375,7 +375,7 @@ Click the “Save” to save the call flow.
 
 ### Call flows mastery 
 
-To design more complex call flows, you need to use the available Spring services in your application. These are set in the [Providers](#Providers) section and once set, they can be accessed in velocity as $myService.
+To design more complex call flows, you need to use the available Spring services in your application. These are set in the [Providers](#providers) section and once set, they can be accessed in velocity as $myService.
 
 ## Renderers
 
