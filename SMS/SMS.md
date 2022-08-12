@@ -41,7 +41,7 @@ The SMS module protects access to its functionality using an SMS module Privileg
 
 [[/uploads/sms1.2.png]]
 
-## Sending SMS
+## Send SMS
 
 ### Send a test SMS
 
