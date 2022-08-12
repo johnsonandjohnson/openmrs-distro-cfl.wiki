@@ -15,7 +15,7 @@
     * [Parameters](#parameters)
     * [Target patients](#target-patients)
 * [Responsive messages](#responsive-messages)
-* [Two-way communication with WhatsApp](#responsive-messages)
+    * [Two-way communication with WhatsApp](#responsive-messages)
     * [Message from number not recognized](#message-from-number-not-recognized)
     * [Message from number that is recognized](#message-from-number-that-is-recognized)
 
