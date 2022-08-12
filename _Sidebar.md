@@ -24,7 +24,7 @@ v = reviewed by Geert
 		* [[Configure Report UI|Reporting-ReportInUI]]
 		* [[Data Visualization|Data-Visualization]]
 	* [[v Call Flows|Callflows]]
-	* [[v ETL Lite|ETL-Lite]]
+	* [[v ETL Lite|ETLLite]]
 	* SMS
 		* [[SMS Module|SMS-Module]]
 		* [[Sending SMS|SMS-Sending-SMS]]
