@@ -70,7 +70,7 @@ More information about that will be described in the following subsections.
 
 ## Download the distribution files
 
-The distribution files are available under the following link: [[https://bitbucket.org/soldevelo/cfl-openmrs/get/dev.zip]]
+The distribution files are available under the following link: [[https://github.com/johnsonandjohnson/openmrs-distro-cfl/archive/refs/heads/main.zip]]
 
 ### Docker compose file
 
