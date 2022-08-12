@@ -25,7 +25,7 @@ v = reviewed by Geert
 		* [[Data Visualization|Data-Visualization]]
 	* [[v Call Flows|Callflows]]
 	* [[v ETL Lite|ETLLite]]
-	* [[SMS|SMS]]
+	* [[v SMS|SMS]]
 * [[FAQ|FAQ]]
 
 **User Guide**
