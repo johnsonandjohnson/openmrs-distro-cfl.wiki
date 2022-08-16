@@ -1,11 +1,11 @@
 # Table of contents
 
 * [Configure reports via report definition](#configure-reports-via-report-definition)
-	* [Introduction report definitions](#[introduction-report-definitions)
+	* [Introduction report definitions](#introduction-report-definitions)
 	* [Create dataset](#create-dataset)
 	* [Create report](#create-report)
 * [Configure reports in UI](#configure-reports-in-ui)
-	* [Introduction apps](#[introduction-apps)
+	* [Introduction apps](#introduction-apps)
 	* [Define structure](#define-structure)
 * [Define report](#define-report)
 * [Excel templates](#excel-templates)
