@@ -31,9 +31,9 @@ The configuration of an export package informs the system what objects to export
     [[/uploads/Metadata-export.3.png]]
 
 2. In the second step, you decide which objects need to be included in the package. Clicking “Add metadata to package” button shows the list of all object categories which can be exported. To select objects for export click one of these:
-    1. “Add all” – adds all objects of the given category
-    2. “Add non-retired” – adds all objects of the given category which ware not deleted
-    3. “Choose individually” – allows selection of individual objects within the category
+    a. “Add all” – adds all objects of the given category
+    b. “Add non-retired” – adds all objects of the given category which ware not deleted
+    c. “Choose individually” – allows selection of individual objects within the category
 
     The list of all CfL-relevant objects is covered in chapter “(CfL Metadata)(#cfl-metadata)”. Most users should choose option 2 (**Warning**: Always use option 1 for role category!).
     When all objects you want to export are added, click “Export” to begin the last step.
