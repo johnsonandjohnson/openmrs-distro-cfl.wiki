@@ -57,7 +57,7 @@ This is a reminder of an upcoming visit.
 
 ## Health tip
 
-* HEALTH_TIP_ID - a comma separated list of health tip IDs for health tips that should be sent. Health tips are stored as concepts in OpenMRS, so this should match their concept ID. This list should not contain health tips that were played during the last call (see explanation below).
+* **HEALTH_TIP_ID** - a comma separated list of health tip IDs for health tips that should be sent. Health tips are stored as concepts in OpenMRS, so this should match their concept ID. This list should not contain health tips that were played during the last call (see explanation below).
 
 **Important:** The quantity of health tips which a patient should receive during one call should be configurable, so assume that there are three health tips per one call, so this service should return three health tips from a list of 15 that should be played during next call. In the next call, the next three health tips should be played, so the service should return next three tips of the remaining 12 health tips and so on. Order of returning health tips should be based on values from "*sort_weight*" column in the "*concept_set*" table.
 
