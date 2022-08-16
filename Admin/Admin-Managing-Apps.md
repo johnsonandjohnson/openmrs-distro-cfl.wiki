@@ -1,4 +1,4 @@
-# Managing Apps
+# Apps
 
 ## Introduction
 
