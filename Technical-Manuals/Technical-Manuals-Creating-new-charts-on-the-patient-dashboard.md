@@ -22,11 +22,11 @@ First, we need to add a new data set definition with the SQL query that will be 
 
 1. Go to *System Administration*
 
-[[/uploads/create-charts.3.png]]
+[[/uploads/admin1.1.png]]
 
 2. Select *Advanced Administration*
 
-[[/uploads/create-charts.4.png]]
+[[/uploads/admin1.2.png]]
 
 3. Select *Data Set Definitions* under *Manager Report Definitions*
 
