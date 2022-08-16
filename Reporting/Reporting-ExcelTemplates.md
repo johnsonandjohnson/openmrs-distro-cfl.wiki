@@ -25,7 +25,7 @@ First select the dataset(s) you want to work on by adding a dataset of OpenMRS (
 
 [[/uploads/Reports_Nav4.png]]
 
-Then choose format you need. If you just need an export of the dataset, you can choose csv or excel (default) and the report will generate the full dataset in that format. If this is enough, you can save the report and immedialy go the the second part "Configure reports UI". If you want to use excel template, go to the next step of this documentation
+Then choose the format you need. If you just need an export of the dataset, you can choose "CSV" or "Excel (Default)" and the report will generate the full dataset in that format. If this is enough, you can save the report and immedialy go the the second part "Configure reports UI". If you want to use excel template, go to the next step of this documentation
 
 [[/uploads/Reports_Nav5.png]]
 
