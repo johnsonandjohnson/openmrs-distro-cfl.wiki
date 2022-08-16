@@ -1,4 +1,4 @@
-# Managing Call Flows
+# Call Flows
 
 * [Introduction](#introduction) 
 * [Prerequisites](#prerequisites) 
