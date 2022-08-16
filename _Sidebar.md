@@ -25,10 +25,7 @@
 * [[Call Flows|Callflows]]
 * [[SMS|SMS]]
 * [[ETL Lite|ETLLite]]
-* Reports/Visualization
-	* [[x Configure Reports|Reporting-ExcelTemplates]]
-	* [[x Configure Report UI|Reporting-ReportInUI]]
-	* [[x Data Visualization|Data-Visualization]]
+* [[Reports|Reports]]
 </details>
 
 <details>
