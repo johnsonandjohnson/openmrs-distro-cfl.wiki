@@ -1,4 +1,4 @@
-# SMS Module
+# SMS
 
 ## Table of contents
 
