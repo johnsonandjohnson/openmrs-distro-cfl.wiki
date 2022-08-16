@@ -1,4 +1,4 @@
-# Managing Relationships
+# Relationships
 
 ## Introduction
 
