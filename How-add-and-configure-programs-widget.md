@@ -57,22 +57,16 @@ Apart from these two icons, if the patient has an active program, a label with s
       }
    ]
 }
-        ```
+```
 
-        The most important part of above configuration is 'programMapList' section. There are three properties:  
+The most important part of above configuration is 'programMapList' section. There are four properties:
 
-        `name` - the name of a program we added in point 1.
+* **name** - the name of a program we added in point 1
+* **programFormUuid** - the uuid of the form related to the program (This uuid is available at the beginning of the related html form)
+* **discontinuationFormUuid** - the uuid of form related to the discontinuation program
+* **enterModeOnly** - after enrolling the patient to the program there is an option to edit the form from patient dashboard by clicking the pencil icon. This flag determines if the user is redirected to the form in "Enter" or "Edit" mode. Default behaviour should be redirecting the user to the form in "Edit" mode, but because of some specific requirements it is also possible to redirect to "Enter" mode.
 
-`programFormUuid` - the uuid of form related to the program. This uuid is available at the beginning of the related html form  
-
-`discontinuationFormUuid` - the uuid of form related to the discontinuation program
-
-`enterModeOnly` - after enrolling the patient to the program there is an option to edit the form from patient dashboard 
-clicking pencil icon. This flag determines if user is redirected to form in enter or edit mode. 
-Default behaviour should be redirecting user to form in edit mode but because of some specific requirements it is also possible 
-to redirect to enter mode
-
-If we add a new program to the system we have to update this app definition by simply adding configuration for the new program:
+If we add a new program to the application we have to update this app definition by simply adding configuration for the new program:
 ```
 {
    "name":"New_program_name",
@@ -81,11 +75,11 @@ If we add a new program to the system we have to update this app definition by s
  }
 ```
 
-Additional notes: 
-1. If we add a new program then programs widget app definition must be updated with the new configuration of the newly added program, otherwise patient's dashboard page will not load successfully.
-2. Each program should consist of two forms - main program form and form for program discontinuation.
-3. Always make sure that related forms are properly implemented - especially when it comes to all uuid values:
-   1. `programFormUuid` and `discontinuationFormUuid` from configuration point to the form uuids (not htmlform uuids!)
-   2. program form (htmlform in this case) must have `enrollInProgram` tag in its implementation that points to program uuid. Without this tag patient will not be enrolled to the program
-   3. discontinuation form (htmlform in this case) must have `completeProgram` tag in its implementation that point to program uuid. Without this tag patient program will not be completed
-   4. at the beginning of each htmlform is `htmlform` tag which includes formUuid, formName, formEncounterType, formVersion - make sure there are correct values set
+**Additional notes**:
+1. If we add a new program, then the programs widget app definition must be updated with the new configuration of the newly added program, otherwise patient's dashboard page will not load successfully.
+2. Each program should consist of two forms: the main program form and the form for program discontinuation.
+3. Always make sure that related forms are properly implemented, especially when it comes to all uuid values:
+    * **programFormUuid** and **discontinuationFormUuid** from configuration point to the form uuids (not htmlform uuids!)
+    * The program form (htmlform in this case) must have the **enrollInProgram** tag in its implementation that points to the program uuid (without this tag the patient will not be enrolled to the program)
+    * The discontinuation form (htmlform in this case) must have the **completeProgram** tag in its implementation that points to the program uuid (without this tag the patient program will not be completed)
+    * The beginning of each htmlform has the `htmlform` tag which includes formUuid, formName, formEncounterType, formVersion (make sure there are correct values set)
