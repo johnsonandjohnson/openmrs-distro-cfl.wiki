@@ -144,7 +144,7 @@ System Administration -> Advanced Administration -> Manage Report Definitions se
 
 3. The report's uuid will be in the url.
 
-## Create Global Property
+## Create Global Properties
 
 Create global property named cflui.reportsForDataVisualizationConfiguration.uuid.list that contain the report uuids that you want to configure for data visualization.
 
