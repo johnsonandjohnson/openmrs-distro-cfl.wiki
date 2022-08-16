@@ -1,4 +1,4 @@
-# Managing Messages
+# Messages
 
 ## Table of contents
 
