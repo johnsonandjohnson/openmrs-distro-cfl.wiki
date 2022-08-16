@@ -30,15 +30,15 @@ First, we need to add a new data set definition with the SQL query that will be 
 
 3. Select *Data Set Definitions* under *Manager Report Definitions*
 
-[[/uploads/create-charts.5.1.png]]
+    [[/uploads/create-charts.5.1.png]]
 
 4. Click the ‘+’ icon next to **SQL Dataset** to add a new data set definition 
 
-[[/uploads/create-charts.6.png]]
+    [[/uploads/create-charts.6.png]]
 
 5. Give the data set a name and description and click "Submit"
 
-[[/uploads/create-charts.7.png]]
+    [[/uploads/create-charts.7.png]]
 
 5. Enter an SQL query in the form. You need to follow a few pointers when creating the query:
 * The query must return integer values (most often these are count(\*) functions)
@@ -66,11 +66,11 @@ The next step is to add a new app JSON file with the dashboard configuration. Th
 1. Go to *System Administration*
 2. Select *Manage Apps*
 
-[[/uploads/create-charts.9.png]]
+    [[/uploads/create-charts.9.png]]
 
 3. Select *Add App Definition*
 
-[[/uploads/create-charts.10.png]]
+    [[/uploads/create-charts.10.png]]
 
 4. Enter the JSON in the *Definition" field
 
