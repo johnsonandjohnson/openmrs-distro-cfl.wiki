@@ -59,7 +59,7 @@ To get the package immediately after export completes, click the “package” l
 
 To get the package later, navigate to the Metadata Module export page, select the package you want to download by clicking its name. It will redirect you to the package’s overview page, then click on the "download" icon.
 
-[[/uploads/metadata-download-export-package-from-main-menu.png]]
+[[/uploads/metadata-download-export-package-from-main-menu.gif]]
 
 ### Import package
 
@@ -72,7 +72,6 @@ The import process consists of four steps:
 
     [[/uploads/Metadata-export.8.png]]
     [[/uploads/Metadata-export.9.png]]
-
     [[/uploads/Metadata-export.10.png]]
 
 3. At the third step, you can customize the import mode (**Warning**: If your import contains Location or PersonAttributeType, it is advised to use “Omit” option at the “Exact Match” section). Check the “Skip Assessing” option and click the “Next” button. Optionally, leaving the “Skip Assessing” option unchecked leads the user to the page which shows an overview of all individual objects which will be imported into the system and their respective import mode (whether it’s a new object or edited object) and allows to customize the import for each individual object.
