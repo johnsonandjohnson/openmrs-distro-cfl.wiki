@@ -90,27 +90,27 @@ The import process consists of four steps:
 
 This chapter contains a list of all exportable object categories which are relevant in the Connect for Life™ application.
 
-- **Apps (User)** – the custom app configuration, extension points, e.g.: Additional links on a Patient’s dashboard.
-- **Apps State (All)** – the state (enabled or disabled) of custom and build-in app configurations, e.g.:  Disabling apps build-in into OpenMRS which are not used by particular implementation of the Connect for Life™. 
-- **CallFlow** – the Call flow designs. 
-- **CallFlow Renderer** – the Call flow renderers.
-- **Concept** – the Concepts directory. Includes all Concepts and any related object.
-- **EncounterType** – the Encounter types.
-- **Flag** – the configuration of Flag to apply to Patient if some criteria are met, e.g.: “Missed last 3 visits” flag when user has 3 or more last visits in status “Missed”.
-- **Form** – the configuration of visit’s form. Includes any related object. Usually, should be selected for export together with the HtmlForm.
-- **Global Property** – the settings of the application, it contains all the settings in the system.
-- **HtmlForm** – the configuration of visit’s form. Includes any related object. Usually, should be exported together with the Form.
-- **Location** – the list of available Locations (**Warning:** if your metadata package contains Locations, it’s advised to use “Omit” option for the Exact matches.
-- **LocationAttributeType** – the list of available attributes of a Location.
-- **Mapping** – the ETL Lite Mappings.
-- **PatientIdentifierType** – the list of available Patient Identifiers, e.g.: ART Number.
-- **PersonAttributeType** – the list of available types of Person attributes, e.g.: Telephone number, Best contact time.
-- **RelationshipType** – the list of available types of relationship between Patients or/and Persons in the system, e.g.: Caregiver to Patient relation.
-- **ReportDesign** – the Report designs.
-- **ReportDesignResource** – the configuration of Report resources.
-- **LocationTag** – the list of available Location Tags, e.g.: Visit Location Tag for locations where visits can happen.
-- **Role** – the list of all Roles in the system (**Warning**, do not use “Add non-retired” option!).
-- **SMS Provider Template** – the list of available Provider Configuration templates, each template allows administrator to configure specific SMS providers, e.g.: a template for configuring turnIO connection.
-- **Template** – the Messages Template configuration, e.g.: a Visit reminder template.
-- **VisitType** – the list of available types of visits.
-- **VisitAttributeType** – the list of available types of attributes a visit can have.
+* **Apps (User)** – the custom app configuration, extension points, e.g. Additional links on a Patient’s dashboard
+* **Apps State (All)** – the state (enabled or disabled) of custom and build-in app configurations, e.g. Disabling apps build-in into OpenMRS which are not used by particular implementation of the Connect for Life™
+* **CallFlow** – the call flow designs
+* **CallFlow Renderer** – the call flow renderers
+* **Concept** – the concepts directory (Includes all concepts and any related object)
+* **EncounterType** – the encounter types
+* **Flag** – the configuration of flag to apply to the patient if some criteria are met, e.g. “Missed last 3 visits” flag when user has 3 or more last visits in status “Missed”
+* **Form** – the configuration of visit’s form (Includes any related object, usually should be selected for export together with the HtmlForm)
+* **Global Property** – the settings of the application (Includes all the settings in the system)
+* **HtmlForm** – the configuration of visit’s form (Includes any related object, usually should be exported together with the form)
+* **Location** – the list of available locations (**Warning:** if your metadata package contains locations, it’s advised to use “Omit” option for the exact matches)
+* **LocationAttributeType** – the list of available attributes of a location
+* **Mapping** – the ETL Lite mappings
+* **PatientIdentifierType** – the list of available patient identifiers, e.g. ART Number
+* **PersonAttributeType** – the list of available types of person attributes, e.g. Telephone number, Best contact time
+* **RelationshipType** – the list of available types of relationship between patients or/and persons in the system, e.g. Caregiver to Patient relation
+* **ReportDesign** – the report designs
+* **ReportDesignResource** – the configuration of report resources
+* **LocationTag** – the list of available location tags, e.g. Visit Location Tag for locations where visits can happen
+* **Role** – the list of all roles in the system (**Warning:** do not use “Add non-retired” option!)
+* **SMS Provider Template** – the list of available provider configuration templates, each template allows the administrator to configure specific SMS providers, e.g. a template for configuring turnIO connection
+* **Template** – the messages template configuration, e.g. a Visit reminder template
+* **VisitType** – the list of available types of visits
+* **VisitAttributeType** – the list of available types of attributes a visit can have
