@@ -13,7 +13,7 @@
 	* [Configuration of the Excel file](#configuration-of-the-excel-file)
 		* [Dynamic pivot tables and charts](#dynamic-pivot-tables-and-charts)
 		* [Table range in pivot table](#table-range-in-pivot-table)
-		* [Slicers & timelines](#slicers-&-timelines)
+		* [Slicers & timelines](#slicers--timelines)
 * [Data Visualization](#data-visualization)
 	* [Uuid of the report](#uuid-of-the-report)
 	* [Create Global Properties](#create-global-properties)
