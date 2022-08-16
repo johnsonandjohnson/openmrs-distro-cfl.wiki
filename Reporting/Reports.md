@@ -14,7 +14,7 @@
 		* [Dynamic pivot tables and charts](#dynamic-pivot-tables-and-charts)
 		* [Table range in pivot table](#table-range-in-pivot-table)
 		* [Slicers & timelines](#slicers-&-timelines)
-* [Data Visualization
+* [Data Visualization](#data-visualization)
 	* [Uuid of the report](#uuid-of-the-report)
 	* [Create Global Properties](#create-global-properties)
 	* [Add Data Visualization links to Metadata Apps configuration](#add-data-visualization-links-to-metadata-apps-configuration)
