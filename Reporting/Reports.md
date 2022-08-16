@@ -1,4 +1,4 @@
-* Reports
+# Reports
 
 ## Table of contents
 
