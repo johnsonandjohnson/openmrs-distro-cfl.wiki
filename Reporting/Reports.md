@@ -1,11 +1,11 @@
 # Table of contents
 
-* [Configure Reports](#configure-reports)
-	* [Introduction](#[introduction)
+* [Configure reports](#configure-reports)
+	* [Introduction report definitions](#[introduction-report-definitions)
 	* [Create dataset](#create-dataset)
 	* [Create report](#create-report)
-* [Configure report in UI](#configure-report-in-ui)
-	* [Introduction](#[introduction)
+* [Configure reports in UI](#configure-reports-in-ui)
+	* [Introduction apps](#[introduction-apps)
 	* [Define structure](#define-structure)
 * [Define report](#define-report)
 * [Excel templates](#excel-templates)
@@ -25,9 +25,9 @@
 	    * [An example of data visualization in a line chart](#an-example-of-data-visualization-in-a-line-chart)
     	* [An example of data visualization in a bar chart](#an-example-of-data-visualization-in-a-bar-chart)
 
-# Configure Reports
+# Configure reports via report definition
 
-## Introduction
+## Introduction report definitions
 
 The reporting administration can be found using the following path from the home page:
 System Administration -> Advanced Administration -> Manage Report Definitions.
@@ -58,7 +58,7 @@ Then choose the format you need. If you just need an export of the dataset, you 
 
 ## Configure report in UI
 
-### Introduction
+### Introduction apps
 
 The reporting administration can be found using the following path from the home page:
 System Administration -> Manage Apps -> cfl.reportingui.reports -> edit
