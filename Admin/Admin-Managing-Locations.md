@@ -1,4 +1,4 @@
-# Managing Locations
+# Locations
 
 ## Introduction
 
