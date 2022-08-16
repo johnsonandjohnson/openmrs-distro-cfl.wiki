@@ -19,11 +19,11 @@
 	* [Create Global Properties](#create-global-properties)
 	* [Add Data Visualization links to Metadata Apps configuration](#add-data-visualization-links-to-metadata-apps-configuration)
 	* [Manage Data Visualization Configuration](#manage-data-visualization-configuration)
-	* [An example of a line chart configuration](#an-example-of-a-line-chart-configuration)
-	* [An example of a bar chart configuration](#an-example-of-a-bar-chart-configuration)
+	    * [An example of a line chart configuration](#an-example-of-a-line-chart-configuration)
+	    * [An example of a bar chart configuration](#an-example-of-a-bar-chart-configuration)
 	* [Manage Data Visualization](#manage-data-visualization)
-	* [An example of data visualization in a line chart](#an-example-of-data-visualization-in-a-line-chart)
-	* [An example of data visualization in a bar chart](#an-example-of-data-visualization-in-a-bar-chart)
+	    * [An example of data visualization in a line chart](#an-example-of-data-visualization-in-a-line-chart)
+    	* [An example of data visualization in a bar chart](#an-example-of-data-visualization-in-a-bar-chart)
 
 # Configure Reports
 
@@ -249,11 +249,11 @@ Manage Data Visualization Configuration page is used to configure selected repor
 
 13. The save button saves the configuration if all fields except the description are filled, otherwise an error message appears and empty fields are highlighted.
 
-## An example of a line chart configuration
+### An example of a line chart configuration
 
 [[/uploads/Line_Chart_Configuration_Example.png]]
 
-## An example of a bar chart configuration
+### An example of a bar chart configuration
 
 [[/uploads/Bar_Chart_Configuration_Example.png]]
 
@@ -289,10 +289,10 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 9. The download csv button allows you to download a csv file with the data that is mapped on the chart with active filters.
 
-## An example of data visualization in a line chart
+### An example of data visualization in a line chart
 
 [[/uploads/Line_Chart_Visualization.png]]
 
-## An example of data visualization in a bar chart
+### An example of data visualization in a bar chart
 
 [[/uploads/Bar_Chart_Visualization.png]]
