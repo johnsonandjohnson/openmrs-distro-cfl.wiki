@@ -24,7 +24,7 @@ The metadata package export page allows the creation of an export package and co
 
 The configuration of an export package informs the system what objects to export and creates the downloadable file. The configuration consists of the three steps:
 
-1. At the "Metadata Export" page, click “Create Package” action, decide upon "Name" and "Description" of the package (it cannot be changed later) and click the “Next” button to continue to the second step.
+1. At the "Metadata Export" page, click “Create Package” button, decide upon "Name" and "Description" of the package (it cannot be changed later) and click the “Next” button to continue to the second step.
 
     [[/uploads/Metadata-export.2.png]]
 
@@ -45,56 +45,54 @@ The configuration of an export package informs the system what objects to export
 
 [[/uploads/Metadata-export.6.png]]
 
-*These three steps are shown here:*
+The above steps are shown here:
 
 [[/uploads/metadata-configure-export-package.gif]]
 
 ### Download export package
 
-*For a video showing this process, see: Movies/03-Download-package-from-result.gif and Movies/04-Download-from-main-menu.gif*
+The export package is a ZIP file containing exported metadata. It can be downloaded immediately after exporting or later.
 
-The export package is a ZIP file containing exported Metadata, it can be downloaded immediately after exporting or later.
+To get the package immediately after export completes, click the “package” link visible on the package export result page. The link will redirect you to the package overview page, then click on the "download" icon.
 
-To get the package immediately after export completes, click the “package” link visible on the package export result page. The link will redirect you to the package overview page, then click on the download icon.
+[[/uploads/metadata-download-export-package-from-result.gif]]
 
-To get the package later, navigate to the Metadata Module export page, select the package you want to download by clicking its name. It will redirect you to the package’s overview page, then click on the download icon.
+To get the package later, navigate to the Metadata Module export page, select the package you want to download by clicking its name. It will redirect you to the package’s overview page, then click on the "download" icon.
 
-[[/uploads/Metadata-export.7.png]]
+[[/uploads/metadata-download-export-package-from-main-menu.png]]
 
 ### Import package
 
-*For a video showing this process, see: Movies/05-Import-metadata-package.gif*
-
-Once you have your Metadata package file – a ZIP – you are able to import it into any CfL system.
+Once you have your metadata package file – a ZIP – you are able to import it into any Connect for Life™ application.
 
 The import process consists of four steps:
 
 1. Navigate to the Metadata Sharing import page. Click the “Import package” button, use the “Choose” button to select a file to import, click the “Next” button. On the following page, you can review the basic information about the package. Click “Next” to continue to the next step.
-1. At the second step, you decide on the mode of the import to make. Each type is described on the page. For details, check the original documentation of the Metadata Sharing module, for the most use cases select “From Master” option and click “Next” to continue to the next step.
+2. At the second step, you decide on the mode of the import to make. Each type is described on the page. For details, check the original documentation of the Metadata Sharing module, for the most use cases select “From Master” option and click “Next” to continue to the next step.
 
-[[/uploads/Metadata-export.8.png]]
-[[/uploads/Metadata-export.9.png]]
+    [[/uploads/Metadata-export.8.png]]
+    [[/uploads/Metadata-export.9.png]]
 
-[[/uploads/Metadata-export.10.png]]
+    [[/uploads/Metadata-export.10.png]]
 
-1. At the third step, you can customize the import mode (**Warning**: If you’re import contains Location or PersonAttributeType, it is advised to use “Omit” option at the “Exact Match” section). 
-   Check the “Skip Assessing” option and click the “Next” button.
-   1. Optionally, leaving the “Skip Assessing” option unchecked leads the user to the page which shows an overview of all individual objects which will be imported into the system and their respective import mode (whether it’s a new object or edited object) and allows to customize the import for each individual object.
+3. At the third step, you can customize the import mode (**Warning**: If your import contains Location or PersonAttributeType, it is advised to use “Omit” option at the “Exact Match” section). Check the “Skip Assessing” option and click the “Next” button. Optionally, leaving the “Skip Assessing” option unchecked leads the user to the page which shows an overview of all individual objects which will be imported into the system and their respective import mode (whether it’s a new object or edited object) and allows to customize the import for each individual object.
 
-[[/uploads/Metadata-export.11.png]]
+    [[/uploads/Metadata-export.11.png]]
 
-1. The last page shows the progress of the package import process once it completes the package import is concluded.
+4. The last page shows the progress of the package import process. Once it completes the package import is concluded.
 
-[[/uploads/Metadata-export.12.png]]
+    [[/uploads/Metadata-export.12.png]]
 
+    The above steps are shown here:
 
+    [[/uploads/metadata-import-package.gif]]
 
 ## CfL Metadata
 
-This chapter contains a list of all exportable object categories which are relevant in the CfL application.
+This chapter contains a list of all exportable object categories which are relevant in the Connect for Life™ application.
 
 - **Apps (User)** – the custom app configuration, extension points, e.g.: Additional links on a Patient’s dashboard.
-- **Apps State (All)** – the state (enabled or disabled) of custom and build-in app configurations, e.g.:  Disabling apps build-in into OpenMRS which are not used by particular implementation of the CfL. 
+- **Apps State (All)** – the state (enabled or disabled) of custom and build-in app configurations, e.g.:  Disabling apps build-in into OpenMRS which are not used by particular implementation of the Connect for Life™. 
 - **CallFlow** – the Call flow designs. 
 - **CallFlow Renderer** – the Call flow renderers.
 - **Concept** – the Concepts directory. Includes all Concepts and any related object.
