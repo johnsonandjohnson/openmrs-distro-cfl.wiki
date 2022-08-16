@@ -1,4 +1,4 @@
-# Managing Registration
+# Registration
 
 ## Introduction
 
