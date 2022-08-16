@@ -1,12 +1,14 @@
-# Metadata export in CfL
+# How to use Metadata sharing?
 
-The metadata is data which must be present in the system prior to the start of a productive work. It consists, but is not limited to, entities, configuration, and configuration files.
+## Introduction
 
-## OpenMRS Metadata Sharing module
+The metadata is data which must be present in the system prior to the start of a productive work. It consists, but is not limited to, entities, configuration and configuration files.
 
-The go-to method of exporting and importing metadata in CfL is the OpenMRS Metadata sharing module.
+## Metadata Sharing module
 
-The detailed guide on how to use the features provided by the module to export and import metadata objects are provided [here](https://wiki.openmrs.org/display/docs/User's+Guide+for+Metadata+Sharing+Module). The short guide of how to use the module in a context of the CfL is covered in the next chapter.
+The go-to method of exporting and importing metadata in Connect for Life™ is the OpenMRS Metadata sharing module.
+
+The detailed guide on how to use the features provided by the module to export and import metadata objects are provided [here](https://wiki.openmrs.org/display/docs/User's+Guide+for+Metadata+Sharing+Module). The short guide of how to use the module in a context of Connect for Life™ is covered in the next chapter.
 
 ## Metadata Sharing Quick-guide
 
@@ -15,6 +17,7 @@ The following chapter shows the basics of how to export and import metadata obje
 ### Accessing Metadata Sharing module package export page
 
 *For a video showing this process, see: Movies/01-Into-metadata-sharing.gif*
+[[/uploads/01-Into-metadata-sharing.gif]]
 
 The metadata package export page allows the creation of an export package and contains an overview of an already created packages. The page is available at Advanced Administration view, Metadata Sharing section, the Export Metadata link.
 
