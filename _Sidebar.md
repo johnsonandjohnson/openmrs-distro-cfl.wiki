@@ -66,14 +66,14 @@ Old menu
 <summary>Administration</summary>
 
 * [[Configuration|Admin-Config]]
-* [[Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[Managing Global Properties|Admin-Global-Properties]]
-* [[Managing Relationships|Admin-Relationships]]
-* [[Managing Apps|Admin-Managing-Apps]]
-* [[Managing Locations|Admin-Managing-Locations]]
-* [[Managing Countries|Admin-Managing-Countries]]
-* [[Managing Metadata|Admin-Metadata-Sharing]]
-* [[Managing Notification Templates|Notification-Template]]
+* [[User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[Global Properties|Admin-Global-Properties]]
+* [[Relationships|Admin-Relationships]]
+* [[Apps|Admin-Managing-Apps]]
+* [[Locations|Admin-Managing-Locations]]
+* [[Countries|Admin-Managing-Countries]]
+* [[Metadata|Admin-Metadata-Sharing]]
+* [[Notification Templates|Notification-Template]]
 </details>
 
 <details>
