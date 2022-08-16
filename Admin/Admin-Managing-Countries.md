@@ -1,4 +1,4 @@
-# Managing Countries
+# Countries
 
 ## Introduction
 
