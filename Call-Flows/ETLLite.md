@@ -1,4 +1,4 @@
-# Managing ETL Lite
+# ETL Lite
 
 ## Table of contents
 
