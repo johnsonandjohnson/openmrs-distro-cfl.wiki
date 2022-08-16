@@ -12,52 +12,44 @@ The detailed guide on how to use the features provided by the module to export a
 
 ## Metadata Sharing Quick-guide
 
-The following chapter shows the basics of how to export and import metadata objects using the Metadata Sharing module.
+This chapter shows the basics of how to export and import metadata objects using the Metadata Sharing module.
 
 ### Accessing Metadata Sharing module package export page
 
-*For a video showing this process, see: Movies/01-Into-metadata-sharing.gif*
-[[/uploads/01-Into-metadata-sharing.gif]]
-
-The metadata package export page allows the creation of an export package and contains an overview of an already created packages. The page is available at Advanced Administration view, Metadata Sharing section, the Export Metadata link.
+The metadata package export page allows the creation of an export package and contains an overview of an already created packages. The page is available at "Advanced Administration", "Metadata Sharing" section, the "Export Metadata" link.
 
 [[/uploads/Metadata-export.1.png]]
 
+### Configure export package
 
+The configuration of an export package informs the system what objects to export and creates the downloadable file. The configuration consists of the three steps:
 
-## Configure export package
+1. At the "Metadata Export" page, click “Create Package” action, decide upon "Name" and "Description" of the package (it cannot be changed later) and click the “Next” button to continue to the second step.
 
-*For video showing this process see: Movies/02-Configure-example-package.gif*
+    [[/uploads/Metadata-export.2.png]]
 
-The configuration of an export package informs system what objects to export and creates the download-able file. The configuration consists of the three steps:
+    [[/uploads/Metadata-export.3.png]]
 
-1. At the Metadata Export page, click “Create Package” action, decide upon Name and Description of the package, it cannot be changed later. Click “Next” button to continue to the second step.
+2. In the second step, you decide which objects need to be included in the package. Clicking “Add metadata to package” button shows the list of all object categories which can be exported. To select objects for export click one of these:
+    1. “Add all” – adds all objects of the given category
+    2. “Add non-retired” – adds all objects of the given category which ware not deleted
+    3. “Choose individually” – allows selection of individual objects within the category
 
-[[/uploads/Metadata-export.2.png]]
+    The list of all CfL-relevant objects is covered in chapter “(CfL Metadata)(#cfl-metadata)”. Most users should choose option 2 (**Warning**: Always use option 1 for role category!).
+    When all objects you want to export are added, click “Export” to begin the last step.
 
-[[/uploads/Metadata-export.3.png]]
+    [[/uploads/Metadata-export.4.png]]
+    [[/uploads/Metadata-export.5.png]]
 
-1. In the second step, you decide which objects need to be included in the package. Clicking “Add metadata to package” button shows the list of all object categories which can be exported, to select objects for export click one of: 
-   1. “Add all” – adds all objects of the given category; 
-   1. “Add non-retired” – adds all objects of the given category which ware not deleted; 
-   1. “Choose individually” – allows selection of individual objects within the category.
-
-The list of all CfL-relevant objects is covered in chapter “CfL Metadata”. The most users should choose 2nd option (**Warning**: Always use 1st option for Role category!).
-After all objects you want to export are added, click “Export” to begin the last step.
-
-[[/uploads/Metadata-export.4.png]]
-[[/uploads/Metadata-export.5.png]]
-
-
-
-1. At the last step, the page shows progress of the package export process. It will also show any errors encountered during the export process. Once export completes, the creation of an export package is concluded.
-
+3. At the last step, the page shows progress of the package export process. It will also show any errors encountered during the export process. Once export completes, the creation of an export package is concluded.
 
 [[/uploads/Metadata-export.6.png]]
 
+*These three steps are shown here:*
 
+[[/uploads/metadata-configure-export-package.gif]]
 
-## Download exported package
+### Download export package
 
 *For a video showing this process, see: Movies/03-Download-package-from-result.gif and Movies/04-Download-from-main-menu.gif*
 
@@ -69,7 +61,7 @@ To get the package later, navigate to the Metadata Module export page, select th
 
 [[/uploads/Metadata-export.7.png]]
 
-## Import package
+### Import package
 
 *For a video showing this process, see: Movies/05-Import-metadata-package.gif*
 
@@ -99,7 +91,7 @@ The import process consists of four steps:
 
 ## CfL Metadata
 
-The following chapter contains a list of all exportable object categories which are relevant in the CfL application.
+This chapter contains a list of all exportable object categories which are relevant in the CfL application.
 
 - **Apps (User)** – the custom app configuration, extension points, e.g.: Additional links on a Patient’s dashboard.
 - **Apps State (All)** – the state (enabled or disabled) of custom and build-in app configurations, e.g.:  Disabling apps build-in into OpenMRS which are not used by particular implementation of the CfL. 
