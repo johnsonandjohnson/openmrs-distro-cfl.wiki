@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Configure reports](#configure-reports)
+* [Configure reports via report definition](#configure-reports-via-report-definition)
 	* [Introduction report definitions](#[introduction-report-definitions)
 	* [Create dataset](#create-dataset)
 	* [Create report](#create-report)
@@ -56,7 +56,7 @@ Then choose the format you need. If you just need an export of the dataset, you 
 
 [[/uploads/Reports_Nav5.png]]
 
-## Configure report in UI
+## Configure reports in UI
 
 ### Introduction apps
 
