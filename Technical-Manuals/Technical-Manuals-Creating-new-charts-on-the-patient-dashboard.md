@@ -30,7 +30,7 @@ First, we need to add a new data set definition with the SQL query that will be 
 
 3. Select *Data Set Definitions* under *Manager Report Definitions*
 
-[[/uploads/create-charts.5.png]]
+[[/uploads/create-charts.5.1.png]]
 
 4. Click the ‘+’ icon next to **SQL Dataset** to add a new data set definition 
 
