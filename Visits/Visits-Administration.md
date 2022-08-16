@@ -1,4 +1,4 @@
-# Managing Visits
+# Visits
 
 ## Table of contents
 * [Visit types](#visit-types)
