@@ -13,7 +13,7 @@
 	* [Configuration of the Excel file](#configuration-of-the-excel-file)
 		* [Dynamic pivot tables and charts](#dynamic-pivot-tables-and-charts)
 		* [Table range in pivot table](#table-range-in-pivot-table)
-		* [Slicers & timelines](#slicers--timelines)
+		* [Slicers and timelines](#slicers-and-timelines)
 * [Data Visualization](#data-visualization)
 	* [Uuid of the report](#uuid-of-the-report)
 	* [Create Global Properties](#create-global-properties)
@@ -122,7 +122,7 @@ It counts the number of rows in column I that are not empty and uses that to def
 
 We use the table range in the pivot table to get the functionalities of the pivot table for the visuals. This allows us to have a slicers and timelines. All the PivotTables and PivotCharts in the Excel file use the same table range created by the formula so any changes will be available for all.
 
-#### Slicers & timelines
+#### Slicers and timelines
 
 Once we have the data we can add slicers and timelines. Slicers and timelines can be added to PivotTables and PivotCharts. They will make it possible for the user to filter and defilter data in a user friendly way. After adding the slicer and timeline, you can do some formatting by selecting the slicer and go to the specific slicer pane.
 
