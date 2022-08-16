@@ -5,4 +5,4 @@
 * [[How to use CFL Service Parameters?|Technical-Manuals-CfL-service-parameters]]
 * [[How to create new charts on the patient dashboard?|Technical-Manuals-Creating-new-charts-on-the-patient-dashboard]]
 * [[How to use Metadata sharing?|Technical-Manuals-Metadata-Export-in-CfL]]
-* [[x How to add and configure program widgets?|How-add-and-configure-programs-widget]]
+* [[x How to add and configure the programs widget?|How-add-and-configure-programs-widget]]
