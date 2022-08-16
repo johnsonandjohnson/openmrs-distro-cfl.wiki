@@ -34,7 +34,7 @@
 <details>
 <summary>FAQ</summary>
 
-* [[x FAQ|FAQ]]
+* [[FAQ|FAQ]]
 </details>
 
 **User Guide**
