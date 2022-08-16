@@ -1,28 +1,27 @@
 # Configure Reports
 
-## Configuration in OpenMRS
+## Introduction
 
 The reporting administration can be found using the following path from the home page:
 System Administration -> Advanced Administration -> Manage Report Definitions.
 
 [[/uploads/Reports_Nav1.png]]
 
-### Create dataset in OpenMRS
+### Create dataset
 
-Go to data set definitions. You can use the datasets that already defined for you and continue on those tables for the reports or build a new one.
-To create a new dataset, the best way is to create a SQL dataset and write the SQL that would retrieve the data that you want from the database. The database model and tables are similar to the standard OpenMRS model as well as the relationships between the tables. It is recommended to use MySQL workbence (or other database UI tool) to first explore and create your query there and then copy/paste the query in OpenMRS.
+Go to "Data Set Definitions". Here you can use the datasets that already defined for you and continue on those tables for the reports or build a new one. To create a new dataset, the best way is to create an SQL dataset and write the SQL that would retrieve the data that you want from the database. The database model and tables are similar to the standard OpenMRS model as well as the relationships between the tables. It is recommended to use MySQL workbence (or another database UI tool) to first explore and create your query there and then copy/paste the query in OpenMRS.
 
 [[/uploads/Reports_Nav2.png]]
 
-### Create report in OpenMRS
+### Create report
 
-Go to report administration. Here you can edit or create new reports that use the defined datasets in OpenMRS. The report will use the output of the dataset as input and depending on the format you choose, will render it in that format. Choose Custom Report (Advanced)
+Go to "Report Administration". Here you can edit or create new reports that use the defined datasets in OpenMRS. The report will use the output of the dataset as input and depending on the format you choose, will render it in that format. Choose "Custom Report (Advanced)".
 
 [[/uploads/Reports_Nav3.png]]
 
-Define the name of the report and a description
+Define the "Name" and a "Description" of the report and click "Submit".
 
-First select the dataset(s) you want to work on by adding a dataset of OpenMRS (like the one you created in "Configuration in OpenMRS")
+First select the dataset(s) you want to work on by adding a dataset of OpenMRS (like the one you created above).
 
 [[/uploads/Reports_Nav4.png]]
 
