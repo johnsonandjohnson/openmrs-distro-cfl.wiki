@@ -1,28 +1,28 @@
-# How add and configure programs widget
+# How to add and configure the programs widget
 
-Programs widget is displayed on the patient's dashboard. The widget displays all available programs in our system to which
-the patient can be enrolled. It can be enabled, disabled, edited or deleted via related app definition (System Administration -> Manage Apps).  
+## Introduction
 
-If the patient is not enrolled to a program yet, then next to the program name ENROLL button will be visible. After clicking this button
-user is redirected to the appropriate program form.
+The Programs widget is displayed on the patient's dashboard. The widget displays all available programs in our system to which
+the patient can be enrolled. It can be enabled, disabled, edited or deleted via the related app definition (System Administration -> Manage Apps).  
 
-If patient is already enrolled to the program and patient program is still active then next to the program name two 
-icons will be visible. Pencil icon to the edit the details of program and cross icon to the discontinuation a program. 
+If the patient is not enrolled to a program yet, then next to the program name the "Enroll" button will be visible. After clicking this button the user is redirected to the appropriate program form.
 
-Apart from these two icons, if patient has an active program, label with start date and 'Current' text will be visible e.g.
-20.Jan.2022 - Current. If patient's program is completed then label with start and stop date and pencil icon are visible. Clicking pencil icon user is redirect to the program form where treatment history is available. When the user adds a new treatment for a patient then program is re-activated.
+If the patient is already enrolled to the program and the patient program is still active, then next to the program name two icons will be visible. The "Pencil" icon to edit the details of the program and the "Cross" icon to discontinue the program.
 
-## How to configure everything to work properly?
+Apart from these two icons, if the patient has an active program, a label with start date and 'Current' text will be visible e.g.
+20.Jan.2022 - Current. If patient's program is completed, then a label with start and stop date and a pencil icon are visible. On clicking the pencil icon, the user is redirected to the program form where treatment history is available. When the user adds a new treatment for a patient then the program is re-activated.
 
-1. Add new program to the system. 
-   1. Go to the System Administration -> Advanced Administration -> Manage Programs -> Add a new program
-   2. Fill in the required fields (name of the program will be needed in one of the next steps) and click Save.
-2. Add proper app definition.
-   1. Go to the System Administration -> Manage Apps -> Add App Definition.
-   2. Fill in App ID and Definition fields. Example below:
-      1. App ID: ```cfl.programsWidget```
-      2. Definition:
-```
+## Configuration
+
+1. Add new program to the system
+    * Go to  System Administration -> Advanced Administration -> Manage Programs -> Add a new program
+    * Fill in the required fields (name of the program will be needed in one of the next steps) and click "Save"
+2. Add proper "App Definition"
+    * Go to System Administration -> Manage Apps -> Add App Definition
+    * Fill in App ID and Definition fields. Example below:
+        * App ID: ```cfl.programsWidget```
+        * Definition:
+        ```
 {
    "id":"cfl.programsWidget",
    "instanceOf":"coreapps.template.dashboardWidget",
@@ -59,9 +59,9 @@ Apart from these two icons, if patient has an active program, label with start d
 }
 ```
 
-The most important part of above configuration is 'programMapList' section. There are three properties:  
+        The most important part of above configuration is 'programMapList' section. There are three properties:  
 
-`name` - the name of a program we added in point 1.
+        `name` - the name of a program we added in point 1.
 
 `programFormUuid` - the uuid of form related to the program. This uuid is available at the beginning of the related html form  
 
