@@ -22,7 +22,7 @@ Apart from these two icons, if the patient has an active program, a label with s
     * Fill in App ID and Definition fields. Example below:
         * App ID: ```cfl.programsWidget```
         * Definition:
-        ```
+```
 {
    "id":"cfl.programsWidget",
    "instanceOf":"coreapps.template.dashboardWidget",
@@ -82,4 +82,4 @@ If we add a new program to the application we have to update this app definition
     * **programFormUuid** and **discontinuationFormUuid** from configuration point to the form uuids (not htmlform uuids!)
     * The program form (htmlform in this case) must have the **enrollInProgram** tag in its implementation that points to the program uuid (without this tag the patient will not be enrolled to the program)
     * The discontinuation form (htmlform in this case) must have the **completeProgram** tag in its implementation that points to the program uuid (without this tag the patient program will not be completed)
-    * The beginning of each htmlform has the `htmlform` tag which includes formUuid, formName, formEncounterType, formVersion (make sure there are correct values set)
+    * The beginning of each htmlform has the **htmlform** tag which includes formUuid, formName, formEncounterType, formVersion (make sure there are correct values set)
