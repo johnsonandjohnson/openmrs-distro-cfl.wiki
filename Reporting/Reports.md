@@ -1,4 +1,6 @@
-# Table of contents
+* Reports
+
+## Table of contents
 
 * [Configure reports via report definition](#configure-reports-via-report-definition)
 	* [Introduction report definitions](#introduction-report-definitions)
