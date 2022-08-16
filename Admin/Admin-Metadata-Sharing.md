@@ -1,4 +1,4 @@
-# Managing Metadata
+# Metadata
 
 ## Introduction
 
