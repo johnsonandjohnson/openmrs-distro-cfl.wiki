@@ -57,7 +57,7 @@ Apart from these two icons, if the patient has an active program, a label with s
       }
    ]
 }
-```
+        ```
 
         The most important part of above configuration is 'programMapList' section. There are three properties:  
 
