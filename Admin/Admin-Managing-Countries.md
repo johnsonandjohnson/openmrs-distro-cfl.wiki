@@ -26,13 +26,15 @@ On this page, in the "Country name" section, country name needs to be filled in.
 
 Only .txt or .csv are accepted files for uploading.
 No duplicates will be created, if a country already exists the values of the file will overwrite the current country with the corresponding clusters.
-Each country and related code and cluster must be separated by a colon (US: Texas). Cluster must be separated by a comma.
+Each country and related clusters must be separated by a colon. Multiple clusters must be separated by a comma.
 Definition of each country must be in separate lines (without any delimiter).
 Example:
 US: Alabama, Texas, Nevada
 India: Asam, Goa, Kerala
 
-In the example, two countries will be created if they don't exist already (US and India) with their respective country code. The clusters will be added to the countries and if the country already existed, overwrite the existing clusters.
+In the example, two countries will be created if they don't exist already (US and India). The clusters will be added to the countries. If the country already existed, the existing clusters will be overwritten.
+
+**Note:** Country code cannot be added via import and have to be added manually when needed.
 
 [[/uploads/adminmanagecountries1_4.png]]
 
