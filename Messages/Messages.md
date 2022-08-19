@@ -16,7 +16,7 @@
 * [Manage messages](#manage-messages)
     * Patient
     * Caregiver
-    * Page content
+    * Page content (as seen for a patient)
     * Best contact time
     * Time zone
     * Edit messages
@@ -125,13 +125,13 @@ There might be more than one tab available:
 
 ### Patient
 
-Manage Messages for patients provides an overview of the message schedule in the form of a table. The table depicts the patient and, if added, their caregivers. On this page, it is possible to edit the message schedules for patient and caregivers.
+Manage Messages for patients provides an overview of the message schedule in the form of a table. The table depicts the patient and, if added, their caregivers. Also the best contact time for both patient and caregivers are shown on this page. It is possible to edit the best contact time and the message schedules for patient and caregivers.
 
 ### Caregiver
 
-Manage Messages for caregivers provides an overview of the message schedule in the form of a table. The table depicts all the caregiver’s patients. On this page, it is only possible to edit a caregiver’s Best Contact Time. The caregiver’s message schedule for each patient can’t be edited on this page, because the message schedule for both patient and their caregiver(s) should be set and edited in the **patient’s Manage Messages** page.
+Manage Messages for caregivers provides an overview of the message schedule in the form of a table. The table depicts all the caregiver’s patients. On this page, it is only possible to edit a caregiver’s best contact time. The caregiver’s message schedule for each patient can’t be edited on this page. The message schedule for both patient and their caregiver(s) should be set and edited in the **patient’s Manage Messages** page.
 
-### Page content
+### Page content (as seen for a patient)
 
 [[/uploads/mes1.1.png]]
 
