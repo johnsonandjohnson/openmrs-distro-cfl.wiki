@@ -23,7 +23,7 @@ This button sends you to the page allowing to add a new app, in this case we add
 In the definition field, json with the created app needs to be put, the app ID should be the same as the one provided in json definition (check the screenshot above).
 
 Exemplary app definition json for patient registration:
-
+```
 {
    "id":"cflui.registerPatient",
    "description":"CFL UI",
@@ -225,7 +225,7 @@ Exemplary app definition json for patient registration:
       ]
    }
 }
-	
+```
 In this json object the order, validation, type of fields (text fields, dropdowns, available options) and fields names in the form can be applied –and edited in any moment.
 
 ### What fields can we display and how to configure them?
