@@ -246,6 +246,7 @@ Each object in fields consist of few basic properties like:
 ### Supported field types: 
 
 * text - renderers text inputs. This type need not be explicitly defined - text inputs will be rendered by default
+
 Example: 
 ```      
     "fields": [
@@ -268,6 +269,7 @@ Example:
 //screenshot regForm1
 
 * buttons - renderers buttons. Details of buttons we can configure with 'options' property. It is an array of objects where single object contain "label" and "value" properties. "label" determines what will be shown on UI, and "value" determines what will be saved on the backend.
+
 Example:
 ```
     "fields": [
@@ -291,6 +293,7 @@ Example:
 //screenshot regForm2
 
 * date - renderers date picker where we can select day, month and year. There is no specific additional configuration for this input type
+
 Example:
 ```
 "fields": [
@@ -305,6 +308,7 @@ Example:
 //screenshot regForm3
 
 * number - renderers input field where we can enter only number. We can type it manually or using up/down arrows
+
 Example:
 ```
 "fields": [
@@ -319,6 +323,7 @@ Example:
 //screenshot regForm4
 
 * select - renderers dropdown with configured values. Values can be configured via 'options' property. We can also set value which will be prefilled by default using 'defaultOption' property.
+
 Example:
 ```
     "fields": [
@@ -339,7 +344,9 @@ Example:
 //screenshot regForm5
 
 Additional options for select input type:
+
 -- instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
+
 Example: (country concept with list of countries)
 ```
 "fields":[
@@ -355,7 +362,9 @@ Example: (country concept with list of countries)
 ]
 ```
 //screenshot regForm6
+
 -- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
+
 Example:
 ```
     "fields": [
@@ -370,6 +379,7 @@ Example:
 ```
 
 * time - renderers time picker (hours 0-23, minutes 0-59). There is no specific additional configuration for this input type
+
 Example:
 ```
         "fields": [
@@ -383,6 +393,7 @@ Example:
 //screenshot regForm7
 
 * phone - renderers special input type where we can select country and then international phone number prefix and country flag will be prefilled automatically. Validation checks if phone number is provided in proper pattern (different pattern in each country). We can also set default country (2-characters country ISO code) for which flag and phone prefix will be shown automatically.
+
 Example:
 ```
     "fields": [
@@ -397,6 +408,7 @@ Example:
 //screenshot regForm8
 
 * relatives - special input type for defining relationships for being created patient. Values are fetched from relationship types configured in the system
+
 Example:
 ```
     "fields": [
@@ -410,6 +422,7 @@ Example:
 //screenshot regForm9
 
 * separator - special input type that renderers "new line" with optional separator text. It just separates two components with new line.
+
 Example:
 ```
     "fields": [
