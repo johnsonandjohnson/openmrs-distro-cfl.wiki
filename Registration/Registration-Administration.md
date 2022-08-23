@@ -231,7 +231,7 @@ Example (with one step with empty fields):
 			
         ]
       }
-	]
+]
 }
 ```
 
