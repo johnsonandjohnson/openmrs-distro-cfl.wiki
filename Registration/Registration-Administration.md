@@ -263,7 +263,7 @@ Example:
 
 * buttons - renderers buttons. Details of buttons we can configure with 'options' property. It is an array of objects where single object contain "label" and "value" properties. "label" determines what will be shown on UI, and "value" determines what will be saved on the backend.
 Example:
-`
+```
     "fields": [
       {
         "name": "gender",
@@ -281,7 +281,7 @@ Example:
         ]
       }
     ]
-`
+```
 //screenshot regForm2
 
 * date - renderers date picker where we can select day, month and year. There is no specific additional configuration for this input type
