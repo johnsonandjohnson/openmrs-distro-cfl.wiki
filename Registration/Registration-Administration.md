@@ -339,7 +339,7 @@ Example:
 //screenshot regForm5
 
 Additional options for select input type:
-- instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
+-- instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
 Example: (country concept with list of countries)
 ```
 "fields":[
@@ -355,7 +355,7 @@ Example: (country concept with list of countries)
 ]
 ```
 //screenshot regForm6
-- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
+-- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
 Example:
 ```
     "fields": [
