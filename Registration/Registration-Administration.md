@@ -266,7 +266,7 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm1
+
 [[/uploads/regForm1.png]]
 
 * **buttons** - renderers buttons. Details of buttons we can configure with 'options' property. It is an array of objects where single object contain "label" and "value" properties. "label" determines what will be shown on UI, and "value" determines what will be saved on the backend.
@@ -291,7 +291,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm2
+
+[[/uploads/regForm2.png]]
 
 * **date** - renderers date picker where we can select day, month and year. There is no specific additional configuration for this input type
 
@@ -306,7 +307,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm3
+
+[[/uploads/regForm3.png]]
 
 * **number** - renderers input field where we can enter only number. We can type it manually or using up/down arrows
 _
@@ -321,7 +323,8 @@ Example:_
   }
 ]
 ```
-//screenshot regForm4
+
+[[/uploads/regForm4.png]]
 
 * **select** - renderers dropdown with configured values. Values can be configured via 'options' property. We can also set value which will be prefilled by default using 'defaultOption' property.
 
@@ -342,7 +345,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm5
+
+[[/uploads/regForm5.png]]
 
 Additional options for select input type:
 
@@ -362,7 +366,8 @@ _Example (country concept with list of countries):_
    }
 ]
 ```
-//screenshot regForm6
+
+[[/uploads/regForm6.png]]
 
 -- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
 
@@ -391,7 +396,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm7
+
+[[/uploads/regForm7.png]]
 
 * **phone** - renderers special input type where we can select country and then international phone number prefix and country flag will be prefilled automatically. Validation checks if phone number is provided in proper pattern (different pattern in each country). We can also set default country (2-characters country ISO code) for which flag and phone prefix will be shown automatically.
 
@@ -406,7 +412,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm8
+
+[[/uploads/regForm8.png]]
 
 * **relatives** - special input type for defining relationships for being created patient. Values are fetched from relationship types configured in the system
 
@@ -420,7 +427,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm9
+
+[[/uploads/regForm9.png]]
 
 * **separator** - special input type that renderers "new line" with optional separator text. It just separates two components with new line.
 
@@ -443,7 +451,8 @@ _Example:_
   }
 ]
 ```
-//screenshot regForm10
+
+[[/uploads/regForm10.png]]
 
 
 ### Consent validation
