@@ -267,7 +267,7 @@ _Example:_
 ]
 ```
 //screenshot regForm1
-[[/uploads/reg25.png]]
+[[/uploads/regForm1.png]]
 
 * **buttons** - renderers buttons. Details of buttons we can configure with 'options' property. It is an array of objects where single object contain "label" and "value" properties. "label" determines what will be shown on UI, and "value" determines what will be saved on the backend.
 
