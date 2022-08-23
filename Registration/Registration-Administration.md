@@ -211,7 +211,9 @@ In this json object the order, validation, type of fields (text fields, dropdown
 
 ### What fields can we display and how to configure them?
 
-The most important part of registration form is 'config' section. There we configure the steps and fields displayed in the form. "Steps" property is an array of objects that describe what will be displayed in each section. Single 'step object' usually contains following fields:
+The most important part of registration form is 'config' section. There we configure the steps and fields displayed in the form. "Steps" property is an array of objects that describe what will be displayed in each section. 
+
+Single 'step object' usually contains following fields:
 * label - text displayed in the menu panel
 * title - title header displayed in main section
 * subtitle - text displayed under the header text
@@ -233,14 +235,16 @@ Example (with one step with empty fields):
 }
 ```
 
-How to configure 'fields' section? 
+### How to configure 'fields' section? 
+
 Each object in fields consist of few basic properties like:
 * name - the name of property which is mapped into appropriate fields on the backend. It can be name of person attribute type or patient identifier type, name of gender or birthdate field etc. System will recognize how to map those fields and where to save values. 
 * label - text displayed as a placeholder of input field and also after entering the value text displayed in left upper corner of input field
 * required - determines if value is mandatory or not. Possible values: true or false. If not provided then false value will be used by default.
 * type - type of input field e.g. buttons, select etc. Depending on field type there can be different additional config
 
-Supported field types: 
+### Supported field types: 
+
 * text - renderers text inputs. This type need not be explicitly defined - text inputs will be rendered by default
 Example: 
 ```      
@@ -335,35 +339,35 @@ Example:
 //screenshot regForm5
 
 Additional options for select input type:
-- instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
-Example: (country concept with list of countries)
-```
-"fields":[
-   {
-      "name":"Nationality",
-      "label":"Nationality",
-      "required":false,
-      "type":"select",
-      "defaultOption":"Belgium",
-      "optionSource":"concept",
-      "optionUuid":"165657AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-   }
-]
-```
-//screenshot regForm6
-- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
-Example:
-```
-    "fields": [
-    	{
-    	"name": "LocationAttribute",
-    	"label": "Patient Location",
-    	"required": false,
-    	"type": "select",
-    	"optionSource": "locations"
-    	}
+    - instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
+    Example: (country concept with list of countries)
+    ```
+    "fields":[
+       {
+          "name":"Nationality",
+          "label":"Nationality",
+          "required":false,
+          "type":"select",
+          "defaultOption":"Belgium",
+          "optionSource":"concept",
+          "optionUuid":"165657AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+       }
     ]
 ```
+//screenshot regForm6
+    - To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
+    Example:
+    ```
+        "fields": [
+        	{
+            	"name": "LocationAttribute",
+            	"label": "Patient Location",
+            	"required": false,
+            	"type": "select",
+            	"optionSource": "locations"
+        	}
+        ]
+    ```
 
 * time - renderers time picker (hours 0-23, minutes 0-59). There is no specific additional configuration for this input type
 Example:
