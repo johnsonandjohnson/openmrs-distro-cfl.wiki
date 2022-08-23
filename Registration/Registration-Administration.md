@@ -339,35 +339,35 @@ Example:
 //screenshot regForm5
 
 Additional options for select input type:
-    - instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
-    Example: (country concept with list of countries)
-    ```
-    "fields":[
-       {
-          "name":"Nationality",
-          "label":"Nationality",
-          "required":false,
-          "type":"select",
-          "defaultOption":"Belgium",
-          "optionSource":"concept",
-          "optionUuid":"165657AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-       }
-    ]
+- instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
+Example: (country concept with list of countries)
+```
+"fields":[
+   {
+      "name":"Nationality",
+      "label":"Nationality",
+      "required":false,
+      "type":"select",
+      "defaultOption":"Belgium",
+      "optionSource":"concept",
+      "optionUuid":"165657AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+   }
+]
 ```
 //screenshot regForm6
-    - To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
-    Example:
-    ```
-        "fields": [
-        	{
-            	"name": "LocationAttribute",
-            	"label": "Patient Location",
-            	"required": false,
-            	"type": "select",
-            	"optionSource": "locations"
-        	}
-        ]
-    ```
+- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
+Example:
+```
+    "fields": [
+    	{
+        	"name": "LocationAttribute",
+        	"label": "Patient Location",
+        	"required": false,
+        	"type": "select",
+        	"optionSource": "locations"
+    	}
+    ]
+```
 
 * time - renderers time picker (hours 0-23, minutes 0-59). There is no specific additional configuration for this input type
 Example:
