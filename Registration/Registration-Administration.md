@@ -24,188 +24,207 @@ In the definition field, json with the created app needs to be put, the app ID s
 
 Exemplary app definition json for patient registration:
 
-	{
-		"id":"cfl.registerPatient2",
-		"instanceOf":"registrationapp.registerPatient",
-		"label":"CFL Register Patient app",
-		"description":"Create a new Patient Record",
-		"extensions":[
-			{
-				"id":"cfl.registrationapp.registerPatient.homepageLink",
-				"extensionPointId":"org.openmrs.referenceapplication.homepageLink",
-				"type":"link",
-				"label":"CFL Register Patient 2",
-				"url":"registrationapp/registerPatient.page?appId=cfl.registerPatient2",
-				"icon":"icon-user",
-				"order":1,
-				"requiredPrivilege":"App: registrationapp.registerPatient"
-			},
-			{
-				"id": "cfl.registrationSummary.includeFragments",
-				"extensionPointId": "patientDashboard.includeFragments",
-				"extensionParams": {
-					"provider": "cfl",
-					"fragment": "includeFragments/disableLegacyPatientEdit"
-				}
-			},
-			{
-				"id": "cfl.editPatientInfo",
-				"extensionPointId": "patientDashboard.overallActions",
-				"type": "link",
-				"label": "cfl.editPatientInfo.label",
-				"url": "registrationapp/editSection.page?patientId={{patient.patientId}}&sectionId=demographics&appId=cfl.registerPatient",
-				"icon": "icon-pencil",
-				"order": 2,
-				"requiredPrivilege": "App: registrationapp.registerPatient"
-			}
-		],
-		"config":{
-			"afterCreatedUrl":"/coreapps/clinicianfacing/patient.page?patientId={{patientId}}",
-			"allowUnknownPatients":false,
-			"sections":[
-				{
-					"id":"demographics",
-					"label":"Demographics",
-					"questions":[
-						{
-							"legend": "Person.address",
-							"fields": [{"type": "personAddress","label": "registrationapp.patient.address.question",
-							"widget": {
-								"providerName": "uicommons",
-								"fragmentId": "field/personAddress"
-							}
-						}
-					]
-				},
-				{
-					"legend":"Language",
-					"id":"languageLabel",
-					"fields":[
-						{
-							"type":"personAttribute",
-							"label":"Select language",
-							"formFieldName":"personLanguage",
-							"uuid":"ff34db58-c1f4-475b-8bac-30f26e251333",
-							"widget":{
-								"providerName":"uicommons",
-								"fragmentId":"field/dropDown",
-								"config":{
-									"options":[
-										{
-											"label":"English",
-											"value":"English"
-										},
-										{
-											"label":"Marathi",
-											"value":"Marathi"
-										},
-										{
-											"label":"Hindi",
-											"value":"English"
-										}
-									],
-									"hideEmptyLabel":true,
-									"expanded":false
-								}
-							},
-							"cssClasses":[
-								"required"
-							]
-						}
-					]
-				},
-				{
-					"legend":"registrationapp.patient.phone.label",
-					"id":"phoneNumberLabel",
-					"fields":[
-						{
-							"type":"personAttribute",
-							"label":"registrationapp.patient.phone.question",
-							"formFieldName":"phoneNumber",
-							"uuid":"14d4f066-15f5-102d-96e4-000c29c2a5d7",
-							"widget":{
-								"providerName":"uicommons",
-								"fragmentId":"field/text",
-								"config":{
-									"regex":"^([0-9]{10,13}|)$"
-								}
-							},
-							"cssClasses":[
-								"phone",
-								"required",
-								"regex"
-							]
-						}
-					]
-				},
-				{
-					"legend":"Patient Location ",
-					"id":"patientLocationLabel",
-					"fields":[
-						{
-							"type":"personAttribute",
-							"label":"Select Location",
-							"formFieldName":"locationId",
-							"uuid":"bfdf8ed0-87e3-437e-897d-81434393a233",
-							"widget":{
-								"providerName":"locationbasedaccess",
-								"fragmentId":"field/locations"
-							},
-							"cssClasses":[
-								"required"
-							]
-						}
-					]
-				},
-				{
-					"legend":"Aadhar Number",
-					"id":"AadharNumberLabel",
-					"fields":[
-						{
-							"type":"patientIdentifier",
-							"label":"Aadhar Number",
-							"formFieldName":"Aadhar Number",
-							"uuid":"4aa897a3-0b05-4ec9-8d70-a93a336be548",
-							"widget":{
-								"providerName":"uicommons",
-								"fragmentId":"field/text"
-							}
-						}
-					]
-				},
-				{
-					"legend":"ART Number",
-					"id":"ARTNumberLabel",
-					"fields":[
-						{
-							"type":"patientIdentifier",
-							"label":"ART Number",
-							"formFieldName":"ART Number",
-							"uuid":"2a4c3f45-405b-41ab-b6cd-f3c5ad2f5007",
-							"widget":{
-								"providerName":"uicommons",
-								"fragmentId":"field/text"
-							}
-						}
-					]
-				},
-				{
-					"legend": "registrationapp.person.relationship.label",
-					"header": "registrationapp.person.relationship.question",
-					"fields": [
-						{
-							"type": "personRelationships",
-							"widget": {
-								"providerName": "cfl",
-								"fragmentId": "field/personRelationship"
-							}
-						}
-					]
-				}
-			]
-		}
-	]
-	}
+{
+   "id":"cflui.registerPatient",
+   "description":"CFL UI",
+   "order":0,
+   "extensions":[
+      {
+         "id":"demoapp.homepageLink",
+         "extensionPointId":"org.openmrs.cfl.homepageLink",
+         "type":"link",
+         "label":"Register Patient",
+         "url":"owa/cfl/index.html#/register-patient",
+         "icon":"cfl-register-patient",
+         "requiredPrivilege":"Add Patients"
+      }
+   ],
+   "config":{
+      "steps":[
+         {
+            "label":"Name",
+            "title":"Patient Demographics",
+            "subtitle":"What's the patient's name?",
+            "fields":[
+               {
+                  "name":"givenName",
+                  "required":false
+               },
+               {
+                  "name":"middleName",
+                  "required":false
+               },
+               {
+                  "name":"familyName"
+               }
+            ]
+         },
+         {
+            "label":"Birthdate",
+            "title":"Patient Demographics",
+            "subtitle":"What's the patient's birth date? (Required)",
+            "fields":[
+               {
+                  "name":"birthdate",
+                  "required":false,
+                  "type":"date"
+               },
+               {
+                  "label":"Or",
+                  "type":"separator"
+               },
+               {
+                  "name":"birthdateYears",
+                  "required":false,
+                  "type":"number"
+               },
+               {
+                  "name":"birthdateMonths",
+                  "required":false,
+                  "type":"number"
+               }
+            ]
+         },
+         {
+            "label":"Gender",
+            "title":"Patient Demographics",
+            "subtitle":"What's the patient gender? (Required)",
+            "fields":[
+               {
+                  "label":"Sex assigned at birth",
+                  "type":"separator",
+                  "class":"mb-1"
+               },
+               {
+                  "name":"gender",
+                  "required":false,
+                  "type":"buttons",
+                  "options":[
+                     {
+                        "label":"Male",
+                        "value":"M"
+                     },
+                     {
+                        "label":"Female",
+                        "value":"F"
+                     }
+                  ]
+               }
+            ]
+         },
+         {
+            "label":"Address",
+            "title":"Patient Demographics",
+            "subtitle":"What's the patient's address?",
+            "columns":2,
+            "fields":[
+               {
+                  "name":"address1",
+                  "required":false
+               },
+               {
+                  "name":"address2",
+                  "required":false
+               },
+               {
+                  "name":"cityVillage",
+                  "required":false
+               },
+               {
+                  "name":"stateProvince",
+                  "required":false
+               },
+               {
+                  "name":"country",
+                  "required":false
+               },
+               {
+                  "name":"postalCode",
+                  "required":false
+               }
+            ]
+         },
+         {
+            "label":"Language",
+            "title":"Patient Demographics",
+            "subtitle":"What language does the patient prefer?",
+            "fields":[
+               {
+                  "name":"personLanguage",
+                  "required":false,
+                  "type":"select",
+                  "options":[
+                     "English",
+                     "Spanish",
+                     "French"
+                  ],
+                  "defaultOption":"Spanish"
+               }
+            ]
+         },
+         {
+            "label":"Phone Number",
+            "title":"Patient Demographics",
+            "subtitle":"What's the patient's phone number?",
+            "fields":[
+               {
+                  "name":"Telephone Number",
+                  "required":false,
+                  "type":"phone",
+                  "defaultCountry":"PH"
+               },
+               {
+                  "name":"Best contact time",
+                  "type":"time",
+                  "label":"Best Contact Time"
+               }
+            ]
+         },
+         {
+            "label":"Patient Location",
+            "title":"Patient Demographics",
+            "subtitle":"What's the patient's location?",
+            "fields":[
+               {
+                  "name":"LocationAttribute",
+                  "label":"Patient Location",
+                  "required":false,
+                  "type":"select",
+                  "optionSource":"locations"
+               }
+            ]
+         },
+         {
+            "label":"Nationality",
+            "title":"Patient Demographics",
+            "subtitle":"What is the nationality of a patient?",
+            "fields":[
+               {
+                  "name":"Nationality",
+                  "label":"Nationality",
+                  "required":false,
+                  "type":"select",
+                  "defaultOption":"Belgium",
+                  "optionSource":"concept",
+                  "optionUuid":"165657AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+               }
+            ]
+         },
+         {
+            "label":"Relatives",
+            "title":"Patient Demographics",
+            "subtitle":"Who is the patient related to?",
+            "fields":[
+               {
+                  "name":"relatives",
+                  "required":false,
+                  "type":"relatives"
+               }
+            ]
+         }
+      ]
+   }
+}
 	
 In this json object the order, validation, type of fields (text fields, dropdowns, available options) and fields names in the form can be applied –and edited in any moment.
 
