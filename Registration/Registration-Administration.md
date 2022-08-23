@@ -218,7 +218,8 @@ The most important part of registration form is 'config' section. There we confi
 * fields - an array of config UI objects displayed in each section
 
 Example (with one step with empty fields):
-`  "config": {
+``` 
+"config": {
     "steps": [
       {
         "label": "Name",
@@ -229,7 +230,8 @@ Example (with one step with empty fields):
         ]
       }
 	]
-   }`
+   }
+```
 
 How to configure 'fields' section? 
 Each object in fields consist of few basic properties like:
@@ -241,7 +243,7 @@ Each object in fields consist of few basic properties like:
 Supported field types: 
 * text - renderers text inputs. This type need not be explicitly defined - text inputs will be rendered by default
 Example: 
-`      
+```      
     "fields": [
       {
         "name": "givenName",
@@ -258,7 +260,7 @@ Example:
         "label": "Family Name"
       }
     ]
-`
+```
 //screenshot regForm1
 
 * buttons - renderers buttons. Details of buttons we can configure with 'options' property. It is an array of objects where single object contain "label" and "value" properties. "label" determines what will be shown on UI, and "value" determines what will be saved on the backend.
