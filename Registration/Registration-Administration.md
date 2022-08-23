@@ -231,7 +231,7 @@ Example (with one step with empty fields):
 			
         ]
       }
-]
+    ]
 }
 ```
 
@@ -249,22 +249,22 @@ Each object in fields consist of few basic properties like:
 
 Example: 
 ```      
-    "fields": [
-      {
-        "name": "givenName",
-        "label": "Given Name",
-        "required": true
-      },
-      {
-        "name": "middleName",
-        "label": "Middle Name"
-        "required": false
-      },
-      {
-        "name": "familyName",
-        "label": "Family Name"
-      }
-    ]
+"fields": [
+  {
+    "name": "givenName",
+    "label": "Given Name",
+    "required": true
+  },
+  {
+    "name": "middleName",
+    "label": "Middle Name"
+    "required": false
+  },
+  {
+    "name": "familyName",
+    "label": "Family Name"
+  }
+]
 ```
 //screenshot regForm1
 
@@ -272,23 +272,23 @@ Example:
 
 Example:
 ```
-    "fields": [
+"fields": [
+  {
+    "name": "gender",
+    "required": true,
+    "type": "buttons",
+    "options": [
       {
-        "name": "gender",
-        "required": true,
-        "type": "buttons",
-        "options": [
-          {
-            "label": "Male",
-            "value": "M"
-          },
-          {
-            "label": "Female",
-            "value": "F"
-          }
-        ]
+        "label": "Male",
+        "value": "M"
+      },
+      {
+        "label": "Female",
+        "value": "F"
       }
     ]
+  }
+]
 ```
 //screenshot regForm2
 
@@ -326,20 +326,20 @@ Example:
 
 Example:
 ```
-    "fields": [
-      {
-        "name": "Nationality",
-        "label": "Nationality",
-        "required": true,
-        "type": "select",
-        "options": [
-          "English",
-          "Spanish",
-          "French"
-        ],
-        "defaultOption":"Spanish"
-      }
-    ]
+"fields": [
+  {
+    "name": "Nationality",
+    "label": "Nationality",
+    "required": true,
+    "type": "select",
+    "options": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "defaultOption":"Spanish"
+  }
+]
 ```
 //screenshot regForm5
 
@@ -367,28 +367,28 @@ Example: (country concept with list of countries)
 
 Example:
 ```
-    "fields": [
-    	{
-        	"name": "LocationAttribute",
-        	"label": "Patient Location",
-        	"required": false,
-        	"type": "select",
-        	"optionSource": "locations"
-    	}
-    ]
+"fields": [
+	{
+    	"name": "LocationAttribute",
+    	"label": "Patient Location",
+    	"required": false,
+    	"type": "select",
+    	"optionSource": "locations"
+	}
+]
 ```
 
 * time - renderers time picker (hours 0-23, minutes 0-59). There is no specific additional configuration for this input type
 
 Example:
 ```
-        "fields": [
-          {
-            "name":"Best contact time",
-            "type":"time",
-            "label": "Best Contact Time"
-          }
-        ]
+"fields": [
+  {
+    "name":"Best contact time",
+    "type":"time",
+    "label": "Best Contact Time"
+  }
+]
 ```
 //screenshot regForm7
 
@@ -396,14 +396,14 @@ Example:
 
 Example:
 ```
-    "fields": [
-      {
-        "name": "Telephone Number",
-        "required": true,
-        "type": "phone",
-        "defaultCountry": "PH"
-      }
-    ]
+"fields": [
+  {
+    "name": "Telephone Number",
+    "required": true,
+    "type": "phone",
+    "defaultCountry": "PH"
+  }
+]
 ```
 //screenshot regForm8
 
@@ -411,13 +411,13 @@ Example:
 
 Example:
 ```
-    "fields": [
-      {
-        "name": "relatives",
-        "required": false,
-        "type": "relatives"
-      }
-    ]
+"fields": [
+  {
+    "name": "relatives",
+    "required": false,
+    "type": "relatives"
+  }
+]
 ```
 //screenshot regForm9
 
@@ -425,22 +425,22 @@ Example:
 
 Example:
 ```
-    "fields": [
-      {
-        "name": "birthdate",
-        "required": true,
-        "type": "date"
-      },
-      **{
-        "label": "Or",
-        "type": "separator"
-      }**,
-      {
-        "name": "birthdateYears",
-        "required": false,
-        "type": "number"
-      }
-    ]
+"fields": [
+  {
+    "name": "birthdate",
+    "required": true,
+    "type": "date"
+  },
+  **{
+    "label": "Or",
+    "type": "separator"
+  }**,
+  {
+    "name": "birthdateYears",
+    "required": false,
+    "type": "number"
+  }
+]
 ```
 //screenshot regForm10
 
