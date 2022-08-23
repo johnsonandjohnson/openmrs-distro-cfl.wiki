@@ -209,6 +209,223 @@ Exemplary app definition json for patient registration:
 	
 In this json object the order, validation, type of fields (text fields, dropdowns, available options) and fields names in the form can be applied –and edited in any moment.
 
+### What fields can we display and how to configure them?
+
+The most important part of registration form is 'config' section. There we configure the steps and fields displayed in the form. "Steps" property is an array of objects that describe what will be displayed in each section. Single 'step object' usually contains following fields:
+* label - text displayed in the menu panel
+* title - title header displayed in main section
+* subtitle - text displayed under the header text
+* fields - an array of config UI objects displayed in each section
+
+Example (with one step with empty fields):
+`  "config": {
+    "steps": [
+      {
+        "label": "Name",
+        "title": "Patient Demographics",
+        "subtitle": "What's the patient's name?",
+        "fields": [
+			
+        ]
+      }
+	]
+   }`
+
+How to configure 'fields' section? 
+Each object in fields consist of few basic properties like:
+* name - the name of property which is mapped into appropriate fields on the backend. It can be name of person attribute type or patient identifier type, name of gender or birthdate field etc. System will recognize how to map those fields and where to save values. 
+* label - text displayed as a placeholder of input field and also after entering the value text displayed in left upper corner of input field
+* required - determines if value is mandatory or not. Possible values: true or false. If not provided then false value will be used by default.
+* type - type of input field e.g. buttons, select etc. Depending on field type there can be different additional config
+
+Supported field types: 
+* text - renderers text inputs. This type need not be explicitly defined - text inputs will be rendered by default
+Example: 
+`      
+    "fields": [
+      {
+        "name": "givenName",
+        "label": "Given Name",
+        "required": true
+      },
+      {
+        "name": "middleName",
+        "label": "Middle Name"
+        "required": false
+      },
+      {
+        "name": "familyName",
+        "label": "Family Name"
+      }
+    ]
+`
+//screenshot regForm1
+
+* buttons - renderers buttons. Details of buttons we can configure with 'options' property. It is an array of objects where single object contain "label" and "value" properties. "label" determines what will be shown on UI, and "value" determines what will be saved on the backend.
+Example:
+`
+    "fields": [
+      {
+        "name": "gender",
+        "required": true,
+        "type": "buttons",
+        "options": [
+          {
+            "label": "Male",
+            "value": "M"
+          },
+          {
+            "label": "Female",
+            "value": "F"
+          }
+        ]
+      }
+    ]
+`
+//screenshot regForm2
+
+* date - renderers date picker where we can select day, month and year. There is no specific additional configuration for this input type
+Example:
+`
+"fields": [
+  {
+    "name": "birthdate",
+    "label": "Birthdate",
+    "required": true,
+    "type": "date"
+  }
+]
+`
+//screenshot regForm3
+
+* number - renderers input field where we can enter only number. We can type it manually or using up/down arrows
+Example:
+`
+"fields": [
+  {
+    "name": "birthdateMonths",
+    "label": "Estimated months",
+    "required": false,
+    "type": "number"
+  }
+]
+`
+//screenshot regForm4
+
+* select - renderers dropdown with configured values. Values can be configured via 'options' property. We can also set value which will be prefilled by default using 'defaultOption' property.
+Example:
+`
+    "fields": [
+      {
+        "name": "Nationality",
+        "label": "Nationality",
+        "required": true,
+        "type": "select",
+        "options": [
+          "English",
+          "Spanish",
+          "French"
+        ],
+        "defaultOption":"Spanish"
+      }
+    ]
+`
+//screenshot regForm5
+
+Additional options for select input type:
+- instead of hardcoded values list in "options" property, we can also fetch data from concept that includes set members. To do this we have to add "optionSource" property with "concept" value and "optionUuid" property with UUID of appropriate concept.
+Example: (country concept with list of countries)
+`
+"fields":[
+   {
+      "name":"Nationality",
+      "label":"Nationality",
+      "required":false,
+      "type":"select",
+      "defaultOption":"Belgium",
+      "optionSource":"concept",
+      "optionUuid":"165657AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+   }
+]
+`
+//screenshot regForm6
+- To populate the dropdown with locations configured in the system we have to only add "optionSource" property with "locations" value
+Example:
+`
+    "fields": [
+    	{
+    	"name": "LocationAttribute",
+    	"label": "Patient Location",
+    	"required": false,
+    	"type": "select",
+    	"optionSource": "locations"
+    	}
+    ]
+`
+
+* time - renderers time picker (hours 0-23, minutes 0-59). There is no specific additional configuration for this input type
+Example:
+`
+        "fields": [
+          {
+            "name":"Best contact time",
+            "type":"time",
+            "label": "Best Contact Time"
+          }
+        ]
+`
+//screenshot regForm7
+
+* phone - renderers special input type where we can select country and then international phone number prefix and country flag will be prefilled automatically. Validation checks if phone number is provided in proper pattern (different pattern in each country). We can also set default country (2-characters country ISO code) for which flag and phone prefix will be shown automatically.
+Example:
+`
+    "fields": [
+      {
+        "name": "Telephone Number",
+        "required": true,
+        "type": "phone",
+        "defaultCountry": "PH"
+      }
+    ]
+`
+//screenshot regForm8
+
+* relatives - special input type for defining relationships for being created patient. Values are fetched from relationship types configured in the system
+Example:
+`
+    "fields": [
+      {
+        "name": "relatives",
+        "required": false,
+        "type": "relatives"
+      }
+    ]
+`
+//screenshot regForm9
+
+* separator - special input type that renderers "new line" with optional separator text. It just separates two components with new line.
+Example:
+`
+    "fields": [
+      {
+        "name": "birthdate",
+        "required": true,
+        "type": "date"
+      },
+      **{
+        "label": "Or",
+        "type": "separator"
+      }**,
+      {
+        "name": "birthdateYears",
+        "required": false,
+        "type": "number"
+      }
+    ]
+`
+//screenshot regForm10
+
+
 ### Consent validation
 
 Consent validation is activated by default, but by the suitable global property it can be turned off.
