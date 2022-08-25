@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Distribution](#distribution)
-    * [4.0](#4_0)
+    * [4.0](#4-0)
 * [Modules](#modules)
 
 # Distribution
