@@ -126,7 +126,16 @@ _Maintenance release_
 ### 1.8.2 (CFLv3.0)
 
 ## Cfl
-### 1.3.1
+### 1.3.3
+1. Fix: NPE when visiting CfL login page after clicking a link on an other web page
+2. New: Added Referer-Policy, Content-Security and String-Transport-Security HTTP headers
+
+### 1.3.2
+1. Fix: Duplicated true/false concepts break Concept export via metadata sharing
+2. Fix: Encounters have Visit assigned automatically, instead just leaving them without Visit
+2. New: Added default apps for Charts module
+
+### 1.3.1 (CFLv4.0)
 1. **Breaking**: Renamed to openmrs-module-cfl
 1. Fix: Auto-generated patient identifer too long
 2. Fix: Doctor privilege level missing privileges
