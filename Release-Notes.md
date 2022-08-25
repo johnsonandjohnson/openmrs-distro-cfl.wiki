@@ -213,6 +213,26 @@ _Maintenance release_
 ### 1.5.3 (CFLv3.0)
 
 ## SMS
+### 1.2.8
+1. Fix: SMS which failed to be sent becasue of provider error are not resend
 
+### 1.2.7
+1. Fix: Long messages which are split into smaller don't work with some providers
+2. Add: New API foe scheduling Adhoc SMS
+
+### 1.2.6
+_Maintenance release_
+
+### 1.2.5 (CFLv4.0)
+1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+
+### 1.2.4
+_Maintenance release_
+
+### 1.2.3
+1. New: Various code quality improvements
+
+### 1.2.2
+1. New: Various code quality improvements
 
 ### 1.2.1 (CFLv3.0)
