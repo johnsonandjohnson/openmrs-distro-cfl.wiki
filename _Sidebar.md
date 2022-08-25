@@ -92,6 +92,7 @@ Old menu
 <summary>Development</summary>
 
 * [[Installation Guide|Dev-Installation-Guide]]
+* [[Release Notes|Release-notes]]
 </details>
 
 <details>
