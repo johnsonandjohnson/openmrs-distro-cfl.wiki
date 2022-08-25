@@ -1,0 +1,104 @@
+# Distribution
+
+## 4.0
+
+### Changes
+1. Renamed cfl module to cflcore module.
+2. Renamed cfldistribution module to cfl module.
+
+### Fixes
+
+
+### Connect for Life modules
+* callflows: 1.1.8
+* cfl: 1.3.1
+* cflcore: 1.9.1
+* etllite: 1.1.7
+* messages: 1.5.7
+* sms: 1.2.5
+* visits: 1.3.5
+
+### OpenMRS modules
+* openmrs-core: **2.3.6-SNAPSHOT (Custom Connect for Life fork!)**
+* addresshierarchy: 2.11.0
+* adminui: 1.3.0
+* allergyui: 1.3.0
+* appframework: 2.15.0**-SNAPSHOT**
+* appoitmentscheduling: 1.12.0
+* appoitmentschedulingui: 1.9.0
+* appui: 1.13.0
+* attachments: 2.4.0
+* calculation: 1.2
+* coreapps: 1.29.0
+* dataexchange: 1.3.4
+* emrapi: 1.29.0**-SNAPSHOT**
+* event: 2.9.0**-SNAPSHOT**
+* fhir: 1.20.0
+* formentryapp: 1.4.2
+* htmlformentry: 4.0.0
+* htmlformentryui: 2.0.0**-SNAPSHOT**
+* htmlwidgets: 1.10.0
+* idgen: 4.5.0
+* legacyui: 1.6.0
+* locationbasedaccess: 0.3.0**-SNAPSHOT**
+* metadatadeploy: 1.11.0
+* metadatamapping: 1.3.4
+* metadatasharing: 1.6.0
+* openconceptlab: 2.0.0**-SNAPSHOT**
+* owa: 1.10.0
+* patientflags: **3.0.3-SNAPSHOT (Custom Connect for Life fork!)**
+* providermanagement: 2.10.0
+* registrationapp: 1.20.0**-SNAPSHOT**
+* registrationcore: 1.9.0
+* reporting: **1.21.0-SNAPSHOT (Custom Connect for Life fork!)**
+* reportingcompatibility: 2.0.6
+* reportingrest: 1.11.0
+* reportingui: 1.6.0
+* serialization.xstream: 0.2.14
+* uicommons: 2.14.0**-SNAPSHOT**
+* uiframework: 3.19.0
+* uilibrary: 2.0.6
+* webservices.rest: **2.29.1-SNAPSHOT (Custom Connect for Life frok!)**
+
+## 3.0
+
+### Connect for Life modules
+* callflows: 1.1.5
+* cfl: 1.8.2
+* cfldistribution: 1.2.7
+* etllite: 1.1.4
+* messages: 1.5.3
+* sms: 1.2.1
+* visits: 1.3.2
+
+# Modules
+
+## Callflows
+### 1.1.10
+_Maintenance release_
+
+### 1.1.9
+1. Fix: Callflows fails to schedule a call when a maximum concurrent calls limit is reached
+2. Fix: Callflows pages redirect to old CFL UI resulting in 'page not found' error
+3. New: Various code quality improvements
+
+### 1.1.8
+1. Breaking: Adapted Callflows UI to work **only with CFL UI 1.7.5 or later**
+
+### 1.1.7
+1. Fix: Callflow renderer UI doesn't allow to add renderer
+2. New: Various code quality improvements
+
+### 1.1.6
+1. Fix: Multiple delivery attempts created for a call in some cases
+2. New: Authentication can be enabled via Callflow provider configuration
+3. New: Callflow provider's request body becomes directly editeable
+
+## cflcore
+### 1.8.3
+1. Fix: AdHoc message limits maximum recipients size
+2. Fix: Manage address data upload performance
+3. New: System logo can be hidden on login page via GP configuration
+4. New: Added build-in REST API documentation page
+
+### 1.8.2
