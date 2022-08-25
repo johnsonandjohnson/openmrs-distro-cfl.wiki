@@ -238,7 +238,19 @@ _Maintenance release_
 ### 1.2.1 (CFLv3.0)
 
 ## Visit
-### 1.3.3
+### 1.3.7
+1. Fix: Visit date changed is not set for new Visit
 
+### 1.3.6
+_Maintenance release_
+
+### 1.3.5 (CFLv4.0)
+1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+
+### 1.3.4
+1. New: Various code quality improvements
+
+### 1.3.3
+1. New: Various code quality improvements
 
 ### 1.3.2 (CFLv3.0)
