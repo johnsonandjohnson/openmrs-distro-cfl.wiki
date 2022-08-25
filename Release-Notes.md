@@ -83,7 +83,7 @@ _Maintenance release_
 3. New: Various code quality improvements
 
 ### 1.1.8 (CFLv4.0)
-1. Breaking: Adapted Callflows UI to work **only with CFL UI 1.7.5 or later**
+1. **Breaking**: Adapted Callflows UI to work **only with CFL UI 1.7.5 or later**
 
 ### 1.1.7
 1. Fix: Callflow renderer UI doesn't allow to add renderer
@@ -125,3 +125,24 @@ _Maintenance release_
 
 ### 1.8.2 (CFLv3.0)
 
+## Cfl
+### 1.3.1
+1. **Breaking**: Renamed to openmrs-module-cfl
+1. Fix: Auto-generated patient identifer too long
+2. Fix: Doctor privilege level missing privileges
+3. Fix: Locations created via Manage locations page miss Visit and Login Location tags
+4. New: CfL Doctor user is created automatically
+5. New: Various code quality improvements
+6. New: Improved message shown on login page when user is blocked 
+
+### 1.3.0
+1. **Breaking**: Removed OpenMRS reference app modules
+2. **Breaking**: Removed demo/test data
+3. New: Implemented pages which previously ware added by OpenMRS reference app modules
+3. New: System logo can be hidden on login page via GP configuration
+
+### 1.2.8
+1. New: Added Super Admin role
+2. New: Various code quality improvements
+
+### 1.2.7 (CFLv3.0)
