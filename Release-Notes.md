@@ -11,8 +11,8 @@
 
 ### Connect for Life modules
 * callflows: 1.1.8
-* cfl: 1.3.1
 * cflcore: 1.9.1
+* cfl: 1.3.1
 * etllite: 1.1.7
 * messages: 1.5.7
 * sms: 1.2.5
@@ -82,7 +82,7 @@ _Maintenance release_
 2. Fix: Callflows pages redirect to old CFL UI resulting in 'page not found' error
 3. New: Various code quality improvements
 
-### 1.1.8
+### 1.1.8 (CFLv4.0)
 1. Breaking: Adapted Callflows UI to work **only with CFL UI 1.7.5 or later**
 
 ### 1.1.7
@@ -94,9 +94,28 @@ _Maintenance release_
 2. New: Authentication can be enabled via Callflow provider configuration
 3. New: Callflow provider's request body becomes directly editeable
 
-## cflcore
-### 1.8.4
+### 1.1.5 (CFLv3.0)
 
+## Cfl Core
+### 1.9.2
+1. New: Various code quality improvements
+
+### 1.9.1 (CFLv4.0)
+1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.5 or later**
+2. Fix: Setting patient identifiers to empty text fails
+3. Fix: Empty cells at the end of address hierrarchy file break upload
+4. Fix: A duplicated Dosing Visit gets created sometimes
+5. Fix: Adhoc message incorrectly sends message at a patient's best contact time, instead at the specified time
+6. New: Various code quality improvements
+7. New: Improved Address Hierarchy validation messages
+
+### 1.9.0
+1. New: Default CfL country-based properties have now default values applied during first start.
+2. New: Remove login page customization (moved to cfl module)
+
+### 1.8.4
+1. Fix: Wrong redirection after deleting a caregiver
+2. New: Various code quality improvements
 
 ### 1.8.3
 1. Fix: AdHoc message limits maximum recipients size
@@ -104,4 +123,5 @@ _Maintenance release_
 3. New: System logo can be hidden on login page via GP configuration
 4. New: Added build-in REST API documentation page
 
-### 1.8.2
+### 1.8.2 (CFLv3.0)
+
