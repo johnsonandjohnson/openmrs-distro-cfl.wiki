@@ -7,6 +7,10 @@
     * [Callflows](#callflows) 
     * [Cfl Core](#cfl-core) 
     * [Cfl](#cfl)
+    * [ETL](#etl)
+    * [Messages](#messages)
+    * [SMS](#sms)
+    * [Visits](#visits)
 
 # Distribution
 
@@ -89,7 +93,6 @@ _Maintenance release_
 
 ### 1.1.9
 1. Fix: Callflows fails to schedule a call when a maximum concurrent calls limit is reached
-2. Fix: Callflows pages redirect to old CFL UI resulting in 'page not found' error
 3. New: Various code quality improvements
 
 ### 1.1.8 (CFLv4.0)
@@ -146,7 +149,7 @@ _Maintenance release_
 2. New: Added default apps for Charts module
 
 ### 1.3.1 (CFLv4.0)
-1. **Breaking**: Renamed to openmrs-module-cfl
+1. **Breaking**: Renamed this module to openmrs-module-cfl, works **only with CFL UI 1.7.5 or later**
 1. Fix: Auto-generated patient identifer too long
 2. Fix: Doctor privilege level missing privileges
 3. Fix: Locations created via Manage locations page miss Visit and Login Location tags
@@ -165,3 +168,51 @@ _Maintenance release_
 2. New: Various code quality improvements
 
 ### 1.2.7 (CFLv3.0)
+
+## ETL
+### 1.1.9
+_Maintenance release_
+
+### 1.1.8
+1. New: Various code quality improvements
+
+### 1.1.7 (CFLv4.0)
+1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+
+### 1.1.6
+1. New: Various code quality improvements
+
+### 1.1.5
+1. New: Various code quality improvements
+
+### 1.1.4 (CFLv3.0)
+
+## Messages
+### 1.5.9
+_Maintenance release_
+
+### 1.5.8
+1. Fix: For some cases messages are delivered after best contact time
+2. Fix: Invalid Best contact time of a patient, breaks messages service for all other patients
+
+### 1.5.7 (CFLv4.0)
+1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+
+### 1.5.6
+1. New: Country Property will use default value if there is no value for specific country
+2. New: Various code quality improvements 
+
+### 1.5.5
+1. New: Various code quality improvements
+
+### 1.5.4
+1. Fix: Multiple delivery attempts for one call
+2. Fix: Manage messages page doesn't work when no health Tips are in the system
+3. New: Various code quality improvements
+
+### 1.5.3 (CFLv3.0)
+
+## SMS
+
+
+### 1.2.1 (CFLv3.0)
