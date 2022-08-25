@@ -52,6 +52,7 @@
 **Developer Guide**
 
 * [[Installation Guide|Dev-Installation-Guide]]
+* [[Release Notes|Release-Notes]]
 
 =============
 
@@ -92,7 +93,7 @@ Old menu
 <summary>Development</summary>
 
 * [[Installation Guide|Dev-Installation-Guide]]
-* [[Release Notes|Release-notes]]
+* [[Release Notes|Release-Notes]]
 </details>
 
 <details>
