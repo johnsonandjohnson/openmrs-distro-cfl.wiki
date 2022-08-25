@@ -95,6 +95,9 @@ _Maintenance release_
 3. New: Callflow provider's request body becomes directly editeable
 
 ## cflcore
+### 1.8.4
+
+
 ### 1.8.3
 1. Fix: AdHoc message limits maximum recipients size
 2. Fix: Manage address data upload performance
