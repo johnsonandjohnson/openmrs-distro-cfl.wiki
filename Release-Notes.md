@@ -11,6 +11,7 @@
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
+    * [CfL OWA](#cfl-owa)
 
 # Distribution
 
@@ -31,6 +32,7 @@
 * messages: 1.5.7
 * sms: 1.2.5
 * visits: 1.3.5
+* cfl-owa: 
 
 ### OpenMRS modules
 * openmrs-core: **2.3.6-SNAPSHOT (Custom Connect for Life fork!)**
@@ -84,6 +86,7 @@
 * messages: 1.5.3
 * sms: 1.2.1
 * visits: 1.3.2
+* cflui-owa: 1.5.2
 
 # Modules
 
@@ -254,3 +257,36 @@ _Maintenance release_
 1. New: Various code quality improvements
 
 ### 1.3.2 (CFLv3.0)
+
+## CfL OWA
+### 1.7.6
+1. New: New type of field - time picker - has been added to registration form field types
+
+### 1.7.5
+1. Fix: Date field type in patient registration form breaks the form
+2. Fix: Duplicated Person is created when editing user account
+
+### 1.7.4
+_Maintenance release_
+
+### 1.7.3
+1. New: Data visualisation moved to seperate module
+
+### 1.7.2
+1. **Breaking**: Renamed OWA from cfl-ui to cfl
+    1. All URLs which point to Cfl UI pages needs to be updated to reflect this change
+
+### 1.7.0
+1. New: Data visualisation 
+2. New: Various code quality improvements
+
+### 1.6.1
+1. New: Notification configuration pulls countries from concepts
+
+### 1.6.0
+1. Fix: CfL UI contians pages which are not part of Connect for Life
+2. New: Address hierarchy shows infomration about invalid records from the uploaded file
+3. New: Provider account can be created from manage user account page
+4. New: Location management supports cluster and country code attributes
+
+### 1.5.2 (CFLv3.0)
