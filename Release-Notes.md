@@ -17,15 +17,11 @@
 
 ## 4.0
 
-### Changes
 1. Renamed cfl module to cflcore module.
 2. Renamed cfldistribution module to cfl module.
 3. Removed demo configruation and OpenMRS configuration from the Connect for Life distribution.
     1. It makes custom configuration easier.
     2. It removes configuration which was 'undeleteable', making it possible to have only things which are relevant.
-
-### Fixes
-
 
 ### Connect for Life modules
 * callflows: 1.1.8
