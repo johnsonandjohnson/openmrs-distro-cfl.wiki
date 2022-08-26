@@ -23,7 +23,6 @@
 3. Removed demo configruation and OpenMRS configuration from the Connect for Life distribution.
     1. It makes custom configuration easier.
     2. It removes configuration which was 'undeleteable', making it possible to have only things which are relevant.
-3. Improved Address hierarchy import page.
 
 ### Upgrade notes
 1. Before starting Connect for Life v4.0 on v3.0 server, the modules with old names must be removed. If regular installation process is used, then it's enough to delete all files from .OpenMRS/modules directory from inside web app's Docker container.
