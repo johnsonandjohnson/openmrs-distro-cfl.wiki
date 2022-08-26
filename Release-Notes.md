@@ -20,16 +20,15 @@
 ## 4.0
 
 ### Changes
-1. Renamed cfl module to cflcore module.
-2. Renamed cfldistribution module to cfl module.
-3. Removed demo configruation and OpenMRS configuration from the Connect for Life distribution.
-    1. It makes custom configuration easier.
+1. Renamed openmrs-cfl-module to openmrs-module-cflcore module.
+2. Renamed openmrs-module-cfldistribution module to openmrs-module-cfl module.
+3. Removed demo configruation and OpenMRS reference configuration from the Connect for Life distribution.
+    1. It makes customizing configuration easier.
     2. It removes configuration which was 'undeleteable', making it possible to have only things which are relevant.
-3. Open Concept Lab import during initial startup.
+3. Open Concept Lab import during the initial startup.
     1. Distribution comes bundled with CIEL concept directory. The concpets are imported during initial startup.
 2. Distribution package comes with default Tomcat application for root path (when user types only a domain name in URL, withou /openmrs context) which redirects to the /openmrs.
-    1. E.g.: typing http://hostname/ redirects to http://hostname/openmrs
-    2. Previously, you needed to conifgure it yourself otherwise http://hostname/ would lead to Tomcat's admin page.
+    1. Going to http://hostname/ redirects to http://hostname/openmrs.
 
 ### Upgrade notes
 1. Before starting Connect for Life v4.0 on v3.0 server, the modules with old names must be removed. If regular installation process is used, then it's enough to delete all files from .OpenMRS/modules directory from inside web app's Docker container.
