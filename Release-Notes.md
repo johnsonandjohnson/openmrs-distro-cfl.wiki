@@ -84,7 +84,7 @@
 * uicommons: 2.14.0**-SNAPSHOT**
 * uiframework: 3.19.0
 * uilibrary: 2.0.6
-* webservices.rest: **2.29.1-SNAPSHOT (Custom Connect for Life frok!)**
+* webservices.rest: **2.29.1-SNAPSHOT (Custom Connect for Life fork!)**
 
 ## 3.0
 
