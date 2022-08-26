@@ -1,40 +1,40 @@
 # Release Notes
 
-# Table of contents
+## Table of contents
 
 * [Distribution](#distribution)
     * [4.0](#4-0)
     * [3.0](#3-0)
 * [Modules](#modules)
     * [Callflows](#callflows) 
-    * [Cfl Core](#cfl-core) 
-    * [Cfl](#cfl)
+    * [CfL Core](#cfl-core) 
+    * [CfL](#cfl)
     * [ETL](#etl)
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
     * [CfL OWA](#cfl-owa)
 
-# Distribution
+## Distribution
 
-## 4.0
+### 4.0
 
-### Changes
+#### Changes
 1. Renamed openmrs-cfl-module to openmrs-module-cflcore module.
 2. Renamed openmrs-module-cfldistribution module to openmrs-module-cfl module.
-3. Removed demo configruation and OpenMRS reference configuration from the Connect for Life distribution.
+3. Removed demo configuration and OpenMRS reference configuration from the Connect for Life distribution.
     1. It makes customizing configuration easier.
-    2. It removes configuration which was 'undeleteable', making it possible to have only things which are relevant.
+    2. It removes configuration which was 'undeletable', making it possible to have only things which are relevant.
 3. Open Concept Lab import during the initial startup.
-    1. Distribution comes bundled with CIEL concept directory. The concpets are imported during initial startup.
-2. Distribution package comes with default Tomcat application for root path (when user types only a domain name in URL, withou /openmrs context) which redirects to the /openmrs.
+    1. Distribution comes bundled with CIEL concept directory. The concepts are imported during initial startup.
+2. Distribution package comes with default Tomcat application for root path (when user types only a domain name in URL, without /openmrs context) which redirects to the /openmrs.
     1. Going to http://hostname/ redirects to http://hostname/openmrs.
 
-### Upgrade notes
+#### Upgrade notes
 1. Before starting Connect for Life v4.0 on v3.0 server, the modules with old names must be removed. If regular installation process is used, then it's enough to delete all files from .OpenMRS/modules directory from inside web app's Docker container.
 2. After the start, there will be a new liqubase changelogs in DB - this is expected, they are backwards compatible.
 
-### Connect for Life modules
+#### Connect for Life modules
 * callflows: 1.1.8
 * cflcore: 1.9.1
 * cfl: 1.3.1
@@ -44,7 +44,7 @@
 * visits: 1.3.5
 * cfl-owa: 
 
-### OpenMRS modules
+#### OpenMRS modules
 * openmrs-core: **2.3.6-SNAPSHOT (Custom Connect for Life fork!)**
 * addresshierarchy: 2.11.0
 * adminui: 1.3.0
@@ -86,9 +86,9 @@
 * uilibrary: 2.0.6
 * webservices.rest: **2.29.1-SNAPSHOT (Custom Connect for Life fork!)**
 
-## 3.0
+### 3.0
 
-### Connect for Life modules
+#### Connect for Life modules
 * callflows: 1.1.5
 * cfl: 1.8.2
 * cfldistribution: 1.2.7
@@ -98,35 +98,35 @@
 * visits: 1.3.2
 * cflui-owa: 1.5.2
 
-# Modules
+## Modules
 
-## Callflows
-### 1.1.10
+### Callflows
+#### 1.1.10
 _Maintenance release_
 
-### 1.1.9
+#### 1.1.9
 1. Fix: Callflows fails to schedule a call when a maximum concurrent calls limit is reached
 3. New: Various code quality improvements
 
-### 1.1.8 (CFLv4.0)
+#### 1.1.8 (CFLv4.0)
 1. **Breaking**: Adapted Callflows UI to work **only with CFL UI 1.7.2 or later**
 
-### 1.1.7
+#### 1.1.7
 1. Fix: Callflow renderer UI doesn't allow to add renderer
 2. New: Various code quality improvements
 
-### 1.1.6
+#### 1.1.6
 1. Fix: Multiple delivery attempts created for a call in some cases
 2. New: Authentication can be enabled via Callflow provider configuration
 3. New: Callflow provider's request body becomes directly editeable
 
-### 1.1.5 (CFLv3.0)
+#### 1.1.5 (CFLv3.0)
 
-## Cfl Core
-### 1.9.2
+### CfL Core
+#### 1.9.2
 1. New: Various code quality improvements
 
-### 1.9.1 (CFLv4.0)
+#### 1.9.1 (CFLv4.0)
 1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.2 or later**
 2. Fix: Setting patient identifiers to empty text fails
 3. Fix: Empty cells at the end of address hierrarchy file break upload
@@ -135,33 +135,33 @@ _Maintenance release_
 6. New: Various code quality improvements
 7. New: Improved Address Hierarchy validation messages
 
-### 1.9.0
-1. New: Default CfL country-based properties have now default values applied during first start.
+#### 1.9.0
+1. New: Default CfL country-based properties have now default values applied during first start
 2. New: Remove login page customization (moved to cfl module)
 
-### 1.8.4
+#### 1.8.4
 1. Fix: Wrong redirection after deleting a caregiver
 2. New: Various code quality improvements
 
-### 1.8.3
+#### 1.8.3
 1. Fix: AdHoc message limits maximum recipients size
 2. Fix: Manage address data upload performance
 3. New: System logo can be hidden on login page via GP configuration
 4. New: Added build-in REST API documentation page
 
-### 1.8.2 (CFLv3.0)
+#### 1.8.2 (CFLv3.0)
 
-## Cfl
-### 1.3.3
+### CfL
+#### 1.3.3
 1. Fix: NPE when visiting CfL login page after clicking a link on an other web page
 2. New: Added Referer-Policy, Content-Security and String-Transport-Security HTTP headers
 
-### 1.3.2
+#### 1.3.2
 1. Fix: Duplicated true/false concepts break Concept export via metadata sharing
 2. Fix: Encounters have Visit assigned automatically, instead just leaving them without Visit
 2. New: Added default apps for Charts module
 
-### 1.3.1 (CFLv4.0)
+#### 1.3.1 (CFLv4.0)
 1. **Breaking**: Renamed this module to openmrs-module-cfl, works **only with CFL UI 1.7.2 or later**
 1. Fix: Auto-generated patient identifer too long
 2. Fix: Doctor privilege level missing privileges
@@ -170,133 +170,133 @@ _Maintenance release_
 5. New: Various code quality improvements
 6. New: Improved message shown on login page when user is blocked 
 
-### 1.3.0
+#### 1.3.0
 1. **Breaking**: Removed OpenMRS reference app modules
 2. **Breaking**: Removed demo/test data
-3. New: Implemented pages which previously ware added by OpenMRS reference app modules
+3. New: Implemented pages which previously were added by OpenMRS reference app modules
 3. New: System logo can be hidden on login page via GP configuration
 
-### 1.2.8
+#### 1.2.8
 1. New: Added Super Admin role
 2. New: Various code quality improvements
 
-### 1.2.7 (CFLv3.0)
+#### 1.2.7 (CFLv3.0)
 
-## ETL
-### 1.1.9
+### ETL
+#### 1.1.9
 _Maintenance release_
 
-### 1.1.8
+#### 1.1.8
 1. New: Various code quality improvements
 
-### 1.1.7 (CFLv4.0)
+#### 1.1.7 (CFLv4.0)
 1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
-### 1.1.6
+#### 1.1.6
 1. New: Various code quality improvements
 
-### 1.1.5
+#### 1.1.5
 1. New: Various code quality improvements
 
-### 1.1.4 (CFLv3.0)
+#### 1.1.4 (CFLv3.0)
 
-## Messages
-### 1.5.9
+### Messages
+#### 1.5.9
 _Maintenance release_
 
-### 1.5.8
+#### 1.5.8
 1. Fix: For some cases messages are delivered after best contact time
 2. Fix: Invalid Best contact time of a patient, breaks messages service for all other patients
 
-### 1.5.7 (CFLv4.0)
+#### 1.5.7 (CFLv4.0)
 1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
-### 1.5.6
-1. New: Country Property will use default value if there is no value for specific country
+#### 1.5.6
+1. New: Country property will use default value if there is no value for specific country
 2. New: Various code quality improvements 
 
-### 1.5.5
+#### 1.5.5
 1. New: Various code quality improvements
 
-### 1.5.4
+#### 1.5.4
 1. Fix: Multiple delivery attempts for one call
 2. Fix: Manage messages page doesn't work when no health Tips are in the system
 3. New: Various code quality improvements
 
-### 1.5.3 (CFLv3.0)
+#### 1.5.3 (CFLv3.0)
 
-## SMS
-### 1.2.8
+### SMS
+#### 1.2.8
 1. Fix: SMS which failed to be sent becasue of provider error are not resend
 
-### 1.2.7
+#### 1.2.7
 1. Fix: Long messages which are split into smaller don't work with some providers
-2. Add: New API foe scheduling Adhoc SMS
+2. Add: New API for scheduling Adhoc SMS
 
-### 1.2.6
+#### 1.2.6
 _Maintenance release_
 
-### 1.2.5 (CFLv4.0)
+#### 1.2.5 (CFLv4.0)
 1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
-### 1.2.4
+#### 1.2.4
 _Maintenance release_
 
-### 1.2.3
+#### 1.2.3
 1. New: Various code quality improvements
 
-### 1.2.2
+#### 1.2.2
 1. New: Various code quality improvements
 
-### 1.2.1 (CFLv3.0)
+#### 1.2.1 (CFLv3.0)
 
-## Visit
-### 1.3.7
+### Visit
+#### 1.3.7
 1. Fix: Visit date changed is not set for new Visit
 
-### 1.3.6
+#### 1.3.6
 _Maintenance release_
 
-### 1.3.5 (CFLv4.0)
+#### 1.3.5 (CFLv4.0)
 1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
-### 1.3.4
+#### 1.3.4
 1. New: Various code quality improvements
 
-### 1.3.3
+#### 1.3.3
 1. New: Various code quality improvements
 
-### 1.3.2 (CFLv3.0)
+#### 1.3.2 (CFLv3.0)
 
-## CfL OWA
-### 1.7.6
+### CfL OWA
+#### 1.7.6
 1. New: New type of field - time picker - has been added to registration form field types
 
-### 1.7.5
+#### 1.7.5
 1. Fix: Date field type in patient registration form breaks the form
 2. Fix: Duplicated Person is created when editing user account
 
-### 1.7.4
+#### 1.7.4
 _Maintenance release_
 
-### 1.7.3
+#### 1.7.3
 1. New: Data visualisation moved to seperate module
 
-### 1.7.2 (CFLv4.0)
+#### 1.7.2 (CFLv4.0)
 1. **Breaking**: Renamed OWA from cfl-ui to cfl
     1. All URLs which point to Cfl UI pages needs to be updated to reflect this change
 
-### 1.7.0
+#### 1.7.0
 1. New: Data visualisation 
 2. New: Various code quality improvements
 
-### 1.6.1
+#### 1.6.1
 1. New: Notification configuration pulls countries from concepts
 
-### 1.6.0
-1. Fix: CfL UI contians pages which are not part of Connect for Life
-2. New: Address hierarchy shows infomration about invalid records from the uploaded file
+#### 1.6.0
+1. Fix: CfL UI contains pages which are not part of Connect for Life
+2. New: Address hierarchy shows information about invalid records from the uploaded file
 3. New: Provider account can be created from manage user account page
 4. New: Location management supports cluster and country code attributes
 
-### 1.5.2 (CFLv3.0)
+#### 1.5.2 (CFLv3.0)
