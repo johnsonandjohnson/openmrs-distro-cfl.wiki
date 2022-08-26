@@ -1,3 +1,5 @@
+# Release Notes
+
 # Table of contents
 
 * [Distribution](#distribution)
