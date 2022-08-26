@@ -20,6 +20,9 @@
 ### Changes
 1. Renamed cfl module to cflcore module.
 2. Renamed cfldistribution module to cfl module.
+3. Removed demo configruation and OpenMRS configuration from the Connect for Life distribution.
+    1. It makes custom configuration easier.
+    2. It removes configuration which was 'undeleteable', making it possible to have only things which are relevant.
 
 ### Fixes
 
@@ -99,7 +102,7 @@ _Maintenance release_
 3. New: Various code quality improvements
 
 ### 1.1.8 (CFLv4.0)
-1. **Breaking**: Adapted Callflows UI to work **only with CFL UI 1.7.5 or later**
+1. **Breaking**: Adapted Callflows UI to work **only with CFL UI 1.7.2 or later**
 
 ### 1.1.7
 1. Fix: Callflow renderer UI doesn't allow to add renderer
@@ -117,7 +120,7 @@ _Maintenance release_
 1. New: Various code quality improvements
 
 ### 1.9.1 (CFLv4.0)
-1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.5 or later**
+1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.2 or later**
 2. Fix: Setting patient identifiers to empty text fails
 3. Fix: Empty cells at the end of address hierrarchy file break upload
 4. Fix: A duplicated Dosing Visit gets created sometimes
@@ -152,7 +155,7 @@ _Maintenance release_
 2. New: Added default apps for Charts module
 
 ### 1.3.1 (CFLv4.0)
-1. **Breaking**: Renamed this module to openmrs-module-cfl, works **only with CFL UI 1.7.5 or later**
+1. **Breaking**: Renamed this module to openmrs-module-cfl, works **only with CFL UI 1.7.2 or later**
 1. Fix: Auto-generated patient identifer too long
 2. Fix: Doctor privilege level missing privileges
 3. Fix: Locations created via Manage locations page miss Visit and Login Location tags
@@ -180,7 +183,7 @@ _Maintenance release_
 1. New: Various code quality improvements
 
 ### 1.1.7 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
 ### 1.1.6
 1. New: Various code quality improvements
@@ -199,7 +202,7 @@ _Maintenance release_
 2. Fix: Invalid Best contact time of a patient, breaks messages service for all other patients
 
 ### 1.5.7 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
 ### 1.5.6
 1. New: Country Property will use default value if there is no value for specific country
@@ -227,7 +230,7 @@ _Maintenance release_
 _Maintenance release_
 
 ### 1.2.5 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
 ### 1.2.4
 _Maintenance release_
@@ -248,7 +251,7 @@ _Maintenance release_
 _Maintenance release_
 
 ### 1.3.5 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.5 or later**
+1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
 
 ### 1.3.4
 1. New: Various code quality improvements
@@ -272,7 +275,7 @@ _Maintenance release_
 ### 1.7.3
 1. New: Data visualisation moved to seperate module
 
-### 1.7.2
+### 1.7.2 (CFLv4.0)
 1. **Breaking**: Renamed OWA from cfl-ui to cfl
     1. All URLs which point to Cfl UI pages needs to be updated to reflect this change
 
