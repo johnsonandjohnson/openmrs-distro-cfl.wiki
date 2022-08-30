@@ -26,6 +26,7 @@
 * [[SMS|SMS]]
 * [[ETL Lite|ETLLite]]
 * [[Reports|Reports]]
+* [[Allergies|Allergies]]
 </details>
 
 <details>
