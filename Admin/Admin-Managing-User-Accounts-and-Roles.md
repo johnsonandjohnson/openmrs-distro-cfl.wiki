@@ -6,7 +6,7 @@ Page allowing to manage user accounts is available from the "System Administrati
 
 [[/uploads/admin2.1.png]]
 
-### Adding new user account
+### Add user account
 
 To add a new user account, you need to click the "Add New Account" button.
 
@@ -34,7 +34,7 @@ Password needs to be at least 8 characters long and it should have at least one 
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login.
 
-### Editing user account
+### Edit user account
 
 Clicking the "pen" icon near an account opens it’s "Edit account" page.
 
@@ -52,7 +52,7 @@ After clicking it, a user is redirected to the "Role Management" Page.
 
 [[/uploads/admin2.8.png]]
 
-### Adding new role
+### Add role
 
 By clicking the “Add Role” link, you can add a new role.
 
