@@ -36,6 +36,7 @@
 
 **User Guide**
 
+<details>
 <summary>Core</summary>
 
 * [[Registration|Registration]]
@@ -43,6 +44,7 @@
 * [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
 </details>
 
+<details>
 <summary>Modules</summary>
 
 * [[Messages|Messages]]
@@ -58,6 +60,7 @@
 
 **Developer Guide**
 
+<details>
 <summary>Installation</summary>
 
 * [[Installation Guide|Dev-Installation-Guide]]
