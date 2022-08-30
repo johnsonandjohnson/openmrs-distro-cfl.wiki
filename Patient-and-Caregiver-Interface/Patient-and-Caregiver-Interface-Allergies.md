@@ -44,7 +44,3 @@ From this page, allergies can be edited and removed by clicking applicable icon 
 By “Return” button, the user is sent back to the Patient’s dashboard. Added allergies are displayed on the allergies’ widget:
 
 [[/uploads/int3.6.png]]
-
-## Administration
-
-The allergies module is administered with the concepts. Those are used for example to add/remove allergens and reactions. Visit [OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Administering+Concepts) for more information.
