@@ -8,7 +8,7 @@
     * [Add role](#add-role)
     * [Edit role](#edit-role)
     * [Delete role](#delete-role)
-* [Pre-set roles & privileges](#pre-set-roles-&-privileges)
+* [Pre-set roles & privileges](#pre-set-roles--privileges)
 
 ## Introduction
 
