@@ -8,7 +8,7 @@
     * [Add role](#add-role)
     * [Edit role](#edit-role)
     * [Delete role](#delete-role)
-* [Pre-set roles/privileges](#pre-set-rolesprivileges)
+* [Pre-set roles & privileges](#pre-set-roles-&-privileges)
 
 ## Introduction
 
@@ -94,7 +94,7 @@ To delete a role, you need to mark the checkbox on the left from the Role link a
 
 [[/uploads/admin2.13.png]]
 
-## Pre-set rolesprivileges
+## Pre-set roles & privileges
 
 As mentioned in the “Specific account” section, 3 roles can be applied to a user account:
 
