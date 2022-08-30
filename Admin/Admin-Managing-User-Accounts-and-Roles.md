@@ -1,5 +1,15 @@
 # User Accounts And Roles
 
+## Table of contents
+
+* [Introduction](#introduction)
+    * [Add user account](#Add user account)
+* [Managing roles in advanced administration](#Managing roles in advanced administration)
+    * [Add role](#Add role)
+    * [Edit role](#Edit role)
+    * [Delete role](#Delete role)
+* [Pre-set roles/privileges](#Pre-set roles/privileges)
+
 ## Introduction
 
 Page allowing to manage user accounts is available from the "System Administration" page.
