@@ -64,7 +64,3 @@ The basic set of conditions consists of those presented below:
 Non-coded condition can be provided as well, if needed. It will be presented in quotation marks on the widget:
 
 [[/uploads/int4.9.png]]
-
-## Administration
-
-The conditions module is administered with the concepts. Those are used for example to add/remove coded conditions. Visit [OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Administering+Concepts) for more information.
