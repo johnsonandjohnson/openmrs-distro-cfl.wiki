@@ -1,20 +1,28 @@
 # Countries
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Add country](#add-country)
+    * [Manually](#manually)
+    * [Upload](#upload)
+* [Edit country](#edit-country)
+
 ## Introduction
 
 The "Manage countries" page can be found in the "Advanced Administration" under the section "CFL Module".
 
 [[/uploads/adminmanagecountries1_1.png]]
 
-### Add country
+## Add country
 
 There are two ways to add a country:
 * Manually using the user interface
 * Via upload a file with countries
 
-#### Manually creating country using interface
+### Manually
 
-To add a new country, you need to click the "Add New Country" button.
+To add add a new country, you need to click the "Add New Country" button.
 
 [[/uploads/adminmanagecountries1_2b.png]]
 
@@ -22,7 +30,7 @@ On this page, in the "Country name" section, country name needs to be filled in.
 
 [[/uploads/adminmanagecountries1_3.png]]
 
-#### Upload file with countries
+### Upload
 
 Only .txt or .csv are accepted files for uploading.
 No duplicates will be created, if a country already exists the values of the file will overwrite the current country with the corresponding clusters.
@@ -38,7 +46,7 @@ In the example, two countries will be created if they don't exist already (US an
 
 [[/uploads/adminmanagecountries1_4.png]]
 
-### Edit country
+## Edit country
 
 To edit an existing country, you need to click the "Edit" button next to the country you want to edit.
 
