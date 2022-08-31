@@ -1,5 +1,14 @@
 # How to add a new service to the Messages module?
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Step by step instruction](#step-by-step-instruction)
+    * [Connect with the desired database](#connect-with-the-desired-database)
+    * [Prepare service template entry](#prepare-service-template-entry)
+    * [Prepare customizable fields for the service](#prepare-customizable-fields-for-the-service)
+    * [Query construction](#query-construction)
+
 ## Introduction
 
 This manual describes how to create a new service in the Messages module. These services represent communication programs, such as pill reminders, visit reminders, etc., and allow enrolling patients into them. Patients enrolled in these services will receive communication from CFL based on the service definition through channels such as IVR, SMS or WhatsApp.
@@ -59,7 +68,7 @@ SELECT name, mandatory, default_value, template_id, template_field_type
 FROM openmrs.messages_template_field; 
 ```
 
-#### The columns to set with their descriptions
+#### Columns to set with their descriptions
 
 These columns need to be set for each template field we create:
 * uuid - required by OpenMRS, UUID of the entry, unique, e.g. ***uuid()***
