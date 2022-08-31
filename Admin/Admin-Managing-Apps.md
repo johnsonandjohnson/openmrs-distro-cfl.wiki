@@ -4,7 +4,7 @@
 
 * [Introduction](#introduction)
 * [Added apps](#added-apps)
-* [Enable/Disable apps](#enabledisable-apps)
+* [Enable/Disable apps](#enable-disable-apps)
 * [Add app](#add-app)
 * [Edit apps](#edit-apps)
 * [Delete apps](#delete-apps)
