@@ -1,5 +1,16 @@
 # How to work with messaging services?
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [The message template](#the-message-template)
+* [The query](#the-query)
+* [Query optimization](#query-optimization)
+* [Creating message for patients – the patient template](#creating-message-for-patients-–-the-patient-template)
+* [The actor concept](#the-actor-concept)
+* [Message scheduling](#message-scheduling)
+* [Executing scheduled messages](#executing-scheduled-messages)
+
 ## Introduction
 
 This document describes the inner workings behind messaging services in CFL. This is a technical document, that gives an overview of how the messaging module functions – how does it translate messaging service definitions, such as a ‘visit reminder’ into messages sent to patients or their caregivers through SMS or voice calls. 
