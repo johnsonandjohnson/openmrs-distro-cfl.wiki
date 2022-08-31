@@ -1,5 +1,7 @@
 # Registration
 
+## Table of contents
+
 * [Introduction](#introduction)
 * [Add registration app](#add_registration_app)
 * [Display and configure fields](#display_and_configure_fields)
