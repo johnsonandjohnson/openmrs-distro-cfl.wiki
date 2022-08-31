@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-* [Introduction](#chart)
+* [Introduction](#introduction)
 * [Metadata Sharing module](#metadata-sharing-module)
 * [Metadata Sharing Quick-guide](#metadata-sharing-quick-guide)
     * [Accessing Metadata Sharing module package export page](#accessing-metadata-sharing-module-package-export-page)
