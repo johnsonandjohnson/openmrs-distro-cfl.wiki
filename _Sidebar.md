@@ -27,6 +27,8 @@
 * [[ETL Lite|ETLLite]]
 * [[Reports|Reports]]
 * [[Allergies|Allergies]]
+* [[Conditions|Conditions]]
+* [[Programs|Programs]]
 </details>
 
 <details>
