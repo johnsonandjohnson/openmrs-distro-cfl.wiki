@@ -1,40 +1,38 @@
 # Call Flows
 
-* [Introduction](#introduction) 
-* [Prerequisites](#prerequisites) 
-	* Understanding of HTTP request-response cycle 
-	* Velocity Templates Primer 
-	* Underscore JS Templates Primer 
-* [Architecture](#architecture) 
-	* VoiceXML Interaction Sequence 
-	* CCXML Interaction Sequence 
-* [Interface](#interface) 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Prerequisites](#prerequisites)
+	* [Understanding of HTTP request-response cycle](#understanding-of-http-request-response-cycle)
+	* [Velocity Templates Primer](#velocity-templates-primer)
+	* [Underscore JS Templates Primer](#underscore-js-templates-primer)
+* [Architecture](#architecture)
+	* [VoiceXML Interaction Sequence](#voicexml-interaction-sequence)
+	* [CCXML Interaction Sequence](#ccxml-interaction-sequence)
+* [Interface](#interface)
 * [Providers](#providers)
-	* Minimal configuration required 
-	* Outbound call configuration 
-	* Call Queueing
-	* Deleting Providers 
-* [Designer](#designer) 
-	* Modelling the Call Flow 
-	* Using the inbuilt Test Runner 
-	* A Fun Experiment 
-	* Handling Conditionals 
-	* Call Flows Mastery 
+	* [Minimal configuration required](#minimal-configuration-required)
+	* [Outbound call configuration](#outbound-call-configuration)
+	* [Call Queueing](#call-queueing)
+	* [Deleting Providers](#deleting-providers)
+* [Designer](#designer)
+	* [Modelling the Call Flow](#modelling-the-call-flow)
+	* [Using the inbuilt Test Runner](#using-the-inbuilt-test-runner)
+	* [A Fun Experiment](#a-fun-experiment)
+	* [Handling Conditionals](#handling-conditionals)
+	* [Call Flows Mastery](#call-flows-mastery)
 * [Renderers](#renderers)
-	* Adding a Renderer 
-	* Building the Renderer Template 
-	* Flow Object Structure 
-	* Node Object Structure 
-	* Turning off Renderer
-* [Troubleshooting](#troubleshooting) 
-* [FAQ](#faq) 
-* [Reference](#reference) 
-	* Jump Syntax 
-	* List of variables available in Velocity Templates 
-	* List of static classes available in Velocity Templates 
-	* Class Types that are persisted in the Call Flow State 
-	* List of Call Status 
-	* Events In the Call Flow system 
+	* [Adding a Renderer](#adding-a-renderer)
+	* [Turning off Renderer](#turning-off-renderer)
+* [Troubleshooting](#troubleshooting)
+* [FAQ](#faq)
+    * [Designer](#designer)
+    * [Velocity](#velocity)
+* [Reference](#reference)
+	* [Jump Syntax](#jump-syntax)
+	* [List of variables available in Velocity Templates](#list-of-variables-available-in-velocity-templates)
+	* [List of static classes available in Velocity Templates](#list-of-static-classes-available-in-velocity-templates)
 
 ## Introduction
 
