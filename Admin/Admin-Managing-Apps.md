@@ -1,5 +1,14 @@
 # Apps
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Added apps](#added-apps)
+* [Enable/Disable apps](#enable/disable-apps)
+* [Add app](#add-app)
+* [Edit apps](#edit-apps)
+* [Delete apps](#delete-apps)
+
 ## Introduction
 
 To open "Manage Apps" page, click the “Manage Apps” button on the "System Administration" page.
