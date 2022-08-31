@@ -6,9 +6,13 @@
 * [Description](#description)
 * [Access rights](#access-rights)
 * [Send SMS](#send-sms)
+    * [Send a test SMS](#send-a-test-sms)
 * [SMS settings](#sms-settings)
-* [SMS logs](#sms-logs)
+    * [SMS provider configuration](#sms-provider-configuration)
 * [SMS events](#sms-events)
+    * [SMS module API](#sms-module-api)
+    * [API](#api)
+* [SMS logs](#sms-logs)
 
 ## Introduction
 
