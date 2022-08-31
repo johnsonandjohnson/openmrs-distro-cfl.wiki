@@ -250,7 +250,7 @@ _Maintenance release_
 
 #### 1.2.1 (CFLv3.0)
 
-### Visit
+### Visits
 #### 1.3.7
 1. Fix: Visit date changed is not set for new Visit
 
