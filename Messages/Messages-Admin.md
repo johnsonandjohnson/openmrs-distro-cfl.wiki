@@ -2,6 +2,7 @@
 
 ## Table of contents
 
+* [Introduction](#introduction)
 * [Scheduled messages](#scheduled-messages)
     * [Patient and caregiver relation](#patient-and-caregiver-relation)
     * [Default message templates](#default-message-templates)
@@ -16,6 +17,10 @@
     * [Two-way communication with WhatsApp](#responsive-messages)
     * [Message from number not recognized](#message-from-number-not-recognized)
     * [Message from number that is recognized](#message-from-number-that-is-recognized)
+
+## Introduction
+
+The messages module is used to send messages (calls, sms, WhatsApp) to the patient.
 
 ## Scheduled messages
 
