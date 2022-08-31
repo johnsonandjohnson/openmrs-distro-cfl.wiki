@@ -3,7 +3,7 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-    * [Add user account](#add-user-account)
+* [Add user account](#add-user-account)
 * [Managing roles in advanced administration](#managing-roles-in-advanced-administration)
     * [Add role](#add-role)
     * [Edit role](#edit-role)
@@ -16,7 +16,7 @@ Page allowing to manage user accounts is available from the "System Administrati
 
 [[/uploads/admin2.1.png]]
 
-### Add user account
+## Add user account
 
 To add a new user account, you need to click the "Add New Account" button.
 
