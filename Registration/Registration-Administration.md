@@ -1,5 +1,13 @@
 # Registration
 
+* [Introduction](#introduction)
+    * [Add registration app](#add_registration_app)
+    * [Display and configure fields](#display_and_configure_fields)
+    * [How to configure 'fields' section](#how_to_configure_'fields'_section)
+    * [Supported field types](#supported_field_types)
+    * [Consent validation](#consent_validation)
+    * [Patient identifiers](#patient_identifiers)
+
 ## Introduction
 
 Both registerPatient and registerCaregiver apps are available from the "System Administration" page on the "Manage apps" page.
@@ -10,7 +18,7 @@ Registration forms are built-in apps and are not customizable. To provide a chan
 
 [[/uploads/reg25.png]]
 
-### Adding a new registration app
+### Add registration app
 
 At the top of "Managing Apps Definition" page, the user can find the “Add App Definition” button which allows to add a new, customizable app to the implementation.
 
@@ -228,7 +236,7 @@ Exemplary app definition json for patient registration:
 ```
 In this json object the order, validation, type of fields (text fields, dropdowns, available options) and fields names in the form can be applied –and edited in any moment.
 
-### What fields can we display and how to configure them?
+### Display and configure fields
 
 The most important part of registration form is 'config' section. There we configure the steps and fields displayed in the form. "steps" property is an array of objects that describe what will be displayed in each section. 
 
@@ -254,7 +262,7 @@ _Example (with one step with empty fields):_
 }
 ```
 
-### How to configure 'fields' section? 
+### How to configure 'fields' section
 
 Each object in fields consist of few basic properties like:
 * **name** - the name of property which is mapped into appropriate fields on the backend. It can be name of person attribute type or patient identifier type, name of gender or birthdate field etc. System will recognize how to map those fields and where to save values. 
@@ -262,7 +270,7 @@ Each object in fields consist of few basic properties like:
 * **required** - determines if value is mandatory or not. Possible values: true or false. If not provided then false value will be used by default.
 * **type** - type of input field e.g. buttons, select etc. Depending on field type there can be different additional config
 
-### Supported field types: 
+### Supported field types
 
 * **text** - renderers text inputs. This type need not be explicitly defined - text inputs will be rendered by default
 
