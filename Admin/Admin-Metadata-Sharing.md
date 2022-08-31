@@ -1,5 +1,10 @@
 # Metadata
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Export metadata](#export-metadata)
+
 ## Introduction
 
 The metadata sharing module allows the exchange of all kinds of metadata (concepts, HTML forms, locations, roles, programs, etc.) between different OpenMRS installations. It supports metadata defined in the core as well as in modules provided appropriate handlers are registered. Conflicts between local and incoming metadata can be identified and resolved. The module can be used through both an API and a web interface.
@@ -8,7 +13,7 @@ Any dependent metadata will be packaged along with the selected item. For exampl
 
 More information about the Metadata Sharing module can be found on [the OpenMRS wiki page](https://wiki.openmrs.org/display/docs/metadata+sharing+module).
 
-## Exporting metadata
+## Export metadata
 
 To export metadata, you need to go to "Export metadata” from "Advanced Administration".
 
