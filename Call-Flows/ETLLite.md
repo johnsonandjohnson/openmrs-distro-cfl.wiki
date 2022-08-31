@@ -2,32 +2,30 @@
 
 ## Table of contents
 
-* [Introduction](#introduction) 
+* [Introduction](#introduction)
 * [Prerequisites](#prerequisites)
-	* Structured Query Language (SQL)
-	* Velocity Templates
-	* Cron Syntax
+    * [Structured Query Language (SQL)](#structured-query-language-sql)
+    * [Velocity Templates](#velocity-templates)
+    * [Cron Syntax](#cron-syntax)
 * [Architecture](#architecture)
 * [Access Rights](#access-rights)
 * [Interface](#interface)
-	* Settings
-	* Mappings
+    * [Settings](#settings)
+    * [Mappings](#mappings)
 * [Process](#process)
-	* Requirement
-	* Solution
-	* Setup
-	* Extract
-	* Transform
-	* Load
-	* Troubleshooting
+    * [Requirement](#requirement)
+    * [Solution](#solution)
+    * [Setup](#setup)
+    * [Extract](#extract)
+    * [Transform](#transform)
+    * [Load](#load)
+    * [Troubleshooting](#troubleshooting)
 * [Advanced ETL](#advanced-etl)
-	* Velocity Template for Extract
-	* Multiple Mappings
-	* Import Failure Logging in ETL
+    * [Velocity Template for Extract](#velocity-template-for-extract)
 * [Reference](#reference)
-	* List of Variables Available in Velocity Templates
-	* List of Helpers in $util
-	* Event to Invoke ETL Mapping
+    * [List of Variables Available in Velocity Templates](#list-of-variables-available-in-velocity-templates)
+    * [List of Helpers in $util](#list-of-helpers-in-util)
+    * [Event to Invoke ETL Mapping](#event-to-invoke-etl-mapping)
 
 ## Introduction
 
