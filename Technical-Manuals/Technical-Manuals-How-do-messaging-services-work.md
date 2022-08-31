@@ -13,11 +13,11 @@
 
 ## Introduction
 
-This manual describes the inner workings behind messaging services in CFL. This is a technical document, that gives an overview of how the messaging module functions – how does it translate messaging service definitions, such as a ‘visit reminder’ into messages sent to patients or their caregivers through SMS or voice calls. 
+This manual describes the inner workings behind messaging services in CFL. This is a technical manual, that gives an overview of how the messaging module functions – how does it translate messaging service definitions, such as a ‘visit reminder’ into messages sent to patients or their caregivers through SMS or voice calls. 
 
-The purpose of this document is to give an overview to the technical reader and give them an idea on how the module functions without having to delve into the code. It can also serve as a map to those perusing the code – give them an overview they need in order to gather their bearings. 
+The purpose of this manual is to give an overview to the technical reader and give them an idea on how the module functions without having to delve into the code. It can also serve as a map to those perusing the code – give them an overview they need in order to gather their bearings. 
 
-The purpose of this document is not to introduce the messaging module to an end user – this is a technical document aimed at people seeking to find out how the module is working under the hood.
+The purpose of this manual is not to introduce the messaging module to an end user – this is a technical manual aimed at people seeking to find out how the module is working under the hood.
 
 ## The message template
 
