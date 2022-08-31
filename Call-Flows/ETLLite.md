@@ -49,7 +49,7 @@ Velocity Templates are used in the following sections of ETL-Lite
 * Transform to transform the extracted data into a different data structure
 * Load to load the transformed data back into OpenMRS using  Spring beans.
 
-#### Cron Syntax
+### Cron Syntax
 
 CRON Syntax is used to schedule certain mappings to be executed periodically.
 
