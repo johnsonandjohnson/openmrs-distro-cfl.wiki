@@ -1,5 +1,17 @@
 # Locations
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Add location](#add-location)
+* [Edit location](#edit-location)
+* [Delete location](#delete-location)
+* [Location tags](#location-tags)
+    * [Tags in Connect for Life™](#tags-in-connect-for-life)
+* [Configure location attributes](#configure-location-attributes)
+    * [Create or edit new location attribute](#create-or-edit-new-location-attribute)
+    * [Delete location attribute](#delete-location-attribute)
+
 ## Introduction
 
 Locations settings are available from the "Configure Metadata" page. Once in the "Configure Metadata" page, go to the "Manage Locations" link.
@@ -58,7 +70,7 @@ The location attributes are the fields that are available when you create a new 
 
 [[/uploads/adminlocation5_1.png]]
 
-### Create / Edit new location attribute
+### Create or edit new location attribute
 
 Here you can define the new attributes or edit the attributes. You have to give the attribute a name and define its data type. You can also change the "handler" which means how the end user can enter the data (e.g. free text, buttons, dropdown)
 
