@@ -1,5 +1,16 @@
 # How to use Metadata sharing?
 
+## Table of contents
+
+* [Introduction](#chart)
+* [Metadata Sharing module](#metadata-sharing-module)
+* [Metadata Sharing Quick-guide](#metadata-sharing-quick-guide)
+    * [Accessing Metadata Sharing module package export page](#accessing-metadata-sharing-module-package-export-page)
+    * [Configure export package](#configure-export-package)
+    * [Download export package](#download-export-package)
+    * [Import package](#import-package)
+* [CfL Metadata](#cfl-metadata)
+
 ## Introduction
 
 The metadata is data which must be present in the system prior to the start of a productive work. It consists, but is not limited to, entities, configuration and configuration files.
