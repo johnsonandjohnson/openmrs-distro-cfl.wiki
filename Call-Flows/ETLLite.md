@@ -236,7 +236,7 @@ The output of the extracted query is available in this variable as an array of m
 	
 This array is initially empty. The output of transformation goes into this variable again as an array of objects.
 
-### The simplest transform
+#### The simplest transform
 
 In the same mapping we just created, try making the transform template contain the following expression:
 
@@ -264,7 +264,7 @@ We finally see the output of both the extract and the transformation step!
 
 Since we have done just a pass-through of the extracted data, we see that the results of both the extract and the transform steps are the same at this point in time.
 
-### Final Transformation
+#### Final Transformation
 
 	#set($patient_map = $util.newMap());
 	#foreach( $row in $rows )
