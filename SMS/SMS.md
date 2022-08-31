@@ -12,7 +12,7 @@
 
 ## Introduction
 
-The "SMS" Module was created to enable and track SMS sending for OpenMRS users.
+The SMS Module was created to enable and track SMS sending for OpenMRS users.
 
 It can be used to send SMS with configured content, time of sending and custom parameters to chosen recipients.
 
