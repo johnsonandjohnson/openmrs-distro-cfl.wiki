@@ -6,7 +6,7 @@
 * [The message template](#the-message-template)
 * [The query](#the-query)
 * [Query optimization](#query-optimization)
-* [Creating message for patients – the patient template](#creating-message-for-patients-–-the-patient-template)
+* [Creating message for patients – the patient template](#creating-message-for-patients-the-patient-template)
 * [The actor concept](#the-actor-concept)
 * [Message scheduling](#message-scheduling)
 * [Executing scheduled messages](#executing-scheduled-messages)
