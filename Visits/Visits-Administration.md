@@ -1,6 +1,7 @@
 # Visits
 
 ## Table of contents
+
 * [Introduction](#introduction)
 * [Visit types](#visit-types)
     * [Add visit type](#add-visit-type)
