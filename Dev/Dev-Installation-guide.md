@@ -2,19 +2,19 @@
 
 ## Table of contents
 
-* [Description](#description)
+* [Introduction](#introduction)
 * [Install Docker and Docker Compose](#install-docker-and-docker-compose)
-	* Running Docker on local environment
-	* Running Docker on remote cloud
-	* Installation Docker offline
+    * [Running Docker on local environment](#running-docker-on-local-environment)
+    * [Running Docker on remote cloud](#running-docker-on-remote-cloud)
+    * [Installation Docker offline](#installation-docker-offline)
 * [Install CfL distribution](#install-cfl-distribution)
 * [Download the distribution files](#download-the-distribution-files)
-	* Docker compose file
-	* Docker image file
-	* Environment variable - configuration
-		* To run distribution with RDS
-	* Set up distribution
-	* Run in development mode
+    * [Docker compose file](#docker-compose-file)
+    * [Docker image file](#docker-image-file)
+    * [Environment variable - configuration](#environment-variable-configuration)
+    * [To run distribution with RDS](#to-run-distribution-with-rds)
+    * [Set up distribution](#set-up-distribution)
+    * [Run in development mode](#run-in-development-mode)
 * [Stop the CfL distribution](#stop-the-cfl-distribution)
 * [Backup the distribution data](#backup-the-distribution-data)
 * [Update the distribution data](#update-the-distribution-data)
@@ -23,7 +23,7 @@
 * [How to manage the docker containers](#how-to-manage-the-docker-containers)
 * [Sources](#sources)
 
-## Description
+## Introduction
 
 The main purpose of this document is to describe the process of installation of the CFL distribution and process of maintaining this distribution.
 
