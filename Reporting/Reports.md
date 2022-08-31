@@ -3,19 +3,19 @@
 ## Table of contents
 
 * [Configure reports via report definition](#configure-reports-via-report-definition)
-	* [Introduction report definitions](#introduction-report-definitions)
-	* [Create dataset](#create-dataset)
-	* [Create report](#create-report)
-* [Configure reports in UI](#configure-reports-in-ui)
-	* [Introduction apps](#introduction-apps)
-	* [Define structure](#define-structure)
-* [Define report](#define-report)
-* [Excel templates](#excel-templates)
-	* [Configuration in OpenMRS](#configuration-in-openmrs)
-	* [Configuration of the Excel file](#configuration-of-the-excel-file)
-        * [Dynamic pivot tables and charts](#dynamic-pivot-tables-and-charts)
-        * [Table range in pivot table](#table-range-in-pivot-table)
-        * [Slicers and timelines](#slicers-and-timelines)
+    * [Introduction report definitions](#introduction-report-definitions)
+    * [Create dataset](#create-dataset)
+    * [Create report](#create-report)
+    * [Configure reports in UI](#configure-reports-in-ui)
+        * [Introduction apps](#introduction-apps)
+        * [Define structure](#define-structure)
+        * [Define report](#define-report)
+    * [Excel templates](#excel-templates)
+        * [Configuration in OpenMRS](#configuration-in-openmrs)
+        * [Configuration of the Excel file](#configuration-of-the-excel-file)
+            * [Dynamic pivot tables and charts](#dynamic-pivot-tables-and-charts)
+            * [Table range in pivot table](#table-range-in-pivot-table)
+            * [Slicers and timelines](#slicers-and-timelines)
 * [Data Visualization](#data-visualization)
     * [Uuid of the report](#uuid-of-the-report)
     * [Create Global Properties](#create-global-properties)
@@ -23,26 +23,26 @@
     * [Manage Data Visualization Configuration](#manage-data-visualization-configuration)
         * [An example of a line chart configuration](#an-example-of-a-line-chart-configuration)
         * [An example of a bar chart configuration](#an-example-of-a-bar-chart-configuration)
-	* [Manage Data Visualization](#manage-data-visualization)
+    * [Manage Data Visualization](#manage-data-visualization)
         * [An example of data visualization in a line chart](#an-example-of-data-visualization-in-a-line-chart)
         * [An example of data visualization in a bar chart](#an-example-of-data-visualization-in-a-bar-chart)
 
-# Configure reports via report definition
+## Configure reports via report definition
 
-## Introduction report definitions
+### Introduction report definitions
 
 The reporting administration can be found using the following path from the home page:
 System Administration -> Advanced Administration -> Manage Report Definitions.
 
 [[/uploads/Reports_Nav1.png]]
 
-## Create dataset
+### Create dataset
 
 Go to "Data Set Definitions". Here you can use the datasets that already defined for you and continue on those tables for the reports or build a new one. To create a new dataset, the best way is to create an SQL dataset and write the SQL that would retrieve the data that you want from the database. The database model and tables are similar to the standard OpenMRS model as well as the relationships between the tables. It is recommended to use MySQL workbence (or another database UI tool) to first explore and create your query there and then copy/paste the query in OpenMRS.
 
 [[/uploads/Reports_Nav2.png]]
 
-## Create report
+### Create report
 
 Go to "Report Administration". Here you can edit or create new reports that use the defined datasets in OpenMRS. The report will use the output of the dataset as input and depending on the format you choose, will render it in that format. Choose "Custom Report (Advanced)".
 
@@ -58,9 +58,9 @@ Then choose the format you need. If you just need an export of the dataset, you 
 
 [[/uploads/Reports_Nav5.png]]
 
-## Configure reports in UI
+### Configure reports in UI
 
-### Introduction apps
+#### Introduction apps
 
 The reporting administration can be found using the following path from the home page:
 System Administration -> Manage Apps -> cfl.reportingui.reports -> edit
@@ -69,7 +69,7 @@ System Administration -> Manage Apps -> cfl.reportingui.reports -> edit
 
 This will open the JSON file that defines the UI.
 
-### Define structure
+#### Define structure
 
 The first part of the JSON defines the structure of the UI. Here you can see that two categories will be created "overview" and "dataexports".
 
@@ -77,7 +77,7 @@ The first part of the JSON defines the structure of the UI. Here you can see tha
 
 [[/uploads/Reports_UI3.png]]
 
-### Define report
+#### Define report
 
 To add or edit a new report in the UI, you need to define in which category/structure it needs to be  as well as the name of the report and the report ID.
 
@@ -91,9 +91,9 @@ In the URL link you can find the report ID.
 
 [[/uploads/Reports_UI6.png]]
 
-## Excel templates
+### Excel templates
 
-### Configuration in OpenMRS
+#### Configuration in OpenMRS
 
 If you selection Excel Template, you have more options to configure beside the name of the report. You also need an Excel file that will be used as template for the data and define how the data should be exported to that Excel file.
 
@@ -105,7 +105,7 @@ In the repeating section you need to define where in the Excel the data will be 
 
 [[/uploads/Reports_Nav7.png]]
 
-### Configuration of the Excel file
+#### Configuration of the Excel file
 
 You need to define where OpenMRS needs to put the data from the query, you can do this in Excel with referencing the specific OpenMRS dataset followed by the column name after a “.”. OpenMRS will start the output of the values for that column on that cell. The references can be found in the data sheet of the Excel template.
 
@@ -113,26 +113,26 @@ In the case below, the field "Report date", will be mapped to column A and will 
 
 [[/uploads/Reports_Nav8.png]]
 
-#### Dynamic pivot tables and charts
+##### Dynamic pivot tables and charts
 
 To make the pivot table and charts in your Excel dynamic, we need to define the input range of the data to be used in tables and charts. To avoid blanks in the table or having to set the range fixed. We use a dynamic range based on a formula to create the input table. In the reports, this table is stored as “PivData” and can be viewed in the formula pane under defined names. PivData is defined as =OFFSET(Data!$A$1;0;0;COUNTA(Data!$I:$I);12).
 It counts the number of rows in column I that are not empty and uses that to define the number of rows. It starts from A1 and selects the first 12 columns starting from A1 (the “12” in the formula) and goes the defined number of rows done based on the count.
 
 [[/uploads/Reports_Nav9.png]]
 
-#### Table range in pivot table
+##### Table range in pivot table
 
 We use the table range in the pivot table to get the functionalities of the pivot table for the visuals. This allows us to have a slicers and timelines. All the PivotTables and PivotCharts in the Excel file use the same table range created by the formula so any changes will be available for all.
 
-#### Slicers and timelines
+##### Slicers and timelines
 
 Once we have the data we can add slicers and timelines. Slicers and timelines can be added to PivotTables and PivotCharts. They will make it possible for the user to filter and defilter data in a user friendly way. After adding the slicer and timeline, you can do some formatting by selecting the slicer and go to the specific slicer pane.
 
 [[/uploads/Reports_Nav10.png]]
 
-# Data visualization
+## Data visualization
 
-## Uuid of the report
+### Uuid of the report
 To configure the report for data visualization, you need to know the report's uuid.
 
 1. The reporting administration can be found using the following path from the home page:
@@ -146,7 +146,7 @@ System Administration -> Advanced Administration -> Manage Report Definitions se
 
 3. The report's uuid will be in the url.
 
-## Create Global Properties
+### Create Global Properties
 
 Create global property named cflui.reportsForDataVisualizationConfiguration.uuid.list that contain the report uuids that you want to configure for data visualization.
 
@@ -170,7 +170,7 @@ Create global property named cflui.reportsForDataVisualizationConfiguration.uuid
 
 7. Click Save button.
  
-## Add Data Visualization links to Metadata Apps configuration
+### Add Data Visualization links to Metadata Apps configuration
 
 Links to data visualization and data visualization configuration should be on the Configure Metadata page in the CFL section.
 
@@ -215,7 +215,7 @@ Links to data visualization and data visualization configuration should be on th
 
 5. Click Save button.
  
-## Manage Data Visualization Configuration
+### Manage Data Visualization Configuration
 
 Manage Data Visualization Configuration page is used to configure selected reports. It is not necessary to configure all of the provided reports in global property cflui.reportsForDataVisualizationConfiguration.uuid.list, but at least one report should be properly configured to be able to see the result on the Manage Data Visualization page.
 
@@ -251,15 +251,15 @@ Manage Data Visualization Configuration page is used to configure selected repor
 
 13. The save button saves the configuration if all fields except the description are filled, otherwise an error message appears and empty fields are highlighted.
 
-### An example of a line chart configuration
+#### An example of a line chart configuration
 
 [[/uploads/Line_Chart_Configuration_Example.png]]
 
-### An example of a bar chart configuration
+#### An example of a bar chart configuration
 
 [[/uploads/Bar_Chart_Configuration_Example.png]]
 
-## Manage Data Visualization
+### Manage Data Visualization
 
 The Manage Data Visualization page maps the configuration of your reports from Manage Data Visualization Configuration page. If a report has been configured incorrectly, the page may either display the wrong chart or display no chart.
 
@@ -291,10 +291,10 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 9. The download csv button allows you to download a csv file with the data that is mapped on the chart with active filters.
 
-### An example of data visualization in a line chart
+#### An example of data visualization in a line chart
 
 [[/uploads/Line_Chart_Visualization.png]]
 
-### An example of data visualization in a bar chart
+#### An example of data visualization in a bar chart
 
 [[/uploads/Bar_Chart_Visualization.png]]
