@@ -1,12 +1,12 @@
 # Registration
 
 * [Introduction](#introduction)
-    * [Add registration app](#add_registration_app)
-    * [Display and configure fields](#display_and_configure_fields)
-    * [How to configure 'fields' section](#how_to_configure_'fields'_section)
-    * [Supported field types](#supported_field_types)
-    * [Consent validation](#consent_validation)
-    * [Patient identifiers](#patient_identifiers)
+* [Add registration app](#add_registration_app)
+* [Display and configure fields](#display_and_configure_fields)
+* [How to configure 'fields' section](#how_to_configure_fields_section)
+* [Supported field types](#supported_field_types)
+* [Consent validation](#consent_validation)
+* [Patient identifiers](#patient_identifiers)
 
 ## Introduction
 
