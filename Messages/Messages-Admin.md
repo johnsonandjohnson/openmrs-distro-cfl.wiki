@@ -393,7 +393,7 @@ After that, it is time to merge raw DATE to the best contact time. It should be 
 SELECT Timestamp(selected_date,:bestContactTime) AS EXECUTION_DATE
 ```
 	
-###### 4. Set other parameters
+##### 4. Set other parameters
 
 Now it’s time to get other needed parameters by joining tables together to make operations you need and add parameters in the first subselect. Example:
 
@@ -415,7 +415,7 @@ JOIN
 					
 **Note:** The alias you set in service query will be the key for parameter map sent to the call flow module.
 
-###### 5. Final limiting of prediction
+##### 5. Final limiting of prediction
 
 Right now you need to make sure that all returns you have are in range of startDateTime and endDateTime (time in that case) and also check that the service is not deactivated. Example:
 
@@ -460,7 +460,7 @@ END
 $$
 ```
 
-###### 6. Print all already scheduled messages
+##### 6. Print all already scheduled messages
 
 Last thing to implement is to get all already scheduled messages to print on the calendar view. Example:
 
