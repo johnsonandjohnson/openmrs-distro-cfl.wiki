@@ -51,7 +51,3 @@ Information about programs enrollment is displayed on the dedicated widget:
 [[/uploads/int5.7.png]]
 
 **Note:** patient can be enrolled to only one program at a time –so + icon won’t be available if patient is enrolled.
-
-## Administration
-
-The programs module is administered with the concepts. Those are used for creating programs and, for example, to add/remove medication and statuses. Visit [Concepts OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Administering+Concepts) and [Programs OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Programs) for more information.
