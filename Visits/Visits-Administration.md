@@ -3,7 +3,7 @@
 ## Table of contents
 * [Visit types](#visit-types)
     * [Add visit type](#add-visit-type)
-    * [Edit visit type](#edit-visittype)
+    * [Edit visit type](#edit-visit-type)
     * [Retire visit type](#retire-visit-type)
     * [Delete visit type](#delete-visit-type)
 * [Visit times](#visit-times)
