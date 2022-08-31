@@ -1,5 +1,14 @@
 # Notification Templates
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Injected services](#injected-services)
+* [Default templates](#default-templates)
+* [Custom templates](#custom-templates)
+* [Delete custom templates](#delete-custom-templates)
+* [Save notification templates](#save-notification-templates)
+
 ## Introduction
 
 This page allows you to configure Velocity Templates -  define the content of built-in SMS and Whatsapp messages that will be sent to the patients. To read more on messages functionalities, go to
