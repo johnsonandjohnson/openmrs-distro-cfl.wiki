@@ -1,5 +1,12 @@
 # How to create new charts on the patient dashboard?
 
+## Table of contents
+
+* [Custom charts on the patient dashboard](#custom-charts-on-the-patient-dashboard)
+* [Chart types](#chart-types)
+* [Adding a chart without data grouping](#adding-a-chart-without-data-grouping)
+* [Adding a grouped chart](#adding-a-grouped-chart)
+
 ## Custom charts on the patient dashboard
 
 Connect for Life™ allows implementers to include a custom chart widget in the patient dashboard – the view generated for each patient. This view is built from many different widgets, some coming from core OpenMRS, that show the user an overview of the given patient. A chart can be added to this dashboard, built from a custom underlying SQL query, which gives a lot of flexibility and virtually allows including any kind of data on this dashboard.
@@ -40,7 +47,7 @@ First, we need to add a new data set definition with the SQL query that will be 
 
     [[/uploads/create-charts.7.png]]
 
-5. Enter an SQL query in the form. You need to follow a few pointers when creating the query:
+6. Enter an SQL query in the form. You need to follow a few pointers when creating the query:
 * The query must return integer values (most often these are count(\*) functions)
 * Each select statement should be marked with an alias
 * Patient id, actor id and person id are set automatically, they can be used via parameter names preceded by a colon e.g. :patientId, :actorId, :personId. Since this is a chart shown on the patient dashboard, using at least the patient ID is a must.
