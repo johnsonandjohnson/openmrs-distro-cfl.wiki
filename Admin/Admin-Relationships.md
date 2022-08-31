@@ -1,5 +1,14 @@
 # Relationships
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Manage relationships in CfL](#manage-relationships-in-cfl)
+    * [Add relationship type](#add-relationship-type)
+    * [Edit relationship type](#edit-relationship-type)
+    * [Retire relationship type](#retire-relationship-type)
+    * [Delete relationship type](#delete-relationship-type)
+
 ## Introduction
 
 In the Connect for Life™ distribution only one relationship is used. The one of "Patient/Caregiver" to have the possibility to have a caregiver assigned to a patient.
