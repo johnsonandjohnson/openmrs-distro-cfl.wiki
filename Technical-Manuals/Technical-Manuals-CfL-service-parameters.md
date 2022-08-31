@@ -15,11 +15,11 @@
 
 ## Introduction
 
-This document describes parameters returned by existing CFL messaging services (adherence report daily, adherence report weekly, visit reminder, health tip and adherence feedback). These parameters comprise what we call a "**message execution**".
+This manual describes parameters returned by existing CFL messaging services (adherence report daily, adherence report weekly, visit reminder, health tip and adherence feedback). These parameters comprise what we call a "**message execution**".
 
 Message executions are, as the name suggests, scheduled executions for a message. The execution meaning delivery of the said message through the proper channel (SMS, call flow, etc.) at a given date.
 
-The parameters listed in the document are returned by these CFL services (they are returned by their underlying SQL definitions). These parameters control when and how the message will be executed and also are then made available to the channel, such as call flows.  
+The parameters listed in the manual are returned by these CFL services (they are returned by their underlying SQL definitions). These parameters control when and how the message will be executed and also are then made available to the channel, such as call flows.  
 
 These parameters are saved in the database, so they can also be retrieved for past executions.
 
