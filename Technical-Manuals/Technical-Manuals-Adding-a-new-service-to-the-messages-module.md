@@ -3,11 +3,11 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Step by step instruction](#step-by-step-instruction)
-    * [Connect with the desired database](#connect-with-the-desired-database)
-    * [Prepare service template entry](#prepare-service-template-entry)
-    * [Prepare customizable fields for the service](#prepare-customizable-fields-for-the-service)
-    * [Query construction](#query-construction)
+* [Step by step instruction](#1tep-by-step-instruction)
+    * [1. Connect with the desired database](#1connect-with-the-desired-database)
+    * [2. Prepare service template entry](#2prepare-service-template-entry)
+    * [3. Prepare customizable fields for the service](#3prepare-customizable-fields-for-the-service)
+    * [4. Query construction](#4query-construction)
 
 ## Introduction
 
