@@ -1,5 +1,18 @@
 # How to use CFL Service Parameters?
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Two execution contexts](#two-execution-contexts)
+* [Common parameters](#common-parameters)
+* [Services](#services)
+    * [Adherence report daily](#adherence-report-daily)
+    * [Adherence report weekly](#adherence-report-weekly)
+    * [Visit reminder](#visit-reminder)
+    * [Health tip](#health-tip)
+    * [Adherence feedback](#adherence-feedback)
+* [How services should return these parameters](#how-services-should-return-these-parameters)
+
 ## Introduction
 
 This document describes parameters returned by existing CFL messaging services (adherence report daily, adherence report weekly, visit reminder, health tip and adherence feedback). These parameters comprise what we call a "**message execution**".
@@ -10,7 +23,7 @@ The parameters listed in the document are returned by these CFL services (they a
 
 These parameters are saved in the database, so they can also be retrieved for past executions.
 
-# Two execution contexts
+## Two execution contexts
 
 In general, a CFL service can be executed in two contexts:
 * Service scheduling
@@ -22,7 +35,7 @@ The calendar context is different. This is triggered by the user viewing the mes
 
 Services need to work in these two contexts and, whenever called, they should return appropriate executions for the date range. Each execution needs its parameters set.
 
-# Common parameters
+## Common parameters
 
 These parameters are shared between all of the services and control how and when  the message will be delivered:
 * **EXECUTION_DATE** – when the message needs to be sent 
@@ -30,21 +43,21 @@ These parameters are shared between all of the services and control how and when
 * **MESSAGE_ID** – id of the message, for now const 1
 * **MESSAGE_STATUS** – status of the message, if it was not yet scheduled, it will be null
 
-# Services
+## Services
 
 The standard CFL services also return their own custom properties, which are then used by the appropriate call flows tied to these services. These call flows will get these parameters when handling such an execution and may use them.
 
-## Adherence report daily
+### Adherence report daily
 
 This is a daily report sent with information about the adherence of a patient.
 Returns no additional parameters, only common ones.
 
-## Adherence report weekly
+### Adherence report weekly
 
 This is a weekly report sent with information about the adherence of a patient.
 Returns no additional parameters, only common ones.
 
-## Visit reminder
+### Visit reminder
 
 This is a reminder of an upcoming visit.
 
@@ -55,13 +68,13 @@ This is a reminder of an upcoming visit.
 * **locationId** – id of the location at which the visit should take place (location is an OpenMRS entity)
 * **visitTypeId** – database id of the visit type for this visit (visit type is an OpenMRS entity, it describes the type of the visit)
 
-## Health tip
+### Health tip
 
 * **HEALTH_TIP_ID** - a comma separated list of health tip IDs for health tips that should be sent. Health tips are stored as concepts in OpenMRS, so this should match their concept ID. This list should not contain health tips that were played during the last call (see explanation below).
 
 **Important:** The quantity of health tips which a patient should receive during one call should be configurable, so assume that there are three health tips per one call, so this service should return three health tips from a list of 15 that should be played during next call. In the next call, the next three health tips should be played, so the service should return next three tips of the remaining 12 health tips and so on. Order of returning health tips should be based on values from "*sort_weight*" column in the "*concept_set*" table.
 
-## Adherence feedback
+### Adherence feedback
 
 This is a feedback report about the patient’s adherence. In general, the idea is to tell them or their caregivers how well they are doing when it comes to adhering to their treatment.
 
