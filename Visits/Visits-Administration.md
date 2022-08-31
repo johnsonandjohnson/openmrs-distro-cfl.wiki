@@ -1,6 +1,7 @@
 # Visits
 
 ## Table of contents
+* [Introduction](#introduction)
 * [Visit types](#visit-types)
     * [Add visit type](#add-visit-type)
     * [Edit visit type](#edit-visit-type)
@@ -14,6 +15,10 @@
 * [Actual date validation](#actual-date-validation)
 * [Enabling non-coded diagnoses](#enabling-non-coded-diagnoses)
 * [Medication list](#medication-list)
+
+## Introduction
+
+The visits module is used to keep track of all scheduled, occurred and missed visits of each patient.
 
 ## Visit types
 
