@@ -2,14 +2,14 @@
 
 ## Table of contents
 * [Visit types](#visit-types)
-	* Add visit type
-	* Edit visit type
-	* Retire visit type
-	* Delete visit type
+    * [Add visit type](#add-visit-type)
+    * [Edit visit type](#edit-visittype)
+    * [Retire visit type](#retire-visit-type)
+    * [Delete visit type](#delete-visit-type)
 * [Visit times](#visit-times)
 * [Visit locations](#visit-locations)
 * [Visit statuses](#visit-statuses)
-	* Global properties for visit statuses customization
+    * [Global properties for visit statuses customization](#global-properties-for-visit-statuses-customization)
 * [Visit notes availability](#visit-notes-availability)
 * [Actual date validation](#actual-date-validation)
 * [Enabling non-coded diagnoses](#enabling-non-coded-diagnoses)
