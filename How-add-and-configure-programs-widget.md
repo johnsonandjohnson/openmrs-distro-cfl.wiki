@@ -1,5 +1,10 @@
 # How to add and configure the programs widget
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Configuration](#configuration)
+
 ## Introduction
 
 The Programs widget is displayed on the patient's dashboard. The widget displays all available programs in our system to which
