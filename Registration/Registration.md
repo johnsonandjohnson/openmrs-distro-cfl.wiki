@@ -1,4 +1,4 @@
-# Registration Guide
+# Registration
 
 ## Table of contents
 
