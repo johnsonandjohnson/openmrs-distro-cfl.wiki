@@ -8,7 +8,7 @@
 
 ## Introduction
 
-OpenMRS needs a way to access patient and caregiver records. To acquire that, search features for patient and caregiver records are available. Both of them are accessible from the homepage:
+OpenMRS needs a way to access patient and caregiver records. To acquire that, search features for patient and caregiver records are available. Both of them are accessible from the homepage.
 
 [[/uploads/int1.1.png]]
 
