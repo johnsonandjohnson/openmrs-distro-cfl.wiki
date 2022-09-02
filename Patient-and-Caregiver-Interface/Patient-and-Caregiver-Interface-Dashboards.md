@@ -1,4 +1,4 @@
-# Dashboards Guide
+# Dashboards
 
 ## Table of contents
 
