@@ -3,7 +3,7 @@
 ## Table of contents
 
 * [Searching feature](#searching-feature)
-	* [Changing search options](#changin- search-options)
+	* [Changing search options](#changing-search-options)
 	* [Other possibilities](#other-possibilities)
 
 ## Searching feature
