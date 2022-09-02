@@ -3,14 +3,14 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-	* [Changing search options](#changing-search-options)
-	* [Other possibilities](#other-possibilities)
+* [Changing search options](#changing-search-options)
+* [Other possibilities](#other-possibilities)
 
 ## Introduction
 
 Admin can customize searching options for patients and caregivers.
 
-### Changing search options
+## Changing search options
 
 By default, only system generated identifier and name search are supported in the implementation. To enable more search options, a few adjustments have to be done.
 
@@ -20,7 +20,7 @@ On managing global properties, two of them need to be found and edited:
 * “person.attributeSearchMatchMode” needs to be set to “ANYWHERE”.
 * “patient.listingAttributeTypes” should be set to values that are supposed to be available at patient and caregiver search, for example “Telephone Number”.
 
-### Other possibilities
+## Other possibilities
 
 There are a few global properties that can make the search feature more customizable for every implementation:
 
