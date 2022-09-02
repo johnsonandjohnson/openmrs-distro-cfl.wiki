@@ -8,7 +8,7 @@
 
 ## Introduction
 
-Registering a patient is slightly different from registering a caregiver since their roles in the OpenMRS are not the same. This document guides through both registration processes and explains them briefly.
+Registering a patient is slightly different from registering a caregiver since their roles in the OpenMRS are not the same. This manual guides you through both registration processes and explains them briefly.
 
 Buttons redirecting to patient and caregiver registrations are available on the homepage:
 
@@ -33,7 +33,7 @@ Most of requested data is required to successfully register patient (all require
 	* at least one line
 * language
 * phone number
-* patient location.
+* patient location
 
 While filling out the form, the user is not allowed to skip the required section if it remains empty. It is possible to go back to previous sections though.
 
@@ -45,11 +45,11 @@ The "Gender" section consists of one required field where the user can choose ap
 
 [[/uploads/reg4.png]]
 
-On the "Birthdate" section besides fields to input a specific date, a user can provideestimated yearsor months if the birthdate is not known. Those fields are used in case the exact birthdate is not known, and the user has to estimate the age of the patient. The validation for this section means that input can be provided as a specific date or estimated age. Moreover, input different from numbers is blocked.
+On the "Birthdate" section besides fields to input a specific date, a user can provide estimated years and months. Those fields are used in case the exact birthdate is not known and the user has to estimate the age of the patient. The validation for this section means that input can be provided as a specific date or estimated age. Moreover, input different from numbers is blocked.
 
 [[/uploads/reg5.png]]
 
-On the "Address" section at least one field should be filled in in order to complete patient registration:
+On the "Address" section at least one field should be filled in in order to complete patient registration.
 
 [[/uploads/reg6.png]]
 
@@ -59,33 +59,33 @@ The "Language" section contains a dropdown field with implemented languages to c
 
 The phone number is validated based on the country selection. The user must first select a country by clicking the “phone” icon and then provide a number accordingly.  
 
-**Note:** in this input, the “+” sign is not allowed.
+**Note:** In this input, the “+” sign is not allowed.
 
 [[/uploads/reg8.png]]
 
 [[/uploads/reg8.1.png]]
 
-The "Patient Location" section allows registering the patient into the chosen location available in the implementation. The user can choose it from dropdown.
+The "Patient Location" section allows registering the patient into the chosen location available in the implementation. The user can choose it from the dropdown.
 
-**Note:** doctor can choose the location he/she is assigned to only.
+**Note:** The user can only choose a location he/she is assigned to.
 
 [[/uploads/reg9.png]]
 
-The "Program" identifiers can be required during the registrationprocess. More information on howto add sections is available in the [[“Administration” chapter|Registration-Administration]]. Below descriptions of exemplary program identifiers.
+The program identifiers can be required during the registration process. More information on how to add sections is available in the [[“Administration” chapter|Registration-Administration]]. Below descriptions of exemplary program identifiers.
 
-The program identifier named Aadhar number field is validated to a 12-digit number. This field is not mandatory during the registration process.
+The program identifier named "Aadhar Number" is validated to a 12-digit number. This field is not mandatory during the registration process.
 
 [[/uploads/reg10.png]]
 
-The program identifier names ART number field is not validated nor required.
+The program identifier named "ART Number" is not validated nor required.
 
 [[/uploads/reg11.png]]
 
-In the "Relatives" section, persons already registered in the OpenMRS (patients and caregivers both) can be added to the patient profile. To add a relative, it’s needed to choose “Caregiver” relationship type from the dropdown and type desired name in the person name field. The OpenMRS will show the list of registered persons, and it’s required to choose the desired person from it.
+In the "Relatives" section, persons already registered in the OpenMRS (patients and caregivers both) can be added to the patient profile. To add a relative, it’s needed to choose “Caregiver” relationship type from the dropdown and enter the desired name in the person name field. The OpenMRS will show the list of registered persons and it’s required to choose the desired person from it.
 
-**Note:** a person has to be chosen from the list, typing the whole name will not result in adding a relative. If no person is added, a validation message is displayed above relationship fields.
+**Note:** A person has to be chosen from the list, entering the whole name will not result in adding a relative. If no person is added, a validation message is displayed above the relationship fields.
 
-**Note:** dropdown on the person name fields shows applicable names of existing patients and caregivers, regardless of which relationship type you choose in the relationship field.
+**Note:** The dropdown on the person name fields shows applicable names of existing patients and caregivers, regardless of which relationship type you choose in the relationship field.
 
 [[/uploads/reg12.png]]
 
@@ -103,11 +103,11 @@ The last section in the "Patient registration form" is the "Confirm" section. On
 
 [[/uploads/reg15.png]]
 
-The “Cancel” button sends to the name section. All of the provided data is still available and ready to correct. All of the sections are available from this point as well. From this point, to exit registration form, the user needs to click the logo on the header or home icon on the breadcrumbs.
+The “Cancel” button sends the user back to the name section. All of the provided data is still available and ready to correct. All of the sections are available from this point as well. From this point, to exit registration form, the user needs to click the logo on the header or home icon on the breadcrumbs.
 
-The “Confirm” button completes the registration process and sends the user to the dashboard of a newly created patient.
+The “Confirm” button completes the registration process and sends the user to the dashboard of the newly created patient.
 
-For a newly created patient, the ID is generated and patient status is set to “No consent” by default.
+For the newly created patient, the ID is generated and patient status is set to “No consent” by default.
 
 Consent validation can be turned off for the implementation, see the [[administration section|Registration-Administration]] for further information.
 
