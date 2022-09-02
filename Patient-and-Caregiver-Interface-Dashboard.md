@@ -132,5 +132,5 @@ The list of modules:
 
 * Allergies: See [[allergies module|Patient-and-Caregiver-Interface-Allergies]] documentation
 * Programs: See [[programs module|Patient-and-Caregiver-Interface-Programs]] documentation and the [programs user guide](https://wiki.openmrs.org/display/docs/Programs)
-* Conditions: See [[conditions user guide|Patient-and-Caregiver-Interface-Conditions]] documentation and the [conditions user guide](https://wiki.openmrs.org/display/projects/Condition+List)
+* Conditions: See [[conditions module|Patient-and-Caregiver-Interface-Conditions]] documentation and the [conditions user guide](https://wiki.openmrs.org/display/projects/Condition+List)
 * Diagnoses: See [[visit notes|Visits-Notes]] documentation
