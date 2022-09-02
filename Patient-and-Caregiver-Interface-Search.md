@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-* [earching feature](#searching-feature)
+* [Searching feature](#searching-feature)
 	* [Changing search options](#changin- search-options)
 	* [Other possibilities](#other-possibilities)
 
