@@ -131,6 +131,6 @@ In the application, the user can find a few modules that use concepts. To search
 The list of modules:
 
 * Allergies: See [[allergies module|Patient-and-Caregiver-Interface-Allergies]] documentation
-* Programs: See [programs module](https://wiki.openmrs.org/display/docs/Programs) documentation and [[programs user guide|Patient-and-Caregiver-Interface-Programs]]
-* Conditions: See [conditions module](https://wiki.openmrs.org/display/projects/Condition+List) documentation and the [[conditions user guide|Patient-and-Caregiver-Interface-Conditions]]
+* Programs: See [[programs module|Patient-and-Caregiver-Interface-Programs]] documentation and the [programs user guide](https://wiki.openmrs.org/display/docs/Programs)
+* Conditions: See [[conditions user guide|Patient-and-Caregiver-Interface-Conditions]] documentation and the [conditions user guide](https://wiki.openmrs.org/display/projects/Condition+List)
 * Diagnoses: See [[visit notes|Visits-Notes]] documentation
