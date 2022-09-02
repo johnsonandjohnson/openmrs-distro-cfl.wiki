@@ -6,7 +6,6 @@
 <summary>Configuration</summary>
 
 * [[Introduction|Admin-Config]]
-* [[Registration|Registration-Administration]]
 * [[User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[Relationships|Admin-Relationships]]
 * [[Locations|Admin-Managing-Locations]]
@@ -15,6 +14,14 @@
 * [[Notification Templates|Notification-Template]]
 * [[Apps|Admin-Managing-Apps]]
 * [[Global Properties|Admin-Global-Properties]]
+</details>
+
+<details>
+<summary>Core</summary>
+
+* [[Registration|Registration-Administration]]
+* [[Search|Patient-and-Caregiver-Interface-Search]]
+* [[Dashboards|Patient-and-Caregiver-Interface-Dashboard]]
 </details>
 
 <details>
