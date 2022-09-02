@@ -1,10 +1,10 @@
-Search
+# Search
 
 ## Table of contents
 
-* [Searching feature](#searching-feature)
-	* Changing search options
-	* Other possibilities
+* [earching feature](#searching-feature)
+	* [Changing search options](#changin- search-options)
+	* [Other possibilities](#other-possibilities)
 
 ## Searching feature
 
@@ -17,13 +17,12 @@ By default, only system generated identifier and name search are supported in th
 [[/uploads/int1.8.png]]
 
 On managing global properties, two of them need to be found and edited:
-
-* “person.attributeSearchMatchMode” needs to be set to “ANYWHERE”
+* “person.attributeSearchMatchMode” needs to be set to “ANYWHERE”.
 * “patient.listingAttributeTypes” should be set to values that are supposed to be available at patient and caregiver search, for example “Telephone Number”.
 
 ### Other possibilities
 
-There are a few global properties that can make search feature more customizable for every implementation:
+There are a few global properties that can make the search feature more customizable for every implementation:
 
 | Global Property | Description | Exemplary value |
 | --- | --- | --- |
