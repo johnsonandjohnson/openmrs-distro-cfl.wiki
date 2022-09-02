@@ -1,4 +1,4 @@
-# Search Guide
+# Search
 
 ## Table of contents
 
