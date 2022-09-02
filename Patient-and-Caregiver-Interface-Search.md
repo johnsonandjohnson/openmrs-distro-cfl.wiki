@@ -2,11 +2,11 @@
 
 ## Table of contents
 
-* [Searching feature](#searching-feature)
+* [Introduction](#introduction)
 	* [Changing search options](#changing-search-options)
 	* [Other possibilities](#other-possibilities)
 
-## Searching feature
+## Introduction
 
 Admin can customize searching options for patients and caregivers.
 
