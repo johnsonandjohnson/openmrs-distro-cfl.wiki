@@ -26,7 +26,7 @@ There are a few global properties that can make the search feature more customiz
 
 | Global Property | Description | Exemplary value |
 | --- | --- | --- |
-| cfl.findPerson.filter.strategy | used to specify Spring bean name which points on strategy dedicated for filtering people displayed in the people overview (eg. to display only caregivers). If this value remains empty, results will not be filtered | cfl.findPersonWithoutRelationshipOrWithCaregiverRoleStrategy |
+| cfl.findPerson.filter.strategy | used to specify Spring bean name which points on strategy dedicated for filtering people displayed in the people overview (eg. to display only caregivers). If this value remains empty, results will not be filtered | cfl.findPersonWithoutRelationship</br>OrWithCaregiverRoleStrategy |
 | cfl.lastViewedPatientSizeLimit | specifies the system wide number of people to store as last viewed for a single user, defaults to 50 if not specified | |
 | cfl.person.attribute.identifie | used to specify the UUID of person attribute type which will be used to store the additional person identifier value | |
 | cfl.person.attribute.location | specifies attribute name used to store information about person localization | LocationAttribute |
