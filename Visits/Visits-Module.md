@@ -5,7 +5,6 @@
 * [[Manage visits|Visits-Manage-Visits]]
 * [[Visit notes|Visits-Notes]]
 * [[Visit overview|Visits-Visit-Overview]]
-* [[Administration|Visits-Administration]]
 
 ## Initial statement
 

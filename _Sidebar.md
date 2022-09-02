@@ -29,13 +29,13 @@
 
 * [[Messages|Messages-Admin]]
 * [[Visits|Visits-Administration]]
-* [[Call Flows|Callflows]]
-* [[SMS|SMS]]
-* [[ETL Lite|ETLLite]]
-* [[Reports|Reports]]
 * [[Allergies|Allergies]]
 * [[Conditions|Conditions]]
 * [[Programs|Programs]]
+* [[Reports|Reports]]
+* [[Call Flows|Callflows]]
+* [[SMS|SMS]]
+* [[ETL Lite|ETLLite]]
 </details>
 
 <details>
@@ -58,14 +58,10 @@
 <summary>Modules</summary>
 
 * [[Messages|Messages]]
+* [[Visits|Visits-Module]]
 * [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
 * [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
 * [[Programs|Patient-and-Caregiver-Interface-Programs]]
-* Visits
-	* [[Visits Module|Visits-Module]]
-	* [[Managing Visits|Visits-Manage-Visits]]
-	* [[Visit Notes|Visits-Notes]]
-	* [[Visits Overview|Visits-Visit-Overview]]
 </details>
 
 **Developer Guide**
