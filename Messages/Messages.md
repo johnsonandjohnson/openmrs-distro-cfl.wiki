@@ -3,7 +3,7 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Message types](#message types)
+* [Message types](#message-types)
 * [Calendar overview](#calendar-overview)
     * [Patient](#patient)
     * [Caregiver](#caregiver)
