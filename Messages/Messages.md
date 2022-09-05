@@ -83,9 +83,7 @@ The caregiver’s Calendar Overview screen displays all the scheduled messages t
 
 [[/uploads/mes23.png]]
 
-<a name="co_page-content">
-### Page content
-</a>
+<a name="co_page-content"/>### Page content
 
 #### 1. Calendar settings
 
