@@ -6,3 +6,4 @@
 * [[How to create new charts on the patient dashboard?|Technical-Manuals-Creating-new-charts-on-the-patient-dashboard]]
 * [[How to use Metadata sharing?|Technical-Manuals-Metadata-Export-in-CfL]]
 * [[How to add and configure the programs widget?|How-add-and-configure-programs-widget]]
+* [[What to do in case camera is not working? | Technical-Manuals-What-to-do-in-case-camera-is-not-working?]]
