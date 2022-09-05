@@ -29,8 +29,8 @@
         * [Setting visit reminder](#setting-visit-reminder)
 * [Scheduling messages](#scheduling-messages)
     * [Step 1 - Patient Dashboard](#step-1-patient-dashboard)
-    * [Step 2 - Calendar Overview](#step-2-palendar-mverview)
-    * [Step 3 - Manage Messages](#step-3-manage-Messages)
+    * [Step 2 - Calendar Overview](#step-2-calendar-overview)
+    * [Step 3 - Manage Messages](#step-3-manage-messages)
     * [Step 4 - Edit Messages](#step-4-edit-messages)
 * [Status and consent](#status-and-consent)
 
