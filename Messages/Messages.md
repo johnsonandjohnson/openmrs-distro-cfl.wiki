@@ -40,29 +40,28 @@ Connect for Life™ allows sending messages to the phones of patients and caregi
 
 The Messages module is an outreach module. It facilitates staying in touch with patients and encouraging them to take care of themselves throughout the therapy with regularly sent messages like pill reminders, visit reminders or adherence reporting.
 
-All of the message types can be scheduled for patients and their caregiver(s) (or other related persons), both as interactive voice response calls (IVR) or SMS messages. When and how the messages types are sent is defined in a call flow. The Messages module interacts with the Call flow module in order to achieve that.
+All of the message types can be scheduled for patients and their caregiver(s) (or other related persons), both as interactive voice response calls (IVR) or SMS messages. When and how the messages are sent is defined in a call flow. The Messages module interacts with the Call flow module in order to achieve that.
 
 ## Message types
 
-Each patient/caregiver who is registered in the system can receive a set of configured messages of different types and content. Connect for Life™ allows both: using pre-configured messages already implemented in the application and creating new message types when required.
-The Connect for Life™ distribution comes with the following pre-configured messages types:
+Each patient/caregiver who is registered in the system can receive a set of configured messages of different types and content. Connect for Life™ allows both: using pre-configured messages already implemented in the application and creating new message types when required. The Connect for Life™ distribution comes with the following pre-configured messages types:
 
-* **Adherence report daily** - checks on a daily basis with the patient/caregiver whether the patient has taken the prescribed medication and reminds the patient about doing so.
-* **Adherence report weekly** - checks on a weekly basis with the patient/caregiver whether the patient has taken the prescribed medication and reminds the patient about doing so.
-* **Adherence feedback** - informs the patient/caregiver about the patient’s compliance with their medication schedule based on the answers provided to the adherence report daily and weekly.
-* **Visit Reminders** - informs the patient/caregiver about an upcoming visit scheduled in the medical facility. The message reminds about the date, the time and the location of the appointment.
-* **Health Tips** - empowers patients/caregivers, motivates them while on treatment and helps them to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance and healthy eating.
+* **Adherence report daily**: Checks on a daily basis with the patient/caregiver whether the patient has taken the prescribed medication and reminds the patient about doing so.
+* **Adherence report weekly**: Checks on a weekly basis with the patient/caregiver whether the patient has taken the prescribed medication and reminds the patient about doing so.
+* **Adherence feedback**: Informs the patient/caregiver about the patient’s compliance with their medication schedule based on the answers provided to the adherence report daily and weekly.
+* **Visit Reminders**: Informs the patient/caregiver about an upcoming visit scheduled in the medical facility. The message reminds about the date, the time and the location of the appointment.
+* **Health Tips**: Empowers patients/caregivers, motivates them while on treatment and helps them to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance and healthy eating.
 
 The list of message types shown in the implementation can be reduced or extended by the system administrator.
 
 For every particular patient/caregiver, there is a possibility to modify the following parameters of received messages:
 
-* **Service type** - allows selecting whether the given message type is delivered via IVR call or SMS or wether the given message type is deactivated.
-* **Frequency of the message** - allows setting how frequently the given message type is delivered, for example daily, weekly or monthly. Messages scheduled on a monthly basis are scheduled for the first chosen weekday of the month.
-* **Weekday of delivering a message** - allows selecting on which days in the week the given message type will be sent. Days can be checked and unchecked.
-* **Start of messages** - allows picking the initial date for sending the given message type. The default setting is Today.
-* **End of messages** - allows defining when the given message type is no longer sent. The messages can stop after a fixed number of times, on a certain date or can have ‘no end date’.
-* **Health tips categories** - allows selecting topics for health tips that should be sent. This parameter is specific for health tips message type.
+* **Service type**: Allows selecting whether the given message type is delivered via IVR call or SMS or wether the given message type is deactivated.
+* **Frequency of the message**: Allows setting how frequently the given message type is delivered, for example daily, weekly or monthly. Messages scheduled on a monthly basis are scheduled for the first chosen weekday of the month.
+* **Weekday of delivering a message**: Allows selecting on which days in the week the given message type will be sent. Days can be checked and unchecked.
+* **Start of messages**: Allows picking the initial date for sending the given message type. The default setting is Today.
+* **End of messages**: Allows defining when the given message type is no longer sent. The messages can stop after a fixed number of times, on a certain date or can have ‘no end date’.
+* **Health tips categories**: Allows selecting topics for health tips that should be sent. This parameter is specific for health tips message type.
 
 The above parameters are manually adjustable for every particular patient’s/caregiver's messages if needed. To make the process of creating a message schedule faster, Connect for Life™ offers an option to use a default message schedule, which can be defined by the system administrator. The default message schedule allows applying the same message settings to all the patients/caregivers registered in the system at once.
 
@@ -99,7 +98,7 @@ The caregiver’s Calendar Overview screen displays all the scheduled messages t
 * The calendar is always empty before saving any message on the Manage Messages page.
 * When the messages are already saved and scheduled, they appear in the calendar as tiles.
 * Every tile contains information about the message type and the message’s result indicator.
-* The result indicator notifies whether the message has been already received (green icon), missed (red icon), or scheduled in the future (grey icon).
+* The result indicator notifies whether the message has been already received (green icon), missed (red icon) or scheduled in the future (grey icon).
 * The scheduled messages scheduled whose status is deactivated appear as greyed out.
 * The time of delivering the message is always displayed above the name of the message type in the tile.
 
@@ -122,7 +121,7 @@ There might be more than one tab available:
 
 #### 5. Action buttons
 
-* Manage messages button navigates to the screen where the message schedule can be altered.
+* "Manage Messages" button navigates to the screen where the message schedule can be altered.
 
 ## Manage messages
 
@@ -148,13 +147,13 @@ Manage Messages as seen for the patient.
 The application user can set the best contact time for the patient or caregivers. A default best contact time is set by the application administrator.
 
 The purpose of best contact time functionality is to establish the exact time of delivering the scheduled messages.
-If both call and SMS are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time.
+If both call and SMS are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time, eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time.
 
 #### Time zone
 
-The Time zone is depicted in a 24-hour format and is customizable for the application administrator. This best contact time is displayed below the header on the Calendar Overview page, Manage messages page, and Messages settings page.
+The Time zone is depicted in a 24-hour format and is customizable for the application administrator. This best contact time is displayed below the header on the Calendar Overview page, Manage Messages page and Messages settings page.
 
-The message schedule as well as the best contact time are always displayed in the Time zone set for the system by the application administrator. If you preview the data from the location using a different time zone than the one set for the system, the notification is presented in the Calendar Overview and Manage message pages. Exemplary notification:
+The message schedule as well as the best contact time are always displayed in the Time zone set for the system by the application administrator. If you preview the data from the location using a different time zone than the one set for the system, the notification is presented in the Calendar Overview and Manage Message pages. Exemplary notification:
 
 [[/uploads/mes2.png]]
 
@@ -163,7 +162,6 @@ The message schedule as well as the best contact time are always displayed in th
 <a name="em-page-content"/>
 ### Page content
 
-It is not possible to edit caregiver’s message schedule in caregiver’s Manage Messages. The messages for the caregiver regarding a particular patient should be edited in the patient’s Manage Messages screen.
 The Edit Messages page contains information about each patient’s or caregiver's message schedule. Every message type needs to have its parameters set appropriately to initiate the process of delivering the message. If the fields like servicetype, frequency, start or end date, etc. are not filled, the message won’t be scheduled nor sent. The start date of messages setting is set to the patient’s registration day by default. The default values for the other parameters are set by the application administrator.
 
 #### Setting available message types
@@ -189,7 +187,7 @@ Parameters to set:
 
 #### Setting adherence report weekly
 
-The basic usage of this service is sending a reminder of taking pills and gathering info of regularity of taking prescribed medication on a weekly basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which day of the week those messages are sent to the patient or caregivers.
+The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a weekly basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which day of the week those messages are sent to the patient or caregivers.
 
 The values to be defined are:
 
@@ -198,7 +196,7 @@ The values to be defined are:
 * Start of messages: the default setting is today.
 * End of messages: the messages can stop after a fixed number of time or on a certain date or can have ‘no end date’.
 
-The daily and weekly adherence reports are defined to allow the configuration of a schedule in which the patient/caregiver reports daily on the pill intake for the first month (service is ended after 28 times) and weekly reporting is defined as of month 2.
+The daily and weekly adherence reports are defined separately to allow the configuration of a schedule in which the patient/caregiver i.e. reports daily on the pill intake for the first month (service is ended after 28 times) and weekly reporting is defined as of month 2.
 
 If caregivers are enabled, the same settings need to be configured for each caregiver.
 
@@ -216,16 +214,16 @@ The calculation of the adherence is done based on the patient/caregiver response
 
 For adherence feedback three elements are calculated and presented in the message:
 
-* Adherence level – the number of positive answers provided during a week presented in percentages.
-* Adherence trend – a comparison of the adherence levels from the last period and the period before.
-* Benchmark period – number of days for which the adherence level is calculated.
+* Adherence level: The number of positive answers provided during a week presented in percentages
+* Adherence trend: A comparison of the adherence levels from the last period and the period before
+* Benchmark period: The number of days for which the adherence level is calculated
 
 **Default calculation basis:**
 
 * Adherence level:
- * 90% = of positive answers - HIGH
+ * 90% + of positive answers - HIGH
  * 70%-90% of positive answers - MEDIUM
- * = 70% of positive answers - LOW
+ * - 70% of positive answers - LOW
 * Adherence trend:
  * Over 5% less of positive answers in comparison to the previous time period – FALLING
  * Between 5% less and 5% more of positive answers in comparison to the previous time period – SAME
@@ -240,7 +238,7 @@ All of the above calculation bases are customizable by the application administr
 
 *Example:*
 
-A new patient is registered and activated. Adherence report daily via call IVR is scheduled for every day of the week. The patient receives all of the scheduled messages for the whole week and gives positive answers for adherence report daily for seven days. With 100% positive answers the patient will get an adherence feedback message with a “high” adherence level and “same” adherence trend. Next week the patient receives all of the scheduled messages as well but gives one positive answer and six negative answers. The adherence level is now ~14% -that means that adherence feedback compared to the previous one should include “low” adherence level and “falling” adherence trend.
+A new patient is registered and activated. Adherence report daily via call IVR is scheduled for every day of the week. The patient receives all of the scheduled messages for the whole week and gives positive answers for adherence report daily for seven days. With 100% positive answers the patient will get an adherence feedback message with a “high” adherence level and “same” adherence trend. Next week the patient receives all of the scheduled messages as well, but gives one positive answer and six negative answers. The adherence level is now ~14%. That means that adherence feedback compared to the previous one should include “low” adherence level and “falling” adherence trend.
 
 Parameters to set:
 
@@ -248,13 +246,13 @@ Parameters to set:
 
 #### Setting health tips
 
-Health tip messages empower patients or caregivers, motivate them while on treatment, and help to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance and healthy eating. This message type contains useful hints on health-related topics organized into categories. Each health tip provides a patient/caregiver with one piece of advice. Every patient/caregiver can receive a personalized set of health tips from selected categories.
+Health tip messages empower patients or caregivers, motivate them while on treatment and help to gain knowledge on a variety of topics like disease awareness, the importance of therapy compliance and healthy eating. This message type contains useful hints on health-related topics organized into categories. Each health tip provides a patient/caregiver with one piece of advice. Every patient/caregiver can receive a personalized set of health tips from selected categories.
 
-The application user select the relevant categories from the dropdown list. A health tip is sent from every category alternatively. Health tips are only played once. When all health tips are played, the patient/caregiver will no longer receive these messages.
+The application user selects the relevant categories from the dropdown list. A health tip is sent from every category alternatively. Health tips are only played once. When all health tips are played, the patient/caregiver will no longer receive these messages.
 
 During an IVR call, it can be asked whether they liked the health tip that was played. The responses are stored in the database.
 
-Available Health tips categories:
+Available health tips categories:
 
 * Contact Tracing
 * Caregiver
@@ -289,37 +287,37 @@ This section explains in detail how to schedule messages for a patient for the f
 
 [[/uploads/mes9.png]]
 
-In the Patient Dashboard page, select Messages link in the right General Actions menu. The link navigates to the Calendar Overview page.
+In the Patient Dashboard page, select Messages link in the right "General Actions" menu. The link navigates to the Calendar Overview page.
 
 ### Step 2 - Calendar Overview
 
 [[/uploads/mes10.png]]
 
-In the Calendar Overview page, click the Manage Messages button. The button navigates to the Manage Messages page.
+In the Calendar Overview page, click the "Manage Messages" button. The button navigates to the Manage Messages page.
 
 ### Step 3 - Manage Messages
 
 [[/uploads/mes11.png]]
 
-On the Manage Messages page, the Best Contact Time is chosen from the time picker (1.). It is important to click the “Save” button (2.) before changing the page to save the chosen contact time.
+On the Manage Messages page, the Best Contact Time is chosen from the time picker (1). It is important to click the “Save” button (2) before changing the page to save the chosen best contact time.
 
 The default settings of the implementation are shown as long as no specific patient schedule is saved.
 
-**Note:** No messages are sent until a patient’s schedule is saved. The application user can decide to just save the default settings for this patient. Or, if the patient requires a different schedule for a specific message type, The application Application users can click the pen icon on the right to edit the settings.
+**Note:** No messages are sent until a patient’s schedule is saved. The application user can decide to just save the default settings for this patient. Or, if the patient requires a different schedule for a specific message type, the application users can click the pen icon on the right to edit the settings.
 
-Pen icons navigate to the messages settings (3.). Icons are placed accordingly, so to set adherence report weekly The application user should click the pen icon in the adherence report weekly row.
+Pen icons navigate to the messages settings (3). Icons are placed accordingly, so to set adherence report weekly the application user should click the pen icon in the adherence report weekly row.
 
 ### Step 4 - Edit Messages
 
 [[/uploads/mes12.png]]
 
-From this page, The application user can set desired settings for the chosen message type.
+From this page, the application user can set desired settings for the chosen message type.
 
-To navigate between message types, the panel on the left (1.) or the “Next” button (2.) can be used. “Save” button (2.) saves settings from all of the messages types and navigates The application user to the Calendar Overview, where all of the set services are displayed.
+To navigate between message types, the panel on the left (1) or the “Next” button (2) can be used. “Save” button (3) saves settings from all of the messages types and navigates the application user to the Calendar Overview, where all of the set services are displayed.
 
 **Note:** It’s not possible to save settings if at least one of the services is marked with a red indicator. This means that required fields are missing and need to be completed.
 
-The “Cancel” button (3.) doesn't save the settings and navigates The application user to the Manage Messages page.
+The “Cancel” button (3) doesn't save the settings and navigates the application user to the Manage Messages page.
 
 *Example:*
 
@@ -336,7 +334,7 @@ Steps to achieve this:
 7. Click the pen icon in the row where the Health tip data are displayed.
 8. Fill out the form for a Health tip for the patient as follows:
  * Select “Call” as the service type.
- * Select the Frequency of delivering messages to “Daily”.
+ * Select “Daily” as Frequency of delivering messages.
  * Select “Monday”, “Tuesday”, “Wednesday”, “Thursday” as the weekdays of delivering a message.
  * Select a Start date from the date picker.
  * Select the categories of Health tips to be delivered from the dropdown.
@@ -364,4 +362,4 @@ To obtain consent, a doctor initiates a phone call by clicking “Initiate call�
 
 In case of providing consent, the person’s status changes to “Activated”. In the other case, the status remains “No consent”.
 
-If the application administrator disables the consent feature, the doctor changes manually the patient’s or caregiver’s status from “Deactivated” to “Active” with no additional confirmation required from them.
+If the application administrator disables the consent feature, the doctor manually changes the patient’s or caregiver’s status from “Deactivated” to “Activated” with no additional confirmation required from them.
