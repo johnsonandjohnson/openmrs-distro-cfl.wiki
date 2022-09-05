@@ -7,7 +7,7 @@
 * [Calendar overview](#calendar-overview)
     * [Patient](#patient)
     * [Caregiver](#caregiver)
-    * [Page content](#page-content)
+    * [Page content](#co_page-content)
         * [1. Calendar settings](#1-calendar-settings)
         * [2. Displayed messages](#2-displayed-messages)
         * [3. Filtering](#3-filtering)
@@ -16,11 +16,11 @@
 * [Manage messages](#manage-messages)
     * [Patient](#patient)
     * [Caregiver](#caregiver)
-    * [Page content](#page-content)
+    * [Page content](#mm_page-content)
         * [Best contact time](#best-contact-time)
         * [Time zone](#time-zone)
     * [Edit messages](#edit-messages)
-        * [Page content](#page-content)
+        * [Page content](#em_page-content)
         * [Setting available message types](#setting-available-message-types)
         * [Setting adherence report daily](#setting-adherence-report-daily)
         * [Setting adherence report weekly](#setting-adherence-report-weekly)
@@ -83,7 +83,9 @@ The caregiver’s Calendar Overview screen displays all the scheduled messages t
 
 [[/uploads/mes23.png]]
 
+<a name="co_page-content">
 ### Page content
+</a>
 
 #### 1. Calendar settings
 
@@ -131,7 +133,10 @@ Manage Messages for patients provides an overview of the message schedule in the
 
 Manage Messages for caregivers provides an overview of the message schedule in the form of a table. The table depicts all the caregiver’s patients. On this page, it is only possible to edit a caregiver’s best contact time. The caregiver’s message schedule for each patient can’t be edited on this page. The message schedule for both patient and their caregiver(s) should be set and edited in the **patient’s Manage Messages** page.
 
+<a name="mm_page-content">
 ### Page content
+</a>
+
 
 Manage Messages as seen for the patient.
 
@@ -154,7 +159,10 @@ The message schedule as well as the best contact time are always displayed in th
 
 ### Edit messages
 
-#### Page content
+<a name="em_page-content">
+### Page content
+</a>
+
 
 It is not possible to edit caregiver’s message schedule in caregiver’s Manage Messages. The messages for the caregiver regarding a particular patient should be edited in the patient’s Manage Messages screen.
 The Edit Messages page contains information about each patient’s or caregiver's message schedule. Every message type needs to have its parameters set appropriately to initiate the process of delivering the message. If the fields like servicetype, frequency, start or end date, etc. are not filled, the message won’t be scheduled nor sent. The start date of messages setting is set to the patient’s registration day by default. The default values for the other parameters are set by the application administrator.
