@@ -5,8 +5,8 @@
 * [Introduction](#introduction)
 * [Message types](#message-types)
 * [Calendar overview](#calendar-overview)
-    * [Patient](#patient)
-    * [Caregiver](#caregiver)
+    * [Patient](#co-patient)
+    * [Caregiver](#co-caregiver)
     * [Page content](#co_page-content)
         * [1. Calendar settings](#1-calendar-settings)
         * [2. Displayed messages](#2-displayed-messages)
@@ -14,8 +14,8 @@
         * [4. Tabs](#4-tabs)
         * [5. Action buttons](#5-action-buttons)
 * [Manage messages](#manage-messages)
-    * [Patient](#patient)
-    * [Caregiver](#caregiver)
+    * [Patient](#mm-patient)
+    * [Caregiver](#mm-caregiver)
     * [Page content](#mm_page-content)
         * [Best contact time](#best-contact-time)
         * [Time zone](#time-zone)
@@ -71,19 +71,21 @@ The above parameters are manually adjustable for every particular patient’s/ca
 
 ## Calendar overview
 
+<a name="co-patient"/>
 ### Patient
 
 The patient's Calendar Overview screen displays all the scheduled messages that a patient receives. The first tab of the calendar, which is selected by default, shows all the messages sent directly to the patient. If the patient has caregivers, their message schedules regarding this patient are placed in the following tabs of the calendar.
 
 [[/uploads/mes22.png]]
 
+<a name="co-caregiver"/>
 ### Caregiver
 
 The caregiver’s Calendar Overview screen displays all the scheduled messages that a caregiver receives about each of their patients. The message schedule for each patient is stored in a separate tab visible on the Calendar Overview screen. A caregiver can have multiple patients assigned.
 
 [[/uploads/mes23.png]]
 
-<a name="co_page-content"/>
+<a name="co-page-content"/>
 ### Page content
 
 #### 1. Calendar settings
@@ -124,15 +126,17 @@ There might be more than one tab available:
 
 ## Manage messages
 
+<a name="mm-patient"/>
 ### Patient
 
 Manage Messages for patients provides an overview of the message schedule in the form of a table. The table depicts the patient and, if added, their caregivers. Also the best contact time for both patient and caregivers are shown on this page. It is possible to edit the best contact time and the message schedules for patient and caregivers.
 
+<a name="mm-caregiver"/>
 ### Caregiver
 
 Manage Messages for caregivers provides an overview of the message schedule in the form of a table. The table depicts all the caregiver’s patients. On this page, it is only possible to edit a caregiver’s best contact time. The caregiver’s message schedule for each patient can’t be edited on this page. The message schedule for both patient and their caregiver(s) should be set and edited in the **patient’s Manage Messages** page.
 
-<a name="mm_page-content"/>
+<a name="mm-page-content"/>
 ### Page content
 
 Manage Messages as seen for the patient.
@@ -156,7 +160,7 @@ The message schedule as well as the best contact time are always displayed in th
 
 ### Edit messages
 
-<a name="em_page-content"/>
+<a name="em-page-content"/>
 ### Page content
 
 It is not possible to edit caregiver’s message schedule in caregiver’s Manage Messages. The messages for the caregiver regarding a particular patient should be edited in the patient’s Manage Messages screen.
