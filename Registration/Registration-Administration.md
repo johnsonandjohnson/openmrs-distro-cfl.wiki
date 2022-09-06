@@ -238,6 +238,29 @@ Exemplary app definition json for patient registration:
 ```
 In this json object the order, validation, type of fields (text fields, dropdowns, available options) and fields names in the form can be applied –and edited in any moment.
 
+## Configure redirect URL
+
+The page where to redirect after successful registration can be configured. By default, user will be redirected to patient's dashboard.
+
+The `redirectUrl` property contains URL of page to redirect to after successful registration. The page's URL is created from the server's host and the `redirectUrl`: `<protocol>://<hostname><:port><redirectUrl>`. The following placeholders in `redirectUrl` are replaced with corresponding values when final URL is created:
+
+* %PATIENT_ID% - the UUID of newly registered Patient.
+* %PERSON_TYPE% - the type of Patient, either Patient or Person.
+
+When `redirectUrl` is omitted, the following URL is used:
+```
+/openmrs/coreapps/clinicianfacing/patient.page?patientId=%PATIENT_ID%&dashboard=%PERSON_TYPE%
+```
+
+Example of configuration which redirects to Visit's page:
+```
+...
+"config":{
+    "redirectUrl":"/openmrs/owa/visits/index.html?returnUrl=%2Fopenmrs%2Fcoreapps%2Fclinicianfacing%2Fpatient.page%3FpatientId%3D%PATIENT_ID%%26dashboard%3D%PERSON_TYPE%%26#/visits/manage/%PATIENT_ID%",
+    "steps": 
+...
+```
+
 ## Display and configure fields
 
 The most important part of registration form is 'config' section. There we configure the steps and fields displayed in the form. "steps" property is an array of objects that describe what will be displayed in each section. 
@@ -427,6 +450,24 @@ _Example:_
 ```
 
 [[/uploads/regForm7.png]]
+
+* **static** - adds hidden input field with preconfigured static value. It allows to set properties of Patient in background, without user's involvement. For example, when you don't want to collect Patient names, you can use static field to set 'NA' as patient name. Another example, would be setting a value of Person Attribute which configures patient's vaccination schedule in a system where there is only one schedule.
+
+_Example:_
+```
+"fields": [
+  {
+    "name":"givenName",
+    "type":"static",
+    "staticValue": "NA"
+  },
+  {
+    "name":"Vaccination program",
+    "type":"static",
+    "staticValue": "Single Vaccination program"
+  },
+]
+```
 
 * **phone** - renderers special input type where we can select country and then international phone number prefix and country flag will be prefilled automatically. Validation checks if phone number is provided in proper pattern (different pattern in each country). We can also set default country (2-characters country ISO code) for which flag and phone prefix will be shown automatically.
 
