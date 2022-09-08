@@ -4,6 +4,7 @@
 
 * [Introduction](#introduction)
 * [Add user account](#add-user-account)
+* [Edit user account](#edit-user-account)
 * [Managing roles in advanced administration](#managing-roles-in-advanced-administration)
     * [Add role](#add-role)
     * [Edit role](#edit-role)
@@ -44,7 +45,7 @@ Password needs to be at least 8 characters long and it should have at least one 
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login.
 
-### Edit user account
+## Edit user account
 
 Clicking the "pen" icon near an account opens it’s "Edit account" page.
 
