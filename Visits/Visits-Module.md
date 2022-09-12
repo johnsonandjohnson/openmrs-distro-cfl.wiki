@@ -2,21 +2,21 @@
 
 ## Table of contents
 
-* [Introduction](introduction)
-* [Managing Visits](managing-visits)
-    * [Scheduling a new visit](scheduling-a-new-visit)
-        * [Planned date](planned-date)
-        * [Visit time](visit-time)
-        * [Visit location](visit-location)
-        * [Visit types](visit-types)
-    * [Editing a scheduled visit](editing-a-scheduled-visit)
-        * [Visit statuses](visit-statuses)
-    * [Deleting a scheduled visit](deleting-a-scheduled-visit)
-* [Visit Notes](visit-notes)
-    * [Follow-up visit note](follow-up-visit-note)
-    * [Medicine refill visit note](medicine-refill-visit-note)
-    * [Sputum collection visit note](sputum-collection-visit-note)
-* [Visit Overview](visit-overview)
+* [Introduction](#introduction)
+* [Managing Visits](#managing-visits)
+    * [Scheduling a new visit](#scheduling-a-new-visit)
+        * [Planned date](#planned-date)
+        * [Visit time](#visit-time)
+        * [Visit location](#visit-location)
+        * [Visit types](#visit-types)
+    * [Editing a scheduled visit](#editing-a-scheduled-visit)
+        * [Visit statuses](#visit-statuses)
+    * [Deleting a scheduled visit](#deleting-a-scheduled-visit)
+* [Visit Notes](#visit-notes)
+    * [Follow-up visit note](#follow-up-visit-note)
+    * [Medicine refill visit note](#medicine-refill-visit-note)
+    * [Sputum collection visit note](#sputum-collection-visit-note)
+* [Visit Overview](#visit-overview)
 
 ## Introduction
 
