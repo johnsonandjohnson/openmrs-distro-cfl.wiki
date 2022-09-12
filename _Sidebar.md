@@ -1,6 +1,6 @@
 [Home](./Home)
 
-**Admin Guide**
+**ADMIN GUIDE**
 
 <details>
 <summary>Configuration</summary>
@@ -44,7 +44,7 @@
 * [[FAQ|FAQ]]
 </details>
 
-**User Guide**
+**USER GUIDE**
 
 <details>
 <summary>Core</summary>
@@ -64,7 +64,7 @@
 * [[Programs|Patient-and-Caregiver-Interface-Programs]]
 </details>
 
-**Developer Guide**
+**DEVELOPER GUIDE**
 
 <details>
 <summary>Installation</summary>
