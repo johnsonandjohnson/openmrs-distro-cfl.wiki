@@ -19,29 +19,29 @@
 <details>
 <summary>Core</summary>
 
-* [[Registration|Registration-Administration]]
-* [[Search|Patient-and-Caregiver-Interface-Search]]
-* [[Dashboards|Patient-and-Caregiver-Interface-Dashboard]]
+* [[Registration|Admin-Registration]]
+* [[Search|Admin-Search]]
+* [[Dashboards|Admin-Dashboards]]
 </details>
 
 <details>
 <summary>Modules</summary>
 
-* [[Messages|Messages-Admin]]
-* [[Visits|Visits-Administration]]
-* [[Allergies|Allergies]]
-* [[Conditions|Conditions]]
-* [[Programs|Programs]]
-* [[Reports|Reports]]
-* [[Call Flows|Callflows]]
-* [[SMS|SMS]]
-* [[ETL Lite|ETLLite]]
+* [[Messages|Admin-Messages]]
+* [[Visits|Admin-Visits]]
+* [[Allergies|Admin-Allergies]]
+* [[Conditions|Admin-Conditions]]
+* [[Programs|Admin-Programs]]
+* [[Reports|Admin-Reports]]
+* [[Call Flows|Admin-Call-Flows]]
+* [[SMS|Admin-SMS]]
+* [[ETL Lite|Admin-ETL-Lite]]
 </details>
 
 <details>
 <summary>FAQ</summary>
 
-* [[FAQ|FAQ]]
+* [[FAQ|Admin-FAQ]]
 </details>
 
 **USER GUIDE**
