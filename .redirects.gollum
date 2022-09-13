@@ -6,3 +6,4 @@ Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Searching-Featur
 Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Dashboards.md: Patient-and-Caregiver-Interface/../User-Core/User-Dashboards.md
 Messages/Messages.md: Messages/../User-Modules/User-Messages.md
 Visits/Visits-Module.md: Visits/../User-Modules/User-Visits.md
+Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Allergies.md: Patient-and-Caregiver-Interface/../User-Modules/User-Allergies.md
