@@ -38,7 +38,7 @@ The search feature looks in every mentioned above section (identifier, name, pho
 
 If the user provides a white space into the search field between words, both words need to be present in one of the fields covered by the search. This means that if the user provides for example “John Smith”, those two words have to be present in the name of one patient. At least 2 characters of the word needs to be in the word, unless the search term is only 1 character long. I.e. "Jo Sm" will also return "John mith" as a result, while "J Sm" does not. If "J Smith" would exist, then that result will be returned.
 
-By default, the search is executed through caregivers’ IDs and names. The search settings are changeable by the admin per implementation (see [["Changing search options”|Patient-and-Caregiver-Interface-Search.md#changing-search-options]] chapter in the “Admin” section).
+By default, the search is executed through caregivers’ IDs and names. The search settings are changeable by the admin per implementation (see [["Changing search options”|Admin-Search#changing-search-options]] chapter in the “Admin” section).
 
 ## Caregiver search
 
@@ -67,4 +67,4 @@ The search feature looks in every mentioned above section (identifier, name and 
 
 If the user provides a white space into the search field between words, both words need to be present in one of the fields covered by the search. This means that if the user provides for example “John Smith”, those two words have to be present in the name of one patient. At least 2 characters of the word needs to be in the word, unless the search term is only 1 character long. I.e. "Jo Sm" will also return "John mith" as a result, while "J Sm" does not. If "J Smith" would exist, then that result will be returned.
 
-By default, the search is executed through caregivers’ IDs and names. The search settings are changeable by the admin per implementation (see [["Changing search options”|Patient-and-Caregiver-Interface-Search.md#changing-search-options]] chapter in the “Admin” section).
+By default, the search is executed through caregivers’ IDs and names. The search settings are changeable by the admin per implementation (see [["Changing search options”|Admin-Search#changing-search-options]] chapter in the “Admin” section).
