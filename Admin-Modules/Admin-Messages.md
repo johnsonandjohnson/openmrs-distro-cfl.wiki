@@ -75,7 +75,7 @@ The time zone is depicted in a 24hour format and is customizable by the “messa
 
 Message flows are sets of messages types combined into ordered strings.
 
-Composing phone call flows takes part through the call flows module and is described in the [[Call flows designer section|Call-Flows-Designing-Callflows]] of the Call Flow module documentation.
+Composing phone call flows takes part through the call flows module and is described in the [[Call flows designer section|Admin-Call-Flows]] of the Call Flow module documentation.
 
 Composing SMS flows is available through global properties. All of the global properties presented below are customizable.
 
