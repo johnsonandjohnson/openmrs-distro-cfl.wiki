@@ -5,14 +5,14 @@
 <details>
 <summary>Configuration</summary>
 
-* [[Introduction|Admin-Config]]
-* [[User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[Introduction|Admin-Introduction]]
+* [[User Accounts and Roles|Admin-User-Accounts-and-Roles]]
 * [[Relationships|Admin-Relationships]]
-* [[Locations|Admin-Managing-Locations]]
-* [[Countries|Admin-Managing-Countries]]
-* [[Metadata|Admin-Metadata-Sharing]]
-* [[Notification Templates|Admin-Notification-Template]]
-* [[Apps|Admin-Managing-Apps]]
+* [[Locations|Admin-Locations]]
+* [[Countries|Admin-Countries]]
+* [[Metadata|Admin-Metadata]]
+* [[Notification Templates|Admin-Notification-Templates]]
+* [[Apps|Admin-Apps]]
 * [[Global Properties|Admin-Global-Properties]]
 </details>
 
