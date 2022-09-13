@@ -11,7 +11,7 @@
 * [[Locations|Admin-Managing-Locations]]
 * [[Countries|Admin-Managing-Countries]]
 * [[Metadata|Admin-Metadata-Sharing]]
-* [[Notification Templates|Notification-Template]]
+* [[Notification Templates|Admin-Notification-Template]]
 * [[Apps|Admin-Managing-Apps]]
 * [[Global Properties|Admin-Global-Properties]]
 </details>
