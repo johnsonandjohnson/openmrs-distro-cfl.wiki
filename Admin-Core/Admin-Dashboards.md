@@ -87,7 +87,7 @@ Both mentioned global properties values have to be expressed in integers.
 
 On the "Messages" widget the information about time zone is displayed. The time zone can be changed by “messages.defaultUserTimezone” global property.
 
-See the [[Messages module|Messages]] documentation for further information.
+See the [[Messages module|User-Messages]] documentation for further information.
 
 ## Status appearance
 
@@ -130,7 +130,7 @@ In the application, the user can find a few modules that use concepts. To search
 
 The list of modules:
 
-* Allergies: See [[allergies module|Patient-and-Caregiver-Interface-Allergies]] documentation
-* Programs: See [[programs module|Patient-and-Caregiver-Interface-Programs]] documentation and the [programs user guide](https://wiki.openmrs.org/display/docs/Programs)
-* Conditions: See [[conditions module|Patient-and-Caregiver-Interface-Conditions]] documentation and the [conditions user guide](https://wiki.openmrs.org/display/projects/Condition+List)
-* Diagnoses: See [[visit notes|Visits-Notes]] documentation
+* Allergies: See [[allergies module|User-Allergies]] documentation
+* Programs: See [[programs module|User-Programs]] documentation and the [programs user guide](https://wiki.openmrs.org/display/docs/Programs)
+* Conditions: See [[conditions module|User-Conditions]] documentation and the [conditions user guide](https://wiki.openmrs.org/display/projects/Condition+List)
+* Diagnoses: See [[visit notes|User-Visits]] documentation
