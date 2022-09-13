@@ -49,19 +49,19 @@
 <details>
 <summary>Core</summary>
 
-* [[Registration|Registration]]
-* [[Search|Patient-and-Caregiver-Interface-Searching-Feature]]
-* [[Dashboards|Patient-and-Caregiver-Interface-Dashboards]]
+* [[Registration|User-Registration]]
+* [[Search|User-Search]]
+* [[Dashboards|User-Dashboards]]
 </details>
 
 <details>
 <summary>Modules</summary>
 
-* [[Messages|Messages]]
-* [[Visits|Visits-Module]]
-* [[Allergies|Patient-and-Caregiver-Interface-Allergies]]
-* [[Conditions|Patient-and-Caregiver-Interface-Conditions]]
-* [[Programs|Patient-and-Caregiver-Interface-Programs]]
+* [[Messages|User-Messages]]
+* [[Visits|User-Visits]]
+* [[Allergies|User-Allergies]]
+* [[Conditions|User-Conditions]]
+* [[Programs|User-Programs]]
 </details>
 
 **DEVELOPER GUIDE**
@@ -69,6 +69,6 @@
 <details>
 <summary>Installation</summary>
 
-* [[Installation Guide|Dev-Installation-Guide]]
-* [[Release Notes|Release-Notes]]
+* [[Installation Guide|Developer-Installation-Guide]]
+* [[Release Notes|Developer-Release-Notes]]
 </details>
