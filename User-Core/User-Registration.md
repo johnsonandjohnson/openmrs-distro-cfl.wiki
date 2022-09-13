@@ -71,7 +71,7 @@ The "Patient Location" section allows registering the patient into the chosen lo
 
 [[/uploads/reg9.png]]
 
-The program identifiers can be required during the registration process. More information on how to add sections is available in the [[“Administration” chapter|Registration-Administration]]. Below descriptions of exemplary program identifiers.
+The program identifiers can be required during the registration process. More information on how to add sections is available in the [[“Administration” |Admin-Registration]] chapter. Below descriptions of exemplary program identifiers.
 
 The program identifier named "Aadhar Number" is validated to a 12-digit number. This field is not mandatory during the registration process.
 
@@ -109,7 +109,7 @@ The “Confirm” button completes the registration process and sends the user t
 
 For the newly created patient, the ID is generated and patient status is set to “No consent” by default.
 
-Consent validation can be turned off for the implementation, see the [[administration section|Registration-Administration]] for further information.
+Consent validation can be turned off for the implementation, see the [[“Administration” |Admin-Registration]] chapter for further information.
 
 ## Caregiver registration
 
@@ -171,4 +171,4 @@ The “Confirm” button completes the registration process and sends the user t
 
 For the newly created caregiver, the ID is generated and caregiver status is set to “No consent” by default.
 
-Consent validation can be turned off for the implementation, see the [[administration section|Registration-Administration]] for further information.
+Consent validation can be turned off for the implementation, see the [[“Administration” |Admin-Registration]] chapter for further information.
