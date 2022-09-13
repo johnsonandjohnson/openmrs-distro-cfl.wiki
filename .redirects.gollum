@@ -9,3 +9,4 @@ Visits/Visits-Module.md: Visits/../User-Modules/User-Visits.md
 Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Allergies.md: Patient-and-Caregiver-Interface/../User-Modules/User-Allergies.md
 Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Conditions.md: Patient-and-Caregiver-Interface/../User-Modules/User-Conditions.md
 Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Programs.md: Patient-and-Caregiver-Interface/../User-Modules/User-Programs.md
+Dev/Dev-Installation-guide.md: Dev/../Developer-Installation/Developer-Installation-Guide.md
