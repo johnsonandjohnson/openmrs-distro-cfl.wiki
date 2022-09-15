@@ -38,6 +38,8 @@
 
 The call flows module is used to configure callflows for your application on the OpenMRS implementation.
 
+This module can be found [here](https://github.com/johnsonandjohnson/openmrs-module-callflows).
+
 ## Prerequisites 
 
 This section indicates the prerequisite skills required for configuring callflows. 
