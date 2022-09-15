@@ -44,7 +44,7 @@ The status can be changed to ‘Consent’ in three ways:
 * Via the patient dialing in to the provided number (inbound call)
 * Via the application user manually changing the status in the header
 
-Consent validation can be turned off per implementation by the admin. See the [[“Consent validation”|Admin-Dashboards#consent-validation]] documentation for further information.
+Consent validation can be turned off per implementation by the admin. See the "[[Consent validation|Admin-Dashboards#consent-validation]]" documentation for further information.
 
 The patient header is displayed on every page.
 
@@ -59,19 +59,19 @@ Information displayed on the widgets reflects the provided data.
 
 [[/uploads/int2.3.png]]
 
-* The "Diagnoses" widget is populated from the intake and follow up visit notes. See the [[visit notes|User-Visits#visit-notes]] documentation for further information.
-* The "Program" widget shows to what programs the patient is enrolled. See the [[programs module|User-Programs]] documentation for further information.
-* The "Conditions" widget reflects conditions and symptoms from the patient. Only active conditions are shown on the widget. See the [[conditions module|User-Conditions]] documentation for further information.
-* The "Allergies" widget shows the allergies from the patient. See the [[allergies module|User-Allergies]] documentation for further information.
+* The "Diagnoses" widget is populated from the intake and follow up visit notes. See the "[[Visit notes|User-Visits#visit-notes]]" documentation for further information.
+* The "Program" widget shows to what programs the patient is enrolled. See the "[[Programs module|User-Programs]]" documentation for further information.
+* The "Conditions" widget reflects conditions and symptoms from the patient. Only active conditions are shown on the widget. See the "[[Conditions module|User-Conditions]]" documentation for further information.
+* The "Allergies" widget shows the allergies from the patient. See the "[[Allergies module|User-Allergies]]" documentation for further information.
 * The "Patient flags" widget draws attention to issues that can be alarming. Exemplary flags:
     * No consent - this flag is raised if consent is not given
     * Low adherence flag - this flag is raised when patient's reported adherence is below a defined threshold for a defined period
     * Wrong pin - is raised in a case when patient provides the wrong pin 3 times during one phone call
     * More information about flags is available in the  [patient flags](https://wiki.openmrs.org/display/docs/Patient+Flags+Module) documentation.
-* "Latest observation" widget is populated from follow up visit notes and reflects the last observation. See the [[visit notes|User-Visits#visit-notes]] documentation for further information.
-* The "Visits" widget shows 1 past visit and 2 upcoming visits. This number of displayed visits is customizable. See the [[“Visits widget”|Admin-Dashboards#visits-widget]] documentation for further information.
+* "Latest observation" widget is populated from follow up visit notes and reflects the last observation. See the "[[Visit notes|User-Visits#visit-notes]]" documentation for further information.
+* The "Visits" widget shows 1 past visit and 2 upcoming visits. This number of displayed visits is customizable. See the "[[Visits widget|Admin-Dashboards#visits-widget]]" documentation for further information.
 
-A few of these modules can be customizable by concepts, for example the "Allergies" or "Programs" modules. See the [[“Concepts”|Admin-Dashboards#concepts]] documentation for further information.
+A few of these modules can be customizable by concepts, for example the "Allergies" or "Programs" modules. See the "[[Concepts|Admin-Dashboards#concepts]]" documentation for further information.
 
 <a name="patient-general-actions"/>
 ### General actions
@@ -86,23 +86,23 @@ This link allows editing patient information. This form is consistent with the r
 
 All of the provided changes are applied after saving the edit profile form. To save this form, the user needs to click on the “Confirm” button in the “Confirm” section.
 
-See the [[“Patient registration”|User-Registration#patient-registration]] documentation for further information.
+See the "[[Patient registration|User-Registration#patient-registration]]" documentation for further information.
 
 #### Messages
 
-This link navigates the user to the "Messages" page. See the [[messages module|User-Messages]] documentation for further information.
+This link navigates the user to the "Messages" page. See the "[[Messages module|User-Messages]]" documentation for further information.
 
 #### Visits
 
-This link sends the user to the "Visit" page. See the [[visits module|User-Visits]] documentation for further information.
+This link sends the user to the "Visit" page. See the "[[Visits module|User-Visits]]" documentation for further information.
 
 #### Conditions
 
-This link navigates the user to the "Conditions" page. See the [[conditions module|User-Conditions]] documentation for further information.
+This link navigates the user to the "Conditions" page. See the "[[Conditions module|User-Conditions]]" documentation for further information.
 
 #### Allergies
 
-This link navigates the user to the "Allergies" page. See the [[allergies module|User-Allergies]] documentation for further information.
+This link navigates the user to the "Allergies" page. See the "[[Allergies module|User-Allergies]]" documentation for further information.
 
 #### Delete patient
 
@@ -146,7 +146,7 @@ The status can be changed to ‘Consent’ in three ways:
 * Via the caregiver dialing in to the provided number (inbound call)
 * Via the application user manually changing the status in the header
 
-Consent validation can be turned off per implementation by the admin. See the [[“Consent validation”|Admin-Dashboards#consent-validation]] documentation for further information.
+Consent validation can be turned off per implementation by the admin. See the "[[Consent validation|Admin-Dashboards#consent-validation]]" documentation for further information.
 
 The caregiver header is displayed on every page.
 
@@ -176,11 +176,11 @@ This link allows editing caregiver information. This form is consistent with the
 
 All of the provided changes are applied after saving the edit profile form. To save this form, the user needs to click on the “Confirm” button in the “Confirm” section.
 
-See the [[“Caregiver registration”|User-Registration#caregiver-registration]] documentation for further information.
+See the "[[Caregiver registration|User-Registration#caregiver-registration]]" documentation for further information.
 
 #### Messages
 
-This link navigates the user to the "Messages" page. See the [[messages module|User-Messages]] documentation for further information.
+This link navigates the user to the "Messages" page. See the "[[Messages module|User-Messages]]" documentation for further information.
 
 #### Delete caregiver
 
