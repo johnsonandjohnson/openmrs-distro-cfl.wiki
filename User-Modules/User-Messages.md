@@ -113,11 +113,11 @@ The caregiver’s Calendar Overview screen displays all the scheduled messages t
 
 There might be more than one tab available:
 * Patient
-** If the patient has a caregiver registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each caregiver separately.
-** There are no additional tabs displayed if the patient has no registered caregiver or the caregiver functionality is disabled.
+    * If the patient has a caregiver registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each caregiver separately.
+    * There are no additional tabs displayed if the patient has no registered caregiver or the caregiver functionality is disabled.
 * Caregiver
-* If the caregiver has multiple patients registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each patient separately.
-* There are no additional tabs displayed if the caregiver has only one patient.
+    * If the caregiver has multiple patients registered in the system, there will be additional tabs in the Calendar Overview page to display the message schedule for each patient separately.
+    * There are no additional tabs displayed if the caregiver has only one patient.
 
 #### 5. Action buttons
 
@@ -221,16 +221,16 @@ For adherence feedback three elements are calculated and presented in the messag
 **Default calculation basis:**
 
 * Adherence level:
- * 90% + of positive answers - HIGH
- * 70%-90% of positive answers - MEDIUM
- * - 70% of positive answers - LOW
+    * 90% + of positive answers - HIGH
+    * 70%-90% of positive answers - MEDIUM
+    * - 70% of positive answers - LOW
 * Adherence trend:
- * Over 5% less of positive answers in comparison to the previous time period – FALLING
- * Between 5% less and 5% more of positive answers in comparison to the previous time period – SAME
- * Over 5% more of positive answers in comparison to the previous time period – RISING
+    * Over 5% less of positive answers in comparison to the previous time period – FALLING
+    * Between 5% less and 5% more of positive answers in comparison to the previous time period – SAME
+    * Over 5% more of positive answers in comparison to the previous time period – RISING
 
 **Benchmark period:**
- * 7 days
+* 7 days
 
 All of the above calculation bases are customizable by the application administrator.
 
