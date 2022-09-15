@@ -20,6 +20,7 @@
 ### 4.0
 
 #### Changes
+
 1. Renamed openmrs-cfl-module to openmrs-module-cflcore module.
 2. Renamed openmrs-module-cfldistribution module to openmrs-module-cfl module.
 3. Removed demo configuration and OpenMRS reference configuration from the Connect for Life distribution.
@@ -31,10 +32,12 @@
     1. Going to http://hostname/ redirects to http://hostname/openmrs.
 
 #### Upgrade notes
+
 1. Before starting Connect for Life v4.0 on v3.0 server, the modules with old names must be removed. If regular installation process is used, then it's enough to delete all files from .OpenMRS/modules directory from inside web app's Docker container.
 2. After the start, there will be a new liqubase changelogs in DB - this is expected, they are backwards compatible.
 
 #### Connect for Life modules
+
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
 |	Callflows module	|	callflows	|	1.1.8	|
@@ -94,6 +97,7 @@
 ### 3.0
 
 #### Connect for Life modules
+
 * callflows: 1.1.5
 * cflcore: 1.8.2
 * cfl: 1.2.7
@@ -107,6 +111,7 @@
 ## Modules
 
 ### Callflows
+
 #### 1.1.10
 _Maintenance release_
 
@@ -129,6 +134,7 @@ _Maintenance release_
 #### 1.1.5 (CFLv3.0)
 
 ### CfL Core
+
 #### 1.9.2
 1. New: Various code quality improvements
 
@@ -158,6 +164,7 @@ _Maintenance release_
 #### 1.8.2 (CFLv3.0)
 
 ### CfL
+
 #### 1.3.3
 1. Fix: NPE when visiting CfL login page after clicking a link on an other web page
 2. New: Added Referer-Policy, Content-Security and String-Transport-Security HTTP headers
@@ -189,6 +196,7 @@ _Maintenance release_
 #### 1.2.7 (CFLv3.0)
 
 ### ETL
+
 #### 1.1.9
 _Maintenance release_
 
@@ -207,6 +215,7 @@ _Maintenance release_
 #### 1.1.4 (CFLv3.0)
 
 ### Messages
+
 #### 1.5.9
 _Maintenance release_
 
@@ -232,6 +241,7 @@ _Maintenance release_
 #### 1.5.3 (CFLv3.0)
 
 ### SMS
+
 #### 1.2.8
 1. Fix: SMS which failed to be sent becasue of provider error are not resend
 
@@ -257,6 +267,7 @@ _Maintenance release_
 #### 1.2.1 (CFLv3.0)
 
 ### Visits
+
 #### 1.3.7
 1. Fix: Visit date changed is not set for new Visit
 
@@ -275,6 +286,7 @@ _Maintenance release_
 #### 1.3.2 (CFLv3.0)
 
 ### CfL OWA
+
 #### 1.7.6
 1. New: New type of field - time picker - has been added to registration form field types
 
