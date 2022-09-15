@@ -98,15 +98,16 @@
 
 #### Connect for Life modules
 
-* callflows: 1.1.5
-* cflcore: 1.8.2
-* cfl: 1.2.7
-* etllite: 1.1.4
-* messages: 1.5.3
-* sms: 1.2.1
-* visits: 1.3.2
-* cflui-owa: 1.5.2
-* cfldistribution: 1.2.7
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	Callflows module	|	callflows	|	1.1.5	|
+|	CFL Config Module	|	cfldistribution	|	1.2.7	|
+|	CFL Core Module	|	cflcore	|	1.8.2	|
+|	CfL OWA	|	cfl-owa	|	1.5.2	|
+|	ETL Lite	|	etllite	|	1.1.4	|
+|	Messages module	|	messages	|	1.5.3	|
+|	SMS module	|	sms	|	1.2.1	|
+|	Visits Module	|	visits	|	1.3.2	|
 
 ## Modules
 
