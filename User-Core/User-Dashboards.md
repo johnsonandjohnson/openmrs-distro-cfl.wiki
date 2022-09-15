@@ -60,9 +60,9 @@ Information displayed on the widgets reflects the provided data.
 [[/uploads/int2.3.png]]
 
 * The "Diagnoses" widget is populated from the intake and follow up visit notes (see [[visit notes|User-Visits#visit-notes]] documentation.
-* The "Program" widget shows to what programs the patient is enrolled (see [[programs module|User-Programs]] documentation.
-* The "Conditions" widget reflects conditions and symptoms from the patient. Only active conditions are shown on the widget (see [[conditions module|User-Conditions]] documentation.
-* The "Allergies" widget shows the allergies from the patient (see [[allergies module|User-Allergies]] documentation.
+* The "Program" widget shows to what programs the patient is enrolled (see [[programs|User-Programs]] module documentation.
+* The "Conditions" widget reflects conditions and symptoms from the patient. Only active conditions are shown on the widget (see [[conditions|User-Conditions]] module documentation.
+* The "Allergies" widget shows the allergies from the patient (see [[allergies|User-Allergies]] module documentation.
 * The "Patient flags" widget draws attention to issues that can be alarming. Exemplary flags:
     * No consent - this flag is raised if consent is not given
     * Low adherence flag - this flag is raised when patient's reported adherence is below a defined threshold for a defined period
