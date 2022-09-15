@@ -35,56 +35,61 @@
 2. After the start, there will be a new liqubase changelogs in DB - this is expected, they are backwards compatible.
 
 #### Connect for Life modules
-* callflows: 1.1.8
-* cflcore: 1.9.1
-* cfl: 1.3.1
-* etllite: 1.1.7
-* messages: 1.5.7
-* sms: 1.2.5
-* visits: 1.3.5
-* cfl-owa: 1.7.2
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	Callflows module	|	callflows	|	1.1.8	|
+|	CFL Config Module	|	cfl	|	1.3.1	|
+|	CFL Core Module	|	cflcore	|	1.9.1	|
+|	CfL OWA	|	cfl-owa	|	1.7.2	|
+|	ETL Lite	|	etllite	|	1.1.7	|
+|	Messages module	|	messages	|	1.5.7	|
+|	SMS module	|	sms	|	1.2.5	|
+|	Visits Module	|	visits	|	1.3.5	|
 
 #### OpenMRS modules
-* openmrs-core: **2.3.6-SNAPSHOT (Custom Connect for Life fork!)**
-* addresshierarchy: 2.11.0
-* adminui: 1.3.0
-* allergyui: 1.3.0
-* appframework: 2.15.0**-SNAPSHOT**
-* appoitmentscheduling: 1.12.0
-* appoitmentschedulingui: 1.9.0
-* appui: 1.13.0
-* attachments: 2.4.0
-* calculation: 1.2
-* coreapps: 1.29.0
-* dataexchange: 1.3.4
-* emrapi: 1.29.0**-SNAPSHOT**
-* event: 2.9.0**-SNAPSHOT**
-* fhir: 1.20.0
-* formentryapp: 1.4.2
-* htmlformentry: 4.0.0
-* htmlformentryui: 2.0.0**-SNAPSHOT**
-* htmlwidgets: 1.10.0
-* idgen: 4.5.0
-* legacyui: 1.6.0
-* locationbasedaccess: 0.3.0**-SNAPSHOT**
-* metadatadeploy: 1.11.0
-* metadatamapping: 1.3.4
-* metadatasharing: 1.6.0
-* openconceptlab: 2.0.0**-SNAPSHOT**
-* owa: 1.10.0
-* patientflags: **3.0.3-SNAPSHOT (Custom Connect for Life fork!)**
-* providermanagement: 2.10.0
-* registrationapp: 1.20.0**-SNAPSHOT**
-* registrationcore: 1.9.0
-* reporting: **1.21.0-SNAPSHOT (Custom Connect for Life fork!)**
-* reportingcompatibility: 2.0.6
-* reportingrest: 1.11.0
-* reportingui: 1.6.0
-* serialization.xstream: 0.2.14
-* uicommons: 2.14.0**-SNAPSHOT**
-* uiframework: 3.19.0
-* uilibrary: 2.0.6
-* webservices.rest: **2.29.1-SNAPSHOT (Custom Connect for Life fork!)**
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
+|	Admin UI Module	|	adminui	|	1.3.0	|
+|	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
+|	App Framework Module	|	appframework	|	2.15.0-SNAPSHOT	|
+|	App UI Module	|	appui	|	1.13.0-SNAPSHOT	|
+|	Appointment Scheduling Module	|	appoitmentscheduling	|	1.12.0	|
+|	Appointment Scheduling UI Module	|	appoitmentschedulingui	|	1.9.0	|
+|	Attachments	|	attachments	|	2.4.0	|
+|	Calculation	|	calculation	|	1.2	|
+|	Core Apps Module	|	coreapps	|	1.29.0	|
+|	Data Exchange Module	|	dataexchange	|	1.3.4	|
+|	EMR API Module	|	emrapi	|	1.29.0-SNAPSHOT	|
+|	Event Module	|	event	|	2.9.0-SNAPSHOT	|
+|	FHIR Module	|	fhir	|	1.20.0	|
+|	Form Entry App Module	|	formentryapp	|	1.4.2	|
+|	HTML Form Entry	|	htmlformentry	|	4.0.0	|
+|	HTML Form Entry UI Framework Integration Module	|	htmlformentryui	|	2.0.0-SNAPSHOT	|
+|	HTML Widgets	|	htmlwidgets	|	1.10.0	|
+|	ID Generation	|	idgen	|	4.5.0	|
+|	Legacy UI Module	|	legacyui	|	1.6.0	|
+|	Location Based Access Control	|	locationbasedaccess	|	0.3.0-SNAPSHOT	|
+|	Metadata Deploy	|	metadatadeploy	|	1.11.0	|
+|	Metadata Mapping	|	metadatamapping	|	1.3.4	|
+|	Metadata Sharing	|	metadatasharing	|	1.6.0	|
+|	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
+|	Open Web Apps Module	|	owa	|	1.10.0	|
+|	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
+|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Provider Management Module	|	providermanagement	|	2.10.0	|
+|	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
+|	Registration Core Module	|	registrationcore	|	1.9.0	|
+|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
+|	Reporting REST	|	reportingrest	|	1.11.0	|
+|	Reporting UI Module	|	reportingui	|	1.6.0	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
+|	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
+|	UI Library Module	|	uilibrary	|	2.0.6	|
 
 ### 3.0
 
