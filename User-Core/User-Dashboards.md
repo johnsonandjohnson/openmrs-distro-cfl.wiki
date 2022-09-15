@@ -67,7 +67,7 @@ Information displayed on the widgets reflects the provided data.
     * No consent - this flag is raised if consent is not given
     * Low adherence flag - this flag is raised when patient's reported adherence is below a defined threshold for a defined period
     * Wrong pin - is raised in a case when patient provides the wrong pin 3 times during one phone call
-    * More information about flags is available in the  [patient flags](https://wiki.openmrs.org/display/docs/Patient+Flags+Module) documentation.
+    * See the "[patient flags](https://wiki.openmrs.org/display/docs/Patient+Flags+Module)" documentation for further information.
 * "Latest observation" widget is populated from follow up visit notes and reflects the last observation. See the "[[Visit notes|User-Visits#visit-notes]]" documentation for further information.
 * The "Visits" widget shows 1 past visit and 2 upcoming visits. This number of displayed visits is customizable. See the "[[Visits widget|Admin-Dashboards#visits-widget]]" documentation for further information.
 
