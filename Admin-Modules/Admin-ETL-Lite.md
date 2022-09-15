@@ -31,6 +31,8 @@
 
 The ETL Lite Module is used to extract data from relational databases, transform it using Velocity templates, and then load it into an OpenMRS system using the application provided  Spring services.
 
+This module can be found [here](https://github.com/johnsonandjohnson/openmrs-module-etllite).
+
 ## Prerequisites
 
 The following prerequisite skills are required to work with the ETL-Lite module.
