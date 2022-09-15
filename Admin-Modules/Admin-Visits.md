@@ -21,6 +21,8 @@
 
 The visits module is used to keep track of all scheduled, occurred and missed visits of each patient.
 
+This module can be found [here](https://github.com/johnsonandjohnson/openmrs-module-visits).
+
 ## Visit types
 
 ### Add visit type
