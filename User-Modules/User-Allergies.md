@@ -1,5 +1,10 @@
 # Allergies Module
 
+## Table of contents
+
+* [Introduction](#introduction)
+* [Guide](#guide)
+
 ## Introduction
 
 The "Allergies" module helps to point out allergens and possible reactions for them for the patient. In many cases, known allergies can be crucial while choosing treatment or providing medical recommendations.
