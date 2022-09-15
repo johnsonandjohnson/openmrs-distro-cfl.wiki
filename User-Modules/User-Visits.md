@@ -69,7 +69,7 @@ The "Planned date" includes the date picker allowing to choose the date for the 
 
 The "Visit time" specifies the time of the day for a scheduled visit. The user can choose one of the available visit times from the dropdown list.
 
-The list of available visit times is customizable. For more information check the “Editing visit times” chapter in the [[“Administration” section|Visits-Administration]].
+The list of available visit times is customizable. See the "[[Visit times|Admin-Visits#visit-times]]" documentation for further information.
 
 This field is optional.
 
@@ -81,7 +81,7 @@ Default available visit times:
 
 The "Visit location" specifies the place for the scheduled visits. The user can choose one of the available visit locations from the dropdown.
 
-The locations list is customizable and includes locations with a visit tag. For more information check the “Editing visit location” chapter in the [[“Administration” section|Visits-Administration]].
+The locations list is customizable and includes locations with a visit tag. See the "[[Visit locations|Admin-Visits#visit-locations]]" documentation for further information.
 
 This field is optional.
 
@@ -92,12 +92,11 @@ Exemplary locations:
 #### Visit types
 
 A visit can have one of three visit types: follow-up, sputum collection, medicine refill.
-
-More information about visit types presented below can be found in the [Visit notes section](#visit-notes).
+See the "[Visit notes](#visit-notes)" section for further information about the visit types presented below.
 
 [[/uploads/vis2.7.png]]
 
-Visit types can be added, edited and removed. For more information check the “Managing visit types” chapter in the [[“Administration” section|Visits-Administration]].
+Visit types can be added, edited and removed. See the "[[Visit types|Admin-Visits#visit-types]]" documentation for further information.
 
 ### Editing a scheduled visit
 
@@ -123,7 +122,7 @@ The status is changed automatically to:
 * OCCURRED: when a visit note is being entered (see the [Visit notes section](#visit-notes) for details)
 * MISSED: when a scheduled visit has not been marked as OCCURRED one day after the scheduled date of the visit. The number of days that must pass before the status changes automatically can be customized by the application administrator. Default is 1 day.
 
-Additional statuses can be added, changed and deleted by the application administrator (see “Visits statuses” chapter in [[“Administration” section|Visits-Administration]]).
+Additional statuses can be added, changed and deleted by the application administrator. See the "[[Visit statuses|Admin-Visits#visit-statuses]]" documentation for further information.
 
 ### Deleting a scheduled visit
 
@@ -145,13 +144,13 @@ The "Visit note" can be added after clicking the "stethoscope" icon in a row of 
 
 The "Follow-up" visit note is divided into three sections: "Diagnosis", "Capture vitals" and "Additional information". Above these mentioned sections, the actual date of visit can be set by choosing it from the date picker.
 
-The actual visit date is validated to today and the future dates. This validation can be turned off by the admin per implementation (see “Actual date validation” chapter in the [[“Administration” section|Visits-Administration]] for further information).
+The actual visit date is validated to today and the future dates. This validation can be turned off by the admin per implementation. See the "[[Actual date validation|Admin-Visits#actual-date-validation]]" documentation for further information.
 
 [[/uploads/vis3.2.png]]
 
 To add a diagnosis, you need to type first characters of the diagnosis name into the Diagnoses input field.
 
-The dropdown with matching diseases will display, but non-coded disease can be provided as well. This possibility can be turned off per implementation (see “Enabling non-coded diagnoses” chapter in the [[“Administration” section|Visits-Administration]]).
+The dropdown with matching diseases will display, but non-coded disease can be provided as well. This possibility can be turned off per implementation. See the "[[Enabling non-coded diagnoses|Admin-Visits#enabling-non-coded-diagnoses]]" documentation for further information.
 
 [[/uploads/vis3.3.png]]
 
@@ -195,9 +194,9 @@ In the "Next steps" section, a list of checkboxes to be marked depending on the 
 
 The "Medicine Refill Visit Note" includes the "Actual visit date" field and the "Medication" section with fields "Medication provided to the Patient" and "Amount of medication provided".
 
-The "Actual visit date" is validated to today and the future dates. This validation can be turned off by the admin per implementation (see “Actual date validation” chapter in the [[“Administration” section|Visits-Administration]] for further information).
+The "Actual visit date" is validated to today and the future dates. This validation can be turned off by the admin per implementation. See the "[[Actual date validation|Admin-Visits#actual-date-validation]]" documentation for further information.
 
-The "Medication provided to the patient" is a dropdown list where you can choose the medication prescribed to the patient. The list of the medication is customizable (see ”Medication list” chapter in the [[“Administration” section|Visits-Administration]]).
+The "Medication provided to the patient" is a dropdown list where you can choose the medication prescribed to the patient. The list of the medication is customizable. See the "[[Medication list|Admin-Visits#medication-list]]" documentation for further information.
 
 In the "Amount of medication provided", you can type the amount of medicine prescribed.
 
@@ -207,7 +206,7 @@ In the "Amount of medication provided", you can type the amount of medicine pres
 
 The "Sputum collection visit note" includes the "Actual visit date" field and the "Sputum collection date" field. The "Actual Visit Date" field is a date picker that should hold the date when the visit took place. The "Sputum Collection Date" field is a date picker where the collection date is supposed to be set.
 
-The "Actual visit date" is validated to today and the future dates. This validation can be turned off by the admin per implementation (see “Actual date validation” chapter in the [[“Administration” section|Visits-Administration]] for further information).
+The "Actual visit date" is validated to today and the future dates. This validation can be turned off by the admin per implementation. See the "[[Actual date validation|Admin-Visits#actual-date-validation]]" documentation for further information.
 
 Sputum collection date picker is not validated – past dates can be chosen as well.
 
