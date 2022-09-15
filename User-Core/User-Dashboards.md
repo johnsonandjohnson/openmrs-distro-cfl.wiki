@@ -60,9 +60,9 @@ Information displayed on the widgets reflects the provided data.
 [[/uploads/int2.3.png]]
 
 * The "Diagnoses" widget is populated from the intake and follow up visit notes (see [[visit notes|User-Visits#visit-notes]] documentation.
-* The "Program" widget shows to what programs the patient is enrolled (see [[programs|User-Programs]] module documentation.
-* The "Conditions" widget reflects conditions and symptoms from the patient. Only active conditions are shown on the widget (see [[conditions|User-Conditions]] module documentation.
-* The "Allergies" widget shows the allergies from the patient (see [[allergies|User-Allergies]] module documentation.
+* The "Program" widget shows to what programs the patient is enrolled. See the [[programs|User-Programs]] module documentation for further information.
+* The "Conditions" widget reflects conditions and symptoms from the patient. Only active conditions are shown on the widget. See the [[conditions|User-Conditions]] module documentation for further information.
+* The "Allergies" widget shows the allergies from the patient. See the [[allergies|User-Allergies]] module documentation for further information.
 * The "Patient flags" widget draws attention to issues that can be alarming. Exemplary flags:
     * No consent - this flag is raised if consent is not given
     * Low adherence flag - this flag is raised when patient's reported adherence is below a defined threshold for a defined period
@@ -71,7 +71,7 @@ Information displayed on the widgets reflects the provided data.
 * "Latest observation" widget is populated from follow up visit notes and reflects the last observation (see the [[visit notes|User-Visits#visit-notes]] documentation
 * The "Visits" widget shows 1 past visit and 2 upcoming visits. This number of displayed visits is customizable (see [[“Visits widget”|Admin-Dashboards#visits-widget]] chapter in the “Administration” section
 
-A few of these modules can be customizable by concepts, for example the "Allergies" or "Programs" modules. For more information see [[“Concepts”|Admin-Dashboards#concepts]] chapter in the Administration section.
+A few of these modules can be customizable by concepts, for example the "Allergies" or "Programs" modules. See the [[“Concepts”|Admin-Dashboards#concepts]] chapter in the Administration section for further information.
 
 <a name="patient-general-actions"/>
 ### General actions
@@ -86,11 +86,11 @@ This link allows editing patient information. This form is consistent with the r
 
 All of the provided changes are applied after saving the edit profile form. To save this form, the user needs to click on the “Confirm” button in the “Confirm” section.
 
-See [[“Patient registration”|User-Registration#patient-registration]] chapter in the registration section for further information.
+See the [[“Patient registration”|User-Registration#patient-registration]] chapter in the registration section for further information.
 
 #### Messages
 
-This link navigates the user to the "Messages" page. See [[messages|User-Messages]] module documentation for further information.
+This link navigates the user to the "Messages" page. See the [[messages|User-Messages]] module documentation for further information.
 
 #### Visits
 
@@ -180,7 +180,7 @@ See [[“Caregiver registration”|User-Registration#caregiver-registration]] ch
 
 #### Messages
 
-This link navigates the user to the "Messages" page. See [[messages|User-Messages]] module documentation for further information.
+This link navigates the user to the "Messages" page. See the [[messages|User-Messages]] module documentation for further information.
 
 #### Delete caregiver
 
