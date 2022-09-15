@@ -92,7 +92,7 @@ Exemplary locations:
 #### Visit types
 
 A visit can have one of three visit types: follow-up, sputum collection, medicine refill.
-See the "[Visit notes](#visit-notes)" section for further information about the visit types presented below.
+See the "[Visit notes](#visit-notes)" documentation for further information about the visit types presented below.
 
 [[/uploads/vis2.7.png]]
 
@@ -119,7 +119,7 @@ The visit status can be changed manually into any other status.
 [[/uploads/vis2.9.png]]
 
 The status is changed automatically to:
-* OCCURRED: when a visit note is being entered (see the [Visit notes section](#visit-notes) for details)
+* OCCURRED: when a visit note is being entered. See the "[Visit notes](#visit-notes)" documentation for further information.
 * MISSED: when a scheduled visit has not been marked as OCCURRED one day after the scheduled date of the visit. The number of days that must pass before the status changes automatically can be customized by the application administrator. Default is 1 day.
 
 Additional statuses can be added, changed and deleted by the application administrator. See the "[[Visit statuses|Admin-Visits#visit-statuses]]" documentation for further information.
