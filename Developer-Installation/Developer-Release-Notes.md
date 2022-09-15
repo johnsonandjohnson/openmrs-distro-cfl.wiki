@@ -42,7 +42,7 @@
 * messages: 1.5.7
 * sms: 1.2.5
 * visits: 1.3.5
-* cfl-owa: 
+* cfl-owa: 1.7.2
 
 #### OpenMRS modules
 * openmrs-core: **2.3.6-SNAPSHOT (Custom Connect for Life fork!)**
@@ -90,13 +90,14 @@
 
 #### Connect for Life modules
 * callflows: 1.1.5
-* cfl: 1.8.2
-* cfldistribution: 1.2.7
+* cflcore: 1.8.2
+* cfl: 1.2.7
 * etllite: 1.1.4
 * messages: 1.5.3
 * sms: 1.2.1
 * visits: 1.3.2
 * cflui-owa: 1.5.2
+* cfldistribution: 1.2.7
 
 ## Modules
 
