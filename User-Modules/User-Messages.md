@@ -223,7 +223,7 @@ For adherence feedback three elements are calculated and presented in the messag
 * Adherence level:
     * 90% + of positive answers - HIGH
     * 70%-90% of positive answers - MEDIUM
-    * - 70% of positive answers - LOW
+    * \- 70% of positive answers - LOW
 * Adherence trend:
     * Over 5% less of positive answers in comparison to the previous time period – FALLING
     * Between 5% less and 5% more of positive answers in comparison to the previous time period – SAME
