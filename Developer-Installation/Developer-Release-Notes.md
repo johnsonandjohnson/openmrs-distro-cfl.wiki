@@ -41,8 +41,8 @@
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
 |	Callflows module	|	callflows	|	1.1.8	|
-|	CFL Config Module	|	cfl	|	1.3.1	|
-|	CFL Core Module	|	cflcore	|	1.9.1	|
+|	CfL Config Module	|	cfl	|	1.3.1	|
+|	CfL Core Module	|	cflcore	|	1.9.1	|
 |	CfL OWA	|	cfl-owa	|	1.7.2	|
 |	ETL Lite	|	etllite	|	1.1.7	|
 |	Messages module	|	messages	|	1.5.7	|
@@ -101,8 +101,8 @@
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
 |	Callflows module	|	callflows	|	1.1.5	|
-|	CFL Config Module	|	cfldistribution	|	1.2.7	|
-|	CFL Core Module	|	cflcore	|	1.8.2	|
+|	CfL Config Module	|	cfldistribution	|	1.2.7	|
+|	CfL Core Module	|	cflcore	|	1.8.2	|
 |	CfL OWA	|	cfl-owa	|	1.5.2	|
 |	ETL Lite	|	etllite	|	1.1.4	|
 |	Messages module	|	messages	|	1.5.3	|
@@ -120,8 +120,8 @@ _Maintenance release_
 1. Fix: Callflows fails to schedule a call when a maximum concurrent calls limit is reached
 3. New: Various code quality improvements
 
-#### 1.1.8 (CFLv4.0)
-1. **Breaking**: Adapted Callflows UI to work **only with CFL UI 1.7.2 or later**
+#### 1.1.8 (CfL v4.0)
+1. **Breaking**: Adapted Callflows UI to work **only with CfL UI 1.7.2 or later**
 
 #### 1.1.7
 1. Fix: Callflow renderer UI doesn't allow to add renderer
@@ -132,7 +132,7 @@ _Maintenance release_
 2. New: Authentication can be enabled via Callflow provider configuration
 3. New: Callflow provider's request body becomes directly editeable
 
-#### 1.1.5 (CFLv3.0)
+#### 1.1.5 (CfL v3.0)
 
 ### CfL Config
 
@@ -145,8 +145,8 @@ _Maintenance release_
 2. Fix: Encounters have Visit assigned automatically, instead just leaving them without Visit
 2. New: Added default apps for Charts module
 
-#### 1.3.1 (CFLv4.0)
-1. **Breaking**: Renamed this module to openmrs-module-cfl, works **only with CFL UI 1.7.2 or later**
+#### 1.3.1 (CfL v4.0)
+1. **Breaking**: Renamed this module to openmrs-module-cfl, works **only with CfL UI 1.7.2 or later**
 1. Fix: Auto-generated patient identifer too long
 2. Fix: Doctor privilege level missing privileges
 3. Fix: Locations created via Manage locations page miss Visit and Login Location tags
@@ -164,15 +164,15 @@ _Maintenance release_
 1. New: Added Super Admin role
 2. New: Various code quality improvements
 
-#### 1.2.7 (CFLv3.0)
+#### 1.2.7 (CfL v3.0)
 
 ### CfL Core
 
 #### 1.9.2
 1. New: Various code quality improvements
 
-#### 1.9.1 (CFLv4.0)
-1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.2 or later**
+#### 1.9.1 (CfL v4.0)
+1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CfL UI 1.7.2 or later**
 2. Fix: Setting patient identifiers to empty text fails
 3. Fix: Empty cells at the end of address hierrarchy file break upload
 4. Fix: A duplicated Dosing Visit gets created sometimes
@@ -194,7 +194,7 @@ _Maintenance release_
 3. New: System logo can be hidden on login page via GP configuration
 4. New: Added build-in REST API documentation page
 
-#### 1.8.2 (CFLv3.0)
+#### 1.8.2 (CfL v3.0)
 
 ### CfL OWA
 
@@ -211,7 +211,7 @@ _Maintenance release_
 #### 1.7.3
 1. New: Data visualisation moved to seperate module
 
-#### 1.7.2 (CFLv4.0)
+#### 1.7.2 (CfL v4.0)
 1. **Breaking**: Renamed OWA from cfl-ui to cfl
     1. All URLs which point to Cfl UI pages needs to be updated to reflect this change
 
@@ -228,7 +228,7 @@ _Maintenance release_
 3. New: Provider account can be created from manage user account page
 4. New: Location management supports cluster and country code attributes
 
-#### 1.5.2 (CFLv3.0)
+#### 1.5.2 (CfL v3.0)
 
 ### ETL
 
@@ -238,8 +238,8 @@ _Maintenance release_
 #### 1.1.8
 1. New: Various code quality improvements
 
-#### 1.1.7 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
+#### 1.1.7 (CfL v4.0)
+1. **Breaking**: Adapted UI to **CfL UI 1.7.2 or later**
 
 #### 1.1.6
 1. New: Various code quality improvements
@@ -247,7 +247,7 @@ _Maintenance release_
 #### 1.1.5
 1. New: Various code quality improvements
 
-#### 1.1.4 (CFLv3.0)
+#### 1.1.4 (CfL v3.0)
 
 ### Messages
 
@@ -258,8 +258,8 @@ _Maintenance release_
 1. Fix: For some cases messages are delivered after best contact time
 2. Fix: Invalid Best contact time of a patient, breaks messages service for all other patients
 
-#### 1.5.7 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
+#### 1.5.7 (CfL v4.0)
+1. **Breaking**: Adapted UI to **CfL UI 1.7.2 or later**
 
 #### 1.5.6
 1. New: Country property will use default value if there is no value for specific country
@@ -273,7 +273,7 @@ _Maintenance release_
 2. Fix: Manage messages page doesn't work when no health Tips are in the system
 3. New: Various code quality improvements
 
-#### 1.5.3 (CFLv3.0)
+#### 1.5.3 (CfL v3.0)
 
 ### SMS
 
@@ -287,8 +287,8 @@ _Maintenance release_
 #### 1.2.6
 _Maintenance release_
 
-#### 1.2.5 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
+#### 1.2.5 (CfL v4.0)
+1. **Breaking**: Adapted UI to **CfL UI 1.7.2 or later**
 
 #### 1.2.4
 _Maintenance release_
@@ -299,7 +299,7 @@ _Maintenance release_
 #### 1.2.2
 1. New: Various code quality improvements
 
-#### 1.2.1 (CFLv3.0)
+#### 1.2.1 (CfL v3.0)
 
 ### Visits
 
@@ -309,8 +309,8 @@ _Maintenance release_
 #### 1.3.6
 _Maintenance release_
 
-#### 1.3.5 (CFLv4.0)
-1. **Breaking**: Adapted UI to **CFL UI 1.7.2 or later**
+#### 1.3.5 (CfL v4.0)
+1. **Breaking**: Adapted UI to **CfL UI 1.7.2 or later**
 
 #### 1.3.4
 1. New: Various code quality improvements
@@ -318,4 +318,4 @@ _Maintenance release_
 #### 1.3.3
 1. New: Various code quality improvements
 
-#### 1.3.2 (CFLv3.0)
+#### 1.3.2 (CfL v3.0)
