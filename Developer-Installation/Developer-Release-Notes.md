@@ -2,20 +2,20 @@
 
 ## Table of contents
 
-* [Distribution](#distribution)
+* [Distributions](#distributions)
     * [4.0](#4-0)
     * [3.0](#3-0)
 * [Modules](#modules)
     * [Callflows](#callflows) 
+    * [CfL Config](#cfl-config)
     * [CfL Core](#cfl-core) 
-    * [CfL](#cfl)
+    * [CfL OWA](#cfl-owa)
     * [ETL](#etl)
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
-    * [CfL OWA](#cfl-owa)
 
-## Distribution
+## Distributions
 
 ### 4.0
 
@@ -134,37 +134,7 @@ _Maintenance release_
 
 #### 1.1.5 (CFLv3.0)
 
-### CfL Core
-
-#### 1.9.2
-1. New: Various code quality improvements
-
-#### 1.9.1 (CFLv4.0)
-1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.2 or later**
-2. Fix: Setting patient identifiers to empty text fails
-3. Fix: Empty cells at the end of address hierrarchy file break upload
-4. Fix: A duplicated Dosing Visit gets created sometimes
-5. Fix: Adhoc message incorrectly sends message at a patient's best contact time, instead at the specified time
-6. New: Various code quality improvements
-7. New: Improved Address Hierarchy validation messages
-
-#### 1.9.0
-1. New: Default CfL country-based properties have now default values applied during first start
-2. New: Remove login page customization (moved to cfl module)
-
-#### 1.8.4
-1. Fix: Wrong redirection after deleting a caregiver
-2. New: Various code quality improvements
-
-#### 1.8.3
-1. Fix: AdHoc message limits maximum recipients size
-2. Fix: Manage address data upload performance
-3. New: System logo can be hidden on login page via GP configuration
-4. New: Added build-in REST API documentation page
-
-#### 1.8.2 (CFLv3.0)
-
-### CfL
+### CfL Config
 
 #### 1.3.3
 1. Fix: NPE when visiting CfL login page after clicking a link on an other web page
@@ -195,6 +165,36 @@ _Maintenance release_
 2. New: Various code quality improvements
 
 #### 1.2.7 (CFLv3.0)
+
+### CfL Core
+
+#### 1.9.2
+1. New: Various code quality improvements
+
+#### 1.9.1 (CFLv4.0)
+1. **Breaking**: Renamed this module to openmrs-module-cflcore, works **only with CFL UI 1.7.2 or later**
+2. Fix: Setting patient identifiers to empty text fails
+3. Fix: Empty cells at the end of address hierrarchy file break upload
+4. Fix: A duplicated Dosing Visit gets created sometimes
+5. Fix: Adhoc message incorrectly sends message at a patient's best contact time, instead at the specified time
+6. New: Various code quality improvements
+7. New: Improved Address Hierarchy validation messages
+
+#### 1.9.0
+1. New: Default CfL country-based properties have now default values applied during first start
+2. New: Remove login page customization (moved to cfl module)
+
+#### 1.8.4
+1. Fix: Wrong redirection after deleting a caregiver
+2. New: Various code quality improvements
+
+#### 1.8.3
+1. Fix: AdHoc message limits maximum recipients size
+2. Fix: Manage address data upload performance
+3. New: System logo can be hidden on login page via GP configuration
+4. New: Added build-in REST API documentation page
+
+#### 1.8.2 (CFLv3.0)
 
 ### ETL
 
