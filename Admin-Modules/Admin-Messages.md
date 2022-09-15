@@ -21,6 +21,7 @@
 ## Introduction
 
 The messages module is used to send messages (calls, sms, WhatsApp) to the patient.
+It can be downloaded [here](#https://github.com/johnsonandjohnson/openmrs-module-messages).
 
 ## Scheduled messages
 
