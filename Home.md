@@ -13,7 +13,7 @@ New features and additions are continuously being developed and added, as requir
 | ---------------  | -------------------------------------------------------------------------------------------------  |
 | Official website | [www.connect-for-life.org](https://www.connect-for-life.org)                                       |
 | Source code      | [GitHub](https://github.com/johnsonandjohnson/openmrs-distro-cfl)                                  |
-| Demo Site        | [Public AWS Demo](https://demo.jnj.connect-for-life.org/openmrs)<br/>Credentials: admin / Admin123 |
+| Demo Site        | [Public Demo](https://demo.jnj.connect-for-life.org/openmrs)<br/>Credentials: admin / Admin123     |
 
 # **Get started**
 Connect for Life™ is available as a standard fully functional distribution composed of existing and newly developed modules. 
