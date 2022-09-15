@@ -33,6 +33,8 @@ It enables to track all SMS messages sent including but not limited to their:
 * Modified By
 * OpenMRS ID
 
+This module can be found [here](https://github.com/johnsonandjohnson/openmrs-module-sms).
+
 ## Description
 
 The SMS API module provides implementers with an event-driven SMS framework. Implementers can test this module on its own to send SMS messages via the user interface. This module can also be combined with other modules to create event-based SMS messaging campaigns. This module connects with external SMS providers, like Nexmo. Providers are configured in the [SMS Settings](#sms-settings).
