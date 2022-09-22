@@ -187,9 +187,9 @@ Links to data visualization and data visualization configuration should be on th
 	[[/uploads/Configure_Metadata_Apps.png]]
 
 4. Inside "Extentions" add two links:
-	* First for manage data visualization configuration
+* First for manage data visualization configuration
 
-	'{
+	{
         "id": "cflUi.dataVisualizationConfiguration",
         "extensionPointId": "org.openmrs.module.adminui.adminLinks",
         "type": "link",
@@ -198,11 +198,11 @@ Links to data visualization and data visualization configuration should be on th
         "extensionParams": {
             "group": "cflUi.adminGroup"
         }
-    }'
+    }
 
-	* Second for manage data visualization page
+* Second for manage data visualization page
 
-	'{
+	{
         "id": "cflUi.dataVisualization",
         "extensionPointId": "org.openmrs.module.adminui.adminLinks",
         "type": "link",
@@ -211,7 +211,7 @@ Links to data visualization and data visualization configuration should be on th
         "extensionParams": {
             "group": "cflUi.adminGroup"
         }
-    }'
+    }
 
 [[/uploads/Edit_App_Definition_for_Data_Visualization.png]]
 
