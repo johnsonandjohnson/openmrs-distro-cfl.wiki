@@ -190,7 +190,7 @@ Responsible for presenting a health tip from the category chosen for the person.
 	#set($healthTip= $conceptDAO.getConcept($healthTipId))
 	#set($localeClass= $conceptDAO.getClass().forName("java.util.Locale"))
 	#set($healthTipText= $healthTip.getDescription().getDescription())$healthTipText
-	#set($dummy= $messagesService.registerResponse($personId, $personId,        $message_group_id, 'SCHEDULED_SERVICE_GROUP', $healthTipId, '', 165270, '', $DateUtil.now()))
+	#set($dummy= $messagesService.registerResponse($personId, $personId, $message_group_id, 'SCHEDULED_SERVICE_GROUP', $healthTipId, '', 165270, '', $DateUtil.now()))
 	
 * **messages.notificationTemplate.visit-reminder**
 
