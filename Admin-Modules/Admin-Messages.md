@@ -210,8 +210,8 @@ Responsible for the message used for reminding about scheduled Visits. This prop
 	#set($visitTypeIdInteger= $integerClazz.parseInt($visitTypeId))
 	#set($visitPurpose= $openmrsContext.getVisitService().getVisitType($visitTypeIdInteger).getName())
 	#set($textToRead1= "")
-	#if($patient.getId().equals($actor.getId())
-		)#set($textToRead1= "Hello $patient.getPersonName().toString(), You have a")
+	#if($patient.getId().equals($actor.getId()))
+		#set($textToRead1= "Hello $patient.getPersonName().toString(), You have a")
 	#else
 		#set($textToRead1= "Hello $actor.getPersonName().toString(), Your patient has a")
 	#end
