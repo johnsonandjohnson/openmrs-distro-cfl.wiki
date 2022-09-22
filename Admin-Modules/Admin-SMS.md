@@ -68,7 +68,7 @@ First, from the "SMS" panel, click the “Send” button.
 
 Following these steps should result in text messages being sent to the specified recipients. You can check the status of each message delivery in the SMS Logs.
 
-**Note:** The message body field can be limited JSON file containing templated. Sending SMS with special signs depends on provider’s settings. More information available in [SMS Settings](#sms-settings).
+**Note:** The message body field can be either a text message or a JSON containing a message template. Format of a message JSON template depends on the API of the SMS provider. Sending SMS with special characters might not work, it depends on the provider. More information available in [SMS Settings](#sms-settings).
 
 ## SMS Settings
 
