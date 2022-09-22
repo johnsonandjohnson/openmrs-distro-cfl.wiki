@@ -186,6 +186,8 @@ To be added
 
 ### Callflows
 
+Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://github.com/johnsonandjohnson/openmrs-module-callflows)
+
 #### 1.1.10
 _Maintenance release_
 
@@ -208,6 +210,8 @@ _Maintenance release_
 #### 1.1.5 (CfL v3.0)
 
 ### CfL Config
+
+Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
 
 #### 1.3.3
 1. Fix: NPE when visiting CfL login page after clicking a link on an other web page
@@ -241,6 +245,8 @@ _Maintenance release_
 
 ### CfL Core
 
+Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://github.com/johnsonandjohnson/openmrs-module-cfl-core)
+
 #### 1.9.2
 1. New: Various code quality improvements
 
@@ -270,6 +276,8 @@ _Maintenance release_
 #### 1.8.2 (CfL v3.0)
 
 ### CfL OWA
+
+Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/johnsonandjohnson/openmrs-owa-cfl)
 
 #### 1.7.6
 1. New: New type of field - time picker - has been added to registration form field types
@@ -305,6 +313,8 @@ _Maintenance release_
 
 ### ETL
 
+Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://github.com/johnsonandjohnson/openmrs-module-etllite)
+
 #### 1.1.9
 _Maintenance release_
 
@@ -323,6 +333,8 @@ _Maintenance release_
 #### 1.1.4 (CfL v3.0)
 
 ### Messages
+
+Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://github.com/johnsonandjohnson/openmrs-module-messages)
 
 #### 1.5.9
 _Maintenance release_
@@ -350,6 +362,8 @@ _Maintenance release_
 
 ### SMS
 
+Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.com/johnsonandjohnson/openmrs-module-sms)
+
 #### 1.2.8
 1. Fix: SMS which failed to be sent becasue of provider error are not resend
 
@@ -376,6 +390,8 @@ _Maintenance release_
 
 ### Visits
 
+Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://github.com/johnsonandjohnson/openmrs-module-visits)
+
 #### 1.3.7
 1. Fix: Visit date changed is not set for new Visit
 
@@ -394,5 +410,7 @@ _Maintenance release_
 #### 1.3.2 (CfL v3.0)
 
 ### Reports
+
+Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
 
 *Versions to be added*
