@@ -335,8 +335,8 @@ VALUES
 	34,
 	Uuid(),
 	1,
-	Now()
-	,'START_OF_MESSAGES');
+	Now(),
+	'START_OF_MESSAGES');
 ```
 
 Service query parameters that are always available to the service query:
