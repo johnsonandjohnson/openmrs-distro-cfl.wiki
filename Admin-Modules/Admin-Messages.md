@@ -267,7 +267,7 @@ Exemplary query:
 
 ```sql
 INSERT INTO openmrs.messages_template
-		(uuid,
+	(uuid,
 	service_query,
 	service_query_type,
 	date_created,
@@ -287,10 +287,10 @@ After creating the template, some fields have to be specified and assigned withi
 ```sql
 SELECT
         NAME,
-		mandatory,
-		default_value,
-		template_id,
-		template_field_type
+	mandatory,
+	default_value,
+	template_id,
+	template_field_type
 FROM openmrs.messages_template_field;
 ```
 
@@ -320,23 +320,23 @@ An example query to create message template fields:
 
 ```sql
 INSERT INTO openmrs.messages_template_field
-		(NAME,
-		mandatory,
-		default_value,
-		template_id,
-		uuid,
-		creator,
-		date_created,
-		template_field_type)
+	(NAME,
+	mandatory,
+	default_value,
+	template_id,
+	uuid,
+	creator,
+	date_created,
+	template_field_type)
 VALUES
         ('Start of messages',
-		false,
-		'2020-01-30',
-		34,
-		Uuid(),
-		1,
-		Now()
-		,'START_OF_MESSAGES');
+	false,
+	'2020-01-30',
+	34,
+	Uuid(),
+	1,
+	Now()
+	,'START_OF_MESSAGES');
 ```
 
 Service query parameters that are always available to the service query:
@@ -358,12 +358,12 @@ Example:
 ```sql
 SELECT
         execution_date,
-		message_id,
-		channel_id,
-		status_id,
-		visittypeid,
-		locationid,
-		datestarted
+	message_id,
+	channel_id,
+	status_id,
+	visittypeid,
+	locationid,
+	datestarted
 ```
 	
 ###### b. DATE_LIST
@@ -410,20 +410,20 @@ Now it’s time to get other needed parameters by joining tables together to mak
 ```sql
 SELECT
         Timestamp(selected_date,:bestContactTime) AS execution_date,
-		message_id,
-		Service_type AS channel_id,
-		visittypeid,
-		locationid,
-		visit_dates AS datestarted(...)
+	message_id,
+	Service_type AS channel_id,
+	visittypeid,
+	locationid,
+	visit_dates AS datestarted(...)
 JOIN 
-		(
-			SELECT
-					date_started AS visit_dates,
-					visit_type_id AS visittypeid,
-					location_id AS locationid
-			FROM visit
-			WHERE patient_id = :patientId
-		) dates_of_visit
+	(
+		SELECT
+			date_started AS visit_dates,
+			visit_type_id AS visittypeid,
+			location_id AS locationid
+		FROM visit
+		WHERE patient_id = :patientId
+	) dates_of_visit
 ```
 
 **Note:** The alias you set in service query will be the key for parameter map sent to the call flow module.
@@ -434,13 +434,9 @@ Right now you need to make sure that all returns you have are in range of startD
 
 ```sql
 WHERE execution_date <= :endDateTime
-AND 
-execution_date > = :startDateTime
-AND 
-execution_date >
-get_prediction_start_date_for_visit(:patientId,:actorId)
-AND 
-channel_id != 'Deactivate service'
+AND execution_date > = :startDateTime
+AND execution_date > get_prediction_start_date_for_visit(:patientId,:actorId)
+AND channel_id != 'Deactivate service'
 ```
 	
 Where ‘get_prediction_start_date_for_visit’ can looks like:
@@ -450,10 +446,10 @@ DELIMITER $$
 CREATE FUNCTION `get_prediction_start_date_for_visit`(patient_idlong,actor_id long)
 returns datetime
 BEGINDECLARE mssg_date DATETIME;SET mssg_date = 
-	(
-		SELECT execution_date
-		FROM
-		    (
+(
+	SELECT execution_date
+	FROM
+	    (
                 SELECT
                     mssg.msg_send_time AS execution_date,
                     1 AS message_id,
@@ -471,7 +467,7 @@ BEGINDECLARE mssg_date DATETIME;SET mssg_date =
                 AND mpt.actor_id = actor_id
                 ORDER BY 1 DESC
             ) a limit 1
-    );
+);
 RETURNIF(mssg_date > Now(), mssg_date, Now());
 END
 $$
@@ -485,12 +481,12 @@ Last thing to implement is to get all already scheduled messages to print on the
 UNION 
 SELECT 
         mssg.msg_send_time AS execution_date,
-		1 AS message_id,
-		mss.channel_type AS channel_id,
-		mss.status AS status_id,
-		NULL AS visittypeid,
-		NULL AS locationid,
-		NULL AS datestarted
+	1 AS message_id,
+	mss.channel_type AS channel_id,
+	mss.status AS status_id,
+	NULL AS visittypeid,
+	NULL AS locationid,
+	NULL AS datestarted
 FROM messages_scheduled_servicemss
 JOIN messages_patient_templatempt
     ON mpt.messages_patient_template_id = mss.patient_template_id
