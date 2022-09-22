@@ -89,13 +89,9 @@ The ETL Settings Administrator role is required in order to create and setup dat
 
 In OpenMRS, only the users with admin privileges have both roles and can access ETL functionalities.
 
-To add those privileges to a new/existing user, when adding/editing an account in System Administration > Manage Accounts, you need to mark  “Has Super User Privileges” checkbox in “Capabilities” section of “USER ACCOUNT DETAILS”.
-
-[[/uploads/etl4.2.png]]
-
 ## Interface
 
-To access the ETL module th user should be logged as an admin and click “ETL Lite” button on system administration page.
+To access the ETL module the user should be logged as an admin and click “ETL Lite” button on system administration page.
 
 [[/uploads/etl5.1.png]]
 
