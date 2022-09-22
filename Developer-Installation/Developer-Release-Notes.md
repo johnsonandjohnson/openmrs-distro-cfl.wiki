@@ -3,6 +3,7 @@
 ## Table of contents
 
 * [Distributions](#distributions)
+    * [5.0](#5-0)
     * [4.0](#4-0)
     * [3.0](#3-0)
 * [Modules](#modules)
@@ -14,8 +15,80 @@
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
+    * [Reports](#reports)
 
 ## Distributions
+
+### 5.0
+
+#### Changes
+
+To be added
+
+#### Upgrade notes
+
+To be added
+
+#### Connect for Life modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	Callflows module	|	callflows	|		|
+|	CfL Config Module	|	cfl	|		|
+|	CfL Core Module	|	cflcore	|		|
+|	CfL OWA	|	cfl-owa	|		|
+|	ETL Lite	|	etllite	|		|
+|	Messages module	|	messages	|		|
+|	SMS module	|	sms	|		|
+|	Visits Module	|	visits	|		|
+|	Reports Module	|	reports	|		|
+
+#### OpenMRS modules
+
+*To be checked*
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
+|	Admin UI Module	|	adminui	|	1.3.0	|
+|	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
+|	App Framework Module	|	appframework	|	2.15.0-SNAPSHOT	|
+|	App UI Module	|	appui	|	1.13.0-SNAPSHOT	|
+|	Appointment Scheduling Module	|	appoitmentscheduling	|	1.12.0	|
+|	Appointment Scheduling UI Module	|	appoitmentschedulingui	|	1.9.0	|
+|	Attachments	|	attachments	|	2.4.0	|
+|	Calculation	|	calculation	|	1.2	|
+|	Core Apps Module	|	coreapps	|	1.29.0	|
+|	Data Exchange Module	|	dataexchange	|	1.3.4	|
+|	EMR API Module	|	emrapi	|	1.29.0-SNAPSHOT	|
+|	Event Module	|	event	|	2.9.0-SNAPSHOT	|
+|	FHIR Module	|	fhir	|	1.20.0	|
+|	Form Entry App Module	|	formentryapp	|	1.4.2	|
+|	HTML Form Entry	|	htmlformentry	|	4.0.0	|
+|	HTML Form Entry UI Framework Integration Module	|	htmlformentryui	|	2.0.0-SNAPSHOT	|
+|	HTML Widgets	|	htmlwidgets	|	1.10.0	|
+|	ID Generation	|	idgen	|	4.5.0	|
+|	Legacy UI Module	|	legacyui	|	1.6.0	|
+|	Location Based Access Control	|	locationbasedaccess	|	0.3.0-SNAPSHOT	|
+|	Metadata Deploy	|	metadatadeploy	|	1.11.0	|
+|	Metadata Mapping	|	metadatamapping	|	1.3.4	|
+|	Metadata Sharing	|	metadatasharing	|	1.6.0	|
+|	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
+|	Open Web Apps Module	|	owa	|	1.10.0	|
+|	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
+|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Provider Management Module	|	providermanagement	|	2.10.0	|
+|	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
+|	Registration Core Module	|	registrationcore	|	1.9.0	|
+|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
+|	Reporting REST	|	reportingrest	|	1.11.0	|
+|	Reporting UI Module	|	reportingui	|	1.6.0	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
+|	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
+|	UI Library Module	|	uilibrary	|	2.0.6	|
 
 ### 4.0
 
@@ -319,3 +392,7 @@ _Maintenance release_
 1. New: Various code quality improvements
 
 #### 1.3.2 (CfL v3.0)
+
+### Reports
+
+*Versions to be added*
