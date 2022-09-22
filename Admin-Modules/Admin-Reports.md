@@ -187,31 +187,36 @@ Links to data visualization and data visualization configuration should be on th
 	[[/uploads/Configure_Metadata_Apps.png]]
 
 4. Inside "Extentions" add two links:
+
 * First for manage data visualization configuration
 
-	{
-        "id": "cflUi.dataVisualizationConfiguration",
-        "extensionPointId": "org.openmrs.module.adminui.adminLinks",
-        "type": "link",
-        "label": "Manage Data Visualization Configuration",
-        "url": "owa/cfl-ui/index.html#/data-visualization-configuration",
-        "extensionParams": {
-            "group": "cflUi.adminGroup"
-        }
+```sql
+{
+    "id": "cflUi.dataVisualizationConfiguration",
+    "extensionPointId": "org.openmrs.module.adminui.adminLinks",
+    "type": "link",
+    "label": "Manage Data Visualization Configuration",
+    "url": "owa/cfl-ui/index.html#/data-visualization-configuration",
+    "extensionParams": {
+        "group": "cflUi.adminGroup"
     }
+}
+```
 
 * Second for manage data visualization page
 
-	{
-        "id": "cflUi.dataVisualization",
-        "extensionPointId": "org.openmrs.module.adminui.adminLinks",
-        "type": "link",
-        "label": "Manage Data Visualization",
-        "url": "owa/cfl-ui/index.html#/data-visualization",
-        "extensionParams": {
-            "group": "cflUi.adminGroup"
-        }
+```sql
+{
+    "id": "cflUi.dataVisualization",
+    "extensionPointId": "org.openmrs.module.adminui.adminLinks",
+    "type": "link",
+    "label": "Manage Data Visualization",
+    "url": "owa/cfl-ui/index.html#/data-visualization",
+    "extensionParams": {
+        "group": "cflUi.adminGroup"
     }
+}
+```
 
 [[/uploads/Edit_App_Definition_for_Data_Visualization.png]]
 
