@@ -271,7 +271,7 @@ INSERT INTO openmrs.messages_template
 		service_query_type,
 		date_created,
 		NAME)
-VALUES      (Uuid(),
+VALUES  (Uuid(),
 		'SELECT 0;',
 		'SQL',
 		Now(),
@@ -325,7 +325,7 @@ INSERT INTO openmrs.messages_template_field
 		creator,
 		date_created,
 		template_field_type)
-VALUES     ('Start of messages',
+VALUES  ('Start of messages',
 		false,
 		'2020-01-30',
 		34,
@@ -360,7 +360,7 @@ SELECT execution_date,
 		locationid,
 		datestarted
 ```
-			
+	
 ###### b. DATE_LIST
 
 * **What is it?**
@@ -375,7 +375,7 @@ First of all, we have to filter all of the dates from DATE_LIST by dateStartTime
 SELECT *
 FROM   dates_list
 WHERE  selected_date<=Date(:endDateTime)
-		ANDselected_date>=Date(:startDateTime)
+		AND selected_date>=Date(:startDateTime)
 ```	
 
 Then we have to filter by Day of week or Month. Example:
@@ -411,13 +411,13 @@ SELECT Timestamp(selected_date,:bestContactTime) AS execution_date,
 		visit_dates AS datestarted(...)
 JOIN 
 		(
-				SELECT date_started AS visit_dates,
-						visit_type_id AS visittypeid,
-						location_id AS locationid
-				FROM visit
-				WHERE patient_id = :patientId)dates_of_visit
+			SELECT date_started AS visit_dates,
+					visit_type_id AS visittypeid,
+					location_id AS locationid
+			FROM visit
+			WHERE patient_id = :patientId) dates_of_visit
 ```
-					
+
 **Note:** The alias you set in service query will be the key for parameter map sent to the call flow module.
 
 ##### 5. Final limiting of prediction
@@ -443,23 +443,25 @@ CREATE FUNCTION `get_prediction_start_date_for_visit`(patient_idlong,actor_id lo
 returns datetime
 BEGINDECLARE mssg_date DATETIME;SET mssg_date = 
 	(
-			SELECT execution_date
-			FROM (
-		SELECT mssg.msg_send_time AS execution_date,
-		1                  AS message_id,
-		mss.channel_type AS channel_id,
-		mss.status AS status_id
-FROM messages_scheduled_servicemss
-JOIN messages_patient_templatempt
-ON mpt.messages_patient_template_id = mss.patient_template_id
-JOIN messages_templatemt
-ON mt.messages_template_id = mpt.template_id
-JOIN messages_scheduled_service_groupmssg
-ON mssg.messages_scheduled_service_group_id = mss.group_id
-WHERE mt.NAME = 'Visit reminder'
-	AND mpt.patient_id = patient_id
-	AND mpt.actor_id = actor_id
-	ORDER BY 1 DESC) a limit 1);
+		SELECT execution_date
+		FROM (
+                SELECT mssg.msg_send_time AS execution_date,
+                    1 AS message_id,
+                    mss.channel_type AS channel_id,
+                    mss.status AS status_id
+                FROM messages_scheduled_servicemss
+                JOIN messages_patient_templatempt
+                    ON mpt.messages_patient_template_id = mss.patient_template_id
+                JOIN messages_templatemt
+                    ON mt.messages_template_id = mpt.template_id
+                JOIN messages_scheduled_service_groupmssg
+                    ON mssg.messages_scheduled_service_group_id = mss.group_id
+                WHERE mt.NAME = 'Visit reminder'
+                AND mpt.patient_id = patient_id
+                AND mpt.actor_id = actor_id
+                ORDER BY 1 DESC
+            ) a limit 1
+    );
 RETURNIF(mssg_date > Now(), mssg_date, Now());
 END
 $$
@@ -471,8 +473,8 @@ Last thing to implement is to get all already scheduled messages to print on the
 
 ```sql
 UNION 
-SELECT   mssg.msg_send_time AS execution_date,
-		1                  AS message_id,
+SELECT  mssg.msg_send_time AS execution_date,
+		1 AS message_id,
 		mss.channel_type AS channel_id,
 		mss.status AS status_id,
 		NULL AS visittypeid,
