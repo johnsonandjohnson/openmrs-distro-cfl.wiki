@@ -248,10 +248,11 @@ The process of define SQL can be represented as follows:
 Managed services are defined within the table messages_template. Current entries can be looked up as examples. The script below is used to see only those values that are probably going to be set/changed:
 
 ```sql
-SELECT service_query,
+SELECT
+        service_query,
 		service_query_type,
 		NAME
-FROM   openmrs.messages_template;
+FROM openmrs.messages_template;
 ```
 The columns to set with their descriptions:
 
@@ -271,7 +272,8 @@ INSERT INTO openmrs.messages_template
 		service_query_type,
 		date_created,
 		NAME)
-VALUES  (Uuid(),
+VALUES
+        (Uuid(),
 		'SELECT 0;',
 		'SQL',
 		Now(),
@@ -283,12 +285,13 @@ VALUES  (Uuid(),
 After creating the template, some fields have to be specified and assigned within the template. These need to be created as rows in the openmrs_messages_template_field table. The script below will be used to see only those values that are most likely are going to be set/changed:
 
 ```sql
-SELECT NAME,
+SELECT
+        NAME,
 		mandatory,
 		default_value,
 		template_id,
 		template_field_type
-FROM   openmrs.messages_template_field;
+FROM openmrs.messages_template_field;
 ```
 
 The columns to set with their descriptions:
@@ -325,7 +328,8 @@ INSERT INTO openmrs.messages_template_field
 		creator,
 		date_created,
 		template_field_type)
-VALUES  ('Start of messages',
+VALUES
+        ('Start of messages',
 		false,
 		'2020-01-30',
 		34,
@@ -352,7 +356,8 @@ The top level select has to return at least 4 parameters: EXECUTION_DATE, MESSAG
 Example:
 
 ```sql
-SELECT execution_date,
+SELECT
+        execution_date,
 		message_id,
 		channel_id,
 		status_id,
@@ -373,9 +378,9 @@ First of all, we have to filter all of the dates from DATE_LIST by dateStartTime
 
 ```sql
 SELECT *
-FROM   dates_list
-WHERE  selected_date<=Date(:endDateTime)
-		AND selected_date>=Date(:startDateTime)
+FROM dates_list
+WHERE selected_date<=Date(:endDateTime)
+AND selected_date>=Date(:startDateTime)
 ```	
 
 Then we have to filter by Day of week or Month. Example:
@@ -403,19 +408,22 @@ SELECT Timestamp(selected_date,:bestContactTime) AS EXECUTION_DATE
 Now it’s time to get other needed parameters by joining tables together to make operations you need and add parameters in the first subselect. Example:
 
 ```sql
-SELECT Timestamp(selected_date,:bestContactTime) AS execution_date,
-		message_id,:
+SELECT
+        Timestamp(selected_date,:bestContactTime) AS execution_date,
+		message_id,
 		Service_type AS channel_id,
 		visittypeid,
 		locationid,
 		visit_dates AS datestarted(...)
 JOIN 
 		(
-			SELECT date_started AS visit_dates,
+			SELECT
+					date_started AS visit_dates,
 					visit_type_id AS visittypeid,
 					location_id AS locationid
 			FROM visit
-			WHERE patient_id = :patientId) dates_of_visit
+			WHERE patient_id = :patientId
+		) dates_of_visit
 ```
 
 **Note:** The alias you set in service query will be the key for parameter map sent to the call flow module.
@@ -444,8 +452,10 @@ returns datetime
 BEGINDECLARE mssg_date DATETIME;SET mssg_date = 
 	(
 		SELECT execution_date
-		FROM (
-                SELECT mssg.msg_send_time AS execution_date,
+		FROM
+		    (
+                SELECT
+                    mssg.msg_send_time AS execution_date,
                     1 AS message_id,
                     mss.channel_type AS channel_id,
                     mss.status AS status_id
@@ -473,25 +483,26 @@ Last thing to implement is to get all already scheduled messages to print on the
 
 ```sql
 UNION 
-SELECT  mssg.msg_send_time AS execution_date,
+SELECT 
+        mssg.msg_send_time AS execution_date,
 		1 AS message_id,
 		mss.channel_type AS channel_id,
 		mss.status AS status_id,
 		NULL AS visittypeid,
 		NULL AS locationid,
 		NULL AS datestarted
-FROM     messages_scheduled_servicemss
-JOIN     messages_patient_templatempt
-ON       mpt.messages_patient_template_id = mss.patient_template_id
-JOIN     messages_templatemt
-ON       mt.messages_template_id = mpt.template_id
-JOIN     messages_scheduled_service_groupmssg
-ON       mssg.messages_scheduled_service_group_id = mss.group_id
-WHERE    mt.NAME = 'Visit reminder'
-AND      mpt.patient_id = :patientId
-AND      mpt.actor_id = :actorId
-AND      mssg.msg_send_time>= :startDateTime
-AND      mssg.msg_send_time<= :endDateTime
+FROM messages_scheduled_servicemss
+JOIN messages_patient_templatempt
+    ON mpt.messages_patient_template_id = mss.patient_template_id
+JOIN messages_templatemt
+    ON mt.messages_template_id = mpt.template_id
+JOIN messages_scheduled_service_groupmssg
+    ON mssg.messages_scheduled_service_group_id = mss.group_id
+WHERE mt.NAME = 'Visit reminder'
+AND mpt.patient_id = :patientId
+AND mpt.actor_id = :actorId
+AND mssg.msg_send_time>= :startDateTime
+AND mssg.msg_send_time<= :endDateTime
 ORDER BY 1 DESC;
 ```
 
