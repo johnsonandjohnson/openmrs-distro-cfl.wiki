@@ -250,8 +250,8 @@ Managed services are defined within the table messages_template. Current entries
 ```sql
 SELECT
         service_query,
-		service_query_type,
-		NAME
+	service_query_type,
+	NAME
 FROM openmrs.messages_template;
 ```
 The columns to set with their descriptions:
@@ -268,16 +268,16 @@ Exemplary query:
 ```sql
 INSERT INTO openmrs.messages_template
 		(uuid,
-		service_query,
-		service_query_type,
-		date_created,
-		NAME)
+	service_query,
+	service_query_type,
+	date_created,
+	NAME)
 VALUES
         (Uuid(),
-		'SELECT 0;',
-		'SQL',
-		Now(),
-		'Visit reminder');
+	'SELECT 0;',
+	'SQL',
+	Now(),
+	'Visit reminder');
 ```
 
 ##### 2. Prepare customizable fields for the service
