@@ -12,3 +12,4 @@ Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Programs.md: Pat
 Dev/Dev-Installation-guide.md: Dev/../Developer-Installation/Developer-Installation-Guide.md
 Release-Notes.md: Developer-Installation/Developer-Release-Notes.md
 Admin-Core/Admin-Dashboards.md: Admin-Modules/Admin-Dashboards.md
+Admin-Core/Admin-Registration.md: Admin-Modules/Admin-Registration.md
