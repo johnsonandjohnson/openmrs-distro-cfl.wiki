@@ -11,3 +11,4 @@ Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Conditions.md: P
 Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Programs.md: Patient-and-Caregiver-Interface/../User-Modules/User-Programs.md
 Dev/Dev-Installation-guide.md: Dev/../Developer-Installation/Developer-Installation-Guide.md
 Release-Notes.md: Developer-Installation/Developer-Release-Notes.md
+Admin-Core/Admin-Dashboards.md: Admin-Modules/Admin-Dashboards.md
