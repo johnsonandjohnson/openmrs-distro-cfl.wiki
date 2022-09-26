@@ -14,3 +14,4 @@ Release-Notes.md: Developer-Installation/Developer-Release-Notes.md
 Admin-Core/Admin-Dashboards.md: Admin-Modules/Admin-Dashboards.md
 Admin-Core/Admin-Registration.md: Admin-Modules/Admin-Registration.md
 Admin-Core/Admin-Search.md: Admin-Modules/Admin-Search.md
+User-Core/User-Dashboards.md: User-Modules/User-Dashboards.md
