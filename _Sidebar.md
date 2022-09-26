@@ -17,25 +17,20 @@
 </details>
 
 <details>
-<summary>Core</summary>
-
-* [[Registration|Admin-Registration]]
-* [[Search|Admin-Search]]
-* [[Dashboards|Admin-Dashboards]]
-</details>
-
-<details>
 <summary>Modules</summary>
 
-* [[Messages|Admin-Messages]]
-* [[Visits|Admin-Visits]]
 * [[Allergies|Admin-Allergies]]
-* [[Conditions|Admin-Conditions]]
-* [[Programs|Admin-Programs]]
-* [[Reports|Admin-Reports]]
 * [[Call Flows|Admin-Call-Flows]]
-* [[SMS|Admin-SMS]]
+* [[Conditions|Admin-Conditions]]
+* [[Dashboards|Admin-Dashboards]]
 * [[ETL Lite|Admin-ETL-Lite]]
+* [[Messages|Admin-Messages]]
+* [[Programs|Admin-Programs]]
+* [[Registration|Admin-Registration]]
+* [[Reports|Admin-Reports]]
+* [[Search|Admin-Search]]
+* [[SMS|Admin-SMS]]
+* [[Visits|Admin-Visits]]
 </details>
 
 <details>
@@ -47,21 +42,16 @@
 **USER GUIDE**
 
 <details>
-<summary>Core</summary>
-
-* [[Registration|User-Registration]]
-* [[Search|User-Search]]
-* [[Dashboards|User-Dashboards]]
-</details>
-
-<details>
 <summary>Modules</summary>
 
-* [[Messages|User-Messages]]
-* [[Visits|User-Visits]]
 * [[Allergies|User-Allergies]]
 * [[Conditions|User-Conditions]]
+* [[Dashboards|User-Dashboards]]
+* [[Messages|User-Messages]]
 * [[Programs|User-Programs]]
+* [[Registration|User-Registration]]
+* [[Search|User-Search]]
+* [[Visits|User-Visits]]
 </details>
 
 **DEVELOPER GUIDE**
