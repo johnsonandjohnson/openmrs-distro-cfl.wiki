@@ -16,3 +16,4 @@ Admin-Core/Admin-Registration.md: Admin-Modules/Admin-Registration.md
 Admin-Core/Admin-Search.md: Admin-Modules/Admin-Search.md
 User-Core/User-Dashboards.md: User-Modules/User-Dashboards.md
 User-Core/User-Registration.md: User-Modules/User-Registration.md
+User-Core/User-Search.md: User-Modules/User-Search.md
