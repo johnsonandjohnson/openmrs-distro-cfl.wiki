@@ -33,19 +33,17 @@ To be added
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
-|	Callflows module	|	callflows	|		|
-|	CfL Config Module	|	cfl	|		|
-|	CfL Core Module	|	cflcore	|		|
-|	CfL OWA	|	cfl-owa	|		|
-|	ETL Lite	|	etllite	|		|
-|	Messages module	|	messages	|		|
-|	SMS module	|	sms	|		|
-|	Visits Module	|	visits	|		|
-|	Reports Module	|	reports	|		|
+|	Callflows module	|	callflows	|	1.1.9	|
+|	CfL Config Module	|	cfl	|	1.3.5	|
+|	CfL Core Module	|	cflcore	|	1.9.3	|
+|	CfL OWA	|	cfl-owa	|	1.7.8	|
+|	ETL Lite	|	etllite	|	1.1.8	|
+|	Messages module	|	messages	|	1.5.8	|
+|	SMS module	|	sms	|	1.2.7	|
+|	Visits Module	|	visits	|	1.3.8	|
+|	CfL Charts Module	|	cflcharts	|	1.0.1	|
 
 #### OpenMRS modules
-
-*To be checked*
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
@@ -55,8 +53,6 @@ To be added
 |	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
 |	App Framework Module	|	appframework	|	2.15.0-SNAPSHOT	|
 |	App UI Module	|	appui	|	1.13.0-SNAPSHOT	|
-|	Appointment Scheduling Module	|	appoitmentscheduling	|	1.12.0	|
-|	Appointment Scheduling UI Module	|	appoitmentschedulingui	|	1.9.0	|
 |	Attachments	|	attachments	|	2.4.0	|
 |	Calculation	|	calculation	|	1.2	|
 |	Core Apps Module	|	coreapps	|	1.29.0	|
