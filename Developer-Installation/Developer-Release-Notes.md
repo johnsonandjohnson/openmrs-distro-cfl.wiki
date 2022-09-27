@@ -209,6 +209,12 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
 
+#### 1.3.5
+1. Fix: Content-Security-Policy HTTP header should now allow 'data:' URLs for images and fonts 
+
+#### 1.3.4
+1. Fix: Fixed duplicated LocationAttribute after starting on old CfL database
+
 #### 1.3.3
 1. Fix: NPE when visiting CfL login page after clicking a link on an other web page
 2. New: Added Referer-Policy, Content-Security and String-Transport-Security HTTP headers
@@ -243,6 +249,10 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.c
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://github.com/johnsonandjohnson/openmrs-module-cfl-core)
 
+#### 1.9.3
+1. New: Registration form UI allows to have OpenMRS Identifier (the main identifier of patient) as input field.
+2. New: CfL can now create Message Patient templates automatically after patient's registration. It allows to have messages sent to patients already after registartion, without any other action from user.
+
 #### 1.9.2
 1. New: Various code quality improvements
 
@@ -274,6 +284,13 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://git
 ### CfL OWA
 
 Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/johnsonandjohnson/openmrs-owa-cfl)
+
+#### 1.7.8
+_Maintenance release_
+
+#### 1.7.7
+1. Fix: Now, relationship input on registration form allows to delete the last relationship.
+2. New: Registration form allows to have hidden fields with static values. This allows to set the same name, gender, location or any other person attribute for all patients registered in the system.
 
 #### 1.7.6
 1. New: New type of field - time picker - has been added to registration form field types
