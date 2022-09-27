@@ -15,7 +15,7 @@
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
-    * [Reports](#reports)
+    * [Charts](#charts)
 
 ## Distributions
 
@@ -405,6 +405,9 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://github.com/johnsonandjohnson/openmrs-module-visits)
 
+#### 1.3.8
+1. New: Visit status bulk change feature
+
 #### 1.3.7
 1. Fix: Visit date changed is not set for new Visit
 
@@ -422,8 +425,12 @@ _Maintenance release_
 
 #### 1.3.2 (CfL v3.0)
 
-### Reports
+### Charts
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
 
-*Versions to be added*
+#### 1.0.1
+_Maintenance release_
+
+#### 1.0.0
+1. New: Configurable report charts extracted from Cfl OWA
