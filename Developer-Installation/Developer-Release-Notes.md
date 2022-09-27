@@ -23,11 +23,20 @@
 
 #### Changes
 
-To be added
+1. Added default set of security HTTP headers, which improve general security of the application, intended for HTTPS connections.
+2. Registration form improvements: 
+    1. New field types 'static' and 'time'.
+    2. Possibility to configure Connect for Live to start sending messages immediately after registration.
+    3. Fixed 'date' field type and relationship input.
+    4. Possibility to set 'OpenMRS ID' (or any other main patient identifier) directly from a registration form's field.
+3. REST API to schedule sending adhoc SMSes.
+4. Visits Overview page got an option to change status of multiple visits at once.
+5. Extracted Report Charts UI into seperate module.
+6. Various small fixes and code quality improvements.
 
 #### Upgrade notes
 
-To be added
+1. When your Connect for Life application is served over HTTP protocol, you need to disable 'Secure' attribute for HTTP cookies in _openmrs-distro-cfl/cfl/web/config/tomcat/web.xml_.
 
 #### Connect for Life modules
 
