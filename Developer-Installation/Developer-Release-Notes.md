@@ -29,10 +29,9 @@
     2. Possibility to configure Connect for Live to start sending messages immediately after registration.
     3. Fixed 'date' field type and relationship input.
     4. Possibility to set 'OpenMRS ID' (or any other main patient identifier) directly from a registration form's field.
-3. REST API to schedule sending adhoc SMSes.
-4. Visits Overview page got an option to change status of multiple visits at once.
-5. Extracted Report Charts UI into seperate module.
-6. Various small fixes and code quality improvements.
+3. Visits Overview page got an option to change status of multiple visits at once.
+4. Extracted Report Charts UI into seperate module.
+5. Various small fixes and code quality improvements.
 
 #### Upgrade notes
 
@@ -388,10 +387,10 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.c
 
 #### 1.2.8
 1. Fix: SMS which failed to be sent becasue of provider error are not resend
+2. Add: New API for scheduling Adhoc SMS
 
 #### 1.2.7
 1. Fix: Long messages which are split into smaller don't work with some providers
-2. Add: New API for scheduling Adhoc SMS
 
 #### 1.2.6
 _Maintenance release_
