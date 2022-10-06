@@ -524,6 +524,11 @@ _Example:_
 
 [[/uploads/regForm10.png]]
 
+## Handling location during registration
+
+Usually the registration form includes location field (drop-down list with available locations). The location which user has chosen to work for will be selected by default.
+
+When the location field is not part of the registration form, the location which user has chosen to work for will be saved for a patient.
 
 ## Consent validation
 
