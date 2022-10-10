@@ -10,8 +10,6 @@
         * [Available for Download Section](#available-for-download)   
         * [Run report Section](#run-report)     
 * [Roles and Privileges](#roles-and-privileges)
-    * [Uuid of the report](#uuid-of-the-report)
-    * [Create Global Properties](#create-global-properties)
 
 
 ## Navigation
