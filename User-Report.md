@@ -59,3 +59,14 @@ If the reports has parameters (in this example, the location parameter), they wi
 If the report has multiple output formats defined, the output format will become a dropbox and allow you to choose the format. If only one format is configured, you can not select it and it will be that output by default
 
 [[/uploads/UserReport_Nav6.png]]
+
+## Roles and Privileges
+
+For each report, you need to define which roles can access these reports. This is done by privilege levels that have to be part of your role. This configuration is done in the reportingUI.app definition and is usually done by the admin.
+
+[[/uploads/UserReport_Nav7.png]]
+
+Roles and Privileges can be created in the advanced administration page, where you can group certain privileges levels into one role and create privileges depending on the different reporting needs
+
+[[/uploads/UserReport_Nav8.png]]
+
