@@ -9,7 +9,7 @@
         * [Queued or Running Section](#queuued-or-running)      
         * [Available for Download Section](#available-for-download)   
         * [Run report Section](#run-report)     
-* [Roles and Privileges](#data-visualization)
+* [Roles and Privileges](#roles-and-privileges)
     * [Uuid of the report](#uuid-of-the-report)
     * [Create Global Properties](#create-global-properties)
 
