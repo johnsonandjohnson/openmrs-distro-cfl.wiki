@@ -4,9 +4,8 @@
 
 * [Navigation](#navigation)
     * [Homepage](#homepage)
-    * [Create dataset](#create-dataset)
-    * [Configure reports in UI](#configure-reports-in-ui)
-        * [Introduction apps](#introduction-apps)
+    * [Report Overview Page](#report-overview-page)
+    * [Report Page](#report-page)
 
 * [Roles and Privileges](#data-visualization)
     * [Uuid of the report](#uuid-of-the-report)
