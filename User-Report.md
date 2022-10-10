@@ -54,4 +54,8 @@ In the Available for Download section, you can find the finished reports. Here y
 
 #### Run report
 
+In the report section, you have multiple options depending on how the report administrator configured the report.
+If the reports has parameters (in this example, the location parameter), they will show up as first for you to select.
+If the report has multiple output formats defined, the output format will become a dropbox and allow you to choose the format. If only one format is configured, you can not select it and it will be that output by default
 
+[[/uploads/UserReport_Nav6.png]]
