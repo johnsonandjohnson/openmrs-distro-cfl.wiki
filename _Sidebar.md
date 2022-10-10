@@ -50,6 +50,7 @@
 * [[Messages|User-Messages]]
 * [[Programs|User-Programs]]
 * [[Registration|User-Registration]]
+* [[Reports|User-Report]]
 * [[Search|User-Search]]
 * [[Visits|User-Visits]]
 </details>
