@@ -6,6 +6,7 @@
     * [Homepage](#homepage)
     * [Report Overview Page](#report-overview-page)
     * [Report Page](#report-page)
+        * [Queued or Running Section](#queuued-or-running)      
 
 * [Roles and Privileges](#data-visualization)
     * [Uuid of the report](#uuid-of-the-report)
@@ -38,10 +39,16 @@ In the report page, you find 3 sections:
 
 [[/uploads/UserReport_Nav3.png]]
 
+#### Queuued or Running
+
 In the Queued or Running section, you can find a list of all currently running reports, the start time, which parameters were used in that run and the status. This is mostly interesting for heavy reports so you can see how long they are running. Once the report is finished, the report will move to the available for download section.
 
 [[/uploads/UserReport_Nav4.png]]
 
+#### Available for download
+
 In the Available for Download section, you can find the finished reports. Here you can download the report and get it in the format that was defined on run or preserve the report for later. Preserving you will save the report so other and yourself can download the report at a later stage. If you dont preserve, the report will be lost after a day.
 
 [[/uploads/UserReport_Nav5.png]]
+
+#### Run report
