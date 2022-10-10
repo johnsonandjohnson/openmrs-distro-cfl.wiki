@@ -2,8 +2,8 @@
 
 ## Table of contents
 
-* [Navigation](#configure-reports-via-report-definition)
-    * [Introduction report definitions](#introduction-report-definitions)
+* [Navigation](#navigation)
+    * [Homepage](#homepage)
     * [Create dataset](#create-dataset)
     * [Configure reports in UI](#configure-reports-in-ui)
         * [Introduction apps](#introduction-apps)
