@@ -3,9 +3,9 @@
 ## Table of contents
 
 * [Distributions](#distributions)
-    * [5.0](#50)
-    * [4.0](#40)
-    * [3.0](#30)
+    * [5.0](#5.0)
+    * [4.0](#4.0)
+    * [3.0](#3.0)
 * [Modules](#modules)
     * [Callflows](#callflows) 
     * [CfL Config](#cfl-config)
