@@ -30,7 +30,7 @@
     3. Fixed 'date' field type and relationship input.
     4. Possibility to set 'OpenMRS ID' (or any other main patient identifier) directly from a registration form's field.
 3. Visits Overview page got an option to change status of multiple visits at once.
-4. Extracted Report Charts UI into seperate module.
+4. Extracted Report Charts UI into separate module.
 5. Various small fixes and code quality improvements.
 
 #### Upgrade notes
