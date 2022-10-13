@@ -35,6 +35,12 @@ Example of dockerized architecture:
 
 Docker is a multiplatform tool in which you should be able to execute this installation guide on your operating systems (if you have an issue with some of the docker commands please check docker documentation. For instance there is information about how to use docker on Windows OS [[https://docs.docker.com/docker-for-windows]]).
 
+## Security considerations
+
+The default installation of Connect for Life serves the application over HTTP protocol. 
+It is simple to use, but not secure. It is highly recommended to setup Web Application Firewall before the application host server, 
+and allow only the HTTPS connections from the Internet. 
+
 ## Install Docker and Docker Compose
 
 ### Running Docker on local environment
