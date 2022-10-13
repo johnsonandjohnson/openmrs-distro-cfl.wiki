@@ -3,6 +3,7 @@
 ## Table of contents
 
 * [Introduction](#introduction)
+* [Security considerations](#security-considerations)
 * [Install Docker and Docker Compose](#install-docker-and-docker-compose)
     * [Running Docker on local environment](#running-docker-on-local-environment)
     * [Running Docker on remote cloud](#running-docker-on-remote-cloud)
