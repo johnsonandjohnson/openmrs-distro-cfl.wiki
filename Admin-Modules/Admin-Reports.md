@@ -16,6 +16,7 @@
             * [Dynamic pivot tables and charts](#dynamic-pivot-tables-and-charts)
             * [Table range in pivot table](#table-range-in-pivot-table)
             * [Slicers and timelines](#slicers-and-timelines)
+* [Roles and Privileges](#roles-and-privileges)
 * [Data Visualization](#data-visualization)
     * [Uuid of the report](#uuid-of-the-report)
     * [Create Global Properties](#create-global-properties)
@@ -129,6 +130,16 @@ We use the table range in the pivot table to get the functionalities of the pivo
 Once we have the data we can add slicers and timelines. Slicers and timelines can be added to PivotTables and PivotCharts. They will make it possible for the user to filter and defilter data in a user friendly way. After adding the slicer and timeline, you can do some formatting by selecting the slicer and go to the specific slicer pane.
 
 [[/uploads/Reports_Nav10.png]]
+
+## Roles and Privileges
+
+For each report, the admin needs to define which roles can access these reports in the report definition. This configuration is done in the reportingUI.app definition. Per report and report section header can be assigned to different roles so that granular access can be given.
+
+[[/uploads/UserReport_Nav7.png]]
+
+Roles and Privileges can be created in the advanced administration page, where you can group certain privileges levels into one role and create privileges depending on the different reporting needs.
+
+[[/uploads/UserReport_Nav8.png]]
 
 ## Data visualization
 
