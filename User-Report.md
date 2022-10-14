@@ -22,7 +22,7 @@ As a user you will find all the reports that you have access to here. Access is 
 
 ## Overview Report page
 
-In the Overview Report page you can find your reports. The headers and the order of the reports can be configured by the admin or if you have edit rights to the report application.
+In the Overview Report page you can find your reports. The headers and the order of the reports can be configured by the admin in the reportingUI definition.
 
 [[/uploads/UserReport_Nav2.png]]
 
