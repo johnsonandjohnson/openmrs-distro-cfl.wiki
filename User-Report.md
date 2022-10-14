@@ -16,6 +16,8 @@
 The reporting page can be found using the following path from the home page:
 Home -> Report.
 
+As a user you will find all the reports that you have access to here. Access is determined by the admin and is based on your privilege level.
+
 [[/uploads/UserReport_Nav1.png]]
 
 ## Overview Report page
