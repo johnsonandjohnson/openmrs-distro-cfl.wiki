@@ -9,7 +9,7 @@
         * [Queued or Running Section](#queuued-or-running)      
         * [Available for Download Section](#available-for-download)   
         * [Run report Section](#run-report)     
-* [Roles and Privileges](#roles-and-privileges)
+
 
 
 ## Navigation
@@ -58,12 +58,3 @@ In the "Available for Download" section, you can find the finished reports. Here
 
 [[/uploads/UserReport_Nav5.png]]
 
-## Roles and Privileges
-
-For each report, you need to define which roles can access these reports. This is done by privilege levels that have to be part of your role. This configuration is done in the reportingUI.app definition and is usually done by the admin.
-
-[[/uploads/UserReport_Nav7.png]]
-
-Roles and Privileges can be created in the advanced administration page, where you can group certain privileges levels into one role and create privileges depending on the different reporting needs.
-
-[[/uploads/UserReport_Nav8.png]]
