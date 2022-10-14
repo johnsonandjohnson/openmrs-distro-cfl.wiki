@@ -2,26 +2,23 @@
 
 ## Table of contents
 
-* [Navigation](#navigation)
-    * [Homepage](#homepage)
-    * [Report Overview Page](#report-overview-page)
-    * [Report Page](#report-page)
+* [Homepage](#homepage)
+* [Report Overview Page](#report-overview-page)
+* [Report Page](#report-page)
         * [Queued or Running Section](#queuued-or-running)      
         * [Available for Download Section](#available-for-download)   
         * [Run report Section](#run-report)     
 
 
 
-## Navigation
-
-### Homepage
+## Homepage
 
 The reporting page can be found using the following path from the home page:
 Home -> Report.
 
 [[/uploads/UserReport_Nav1.png]]
 
-### Overview Report page
+## Overview Report page
 
 In the Overview Report page you can find your reports. The headers and the order of the reports can be configured by the admin or if you have edit rights to the report application.
 
@@ -29,7 +26,7 @@ In the Overview Report page you can find your reports. The headers and the order
 
 To go to a report, click on one of the titles. This will bring you to the specific page of the report.
 
-### Report page
+## Report page
 
 In the Report page, you will find 3 sections:
 1. Queued or Running
@@ -38,13 +35,13 @@ In the Report page, you will find 3 sections:
 
 [[/uploads/UserReport_Nav3.png]]
 
-#### Queued or Running
+### Queued or Running
 
 In the Queued or Running section, you can find a list of all currently running reports, the start time, which parameters were used in that run and the status. This is mostly interesting for heavy reports so you can see how long they are running. Once the report is finished, the report will move to the "Available for Download" section.
 
 [[/uploads/UserReport_Nav4.png]]
 
-#### Run the report
+### Run the report
 
 In the "Run the report" section, you have multiple options depending on how the report administrator configured the report.
 If the report has parameters (in the below example, the location parameter), they will show up first for you to select.
@@ -52,7 +49,7 @@ If the report has multiple output formats defined, the output format will become
 
 [[/uploads/UserReport_Nav6.png]]
 
-#### Available for Download
+### Available for Download
 
 In the "Available for Download" section, you can find the finished reports. Here you can "Download" the report and get it in the format that was defined on run or "Preserve" the report for later so others and yourself can download the report at a later stage. If you don't preserve, the report will be lost after a day.
 
