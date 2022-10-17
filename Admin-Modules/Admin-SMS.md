@@ -523,69 +523,20 @@ Application provides feature for scheduling SMSes with a given frequency. To do 
 
 * Create data set definition where we have to define query that will return proper data. How to create a data set and how the query should look like you can see in [above point](#scheduling-smses-based-on-data-fetched-from-sql-data-set). One important thing here is mentioned query contains 'Contact time' in result. The main goal of this feature is sending SMSes on a predefined interval so hard-coded 'Contact time' does not make sense in this context. We can skip 'Contact time' in query or leave it as it is but this value will be ignored because 'Contact time' will be fetched from cron expression from global property configuration (described in next point).
 * Configure **sms.scheduledMessagesDetails** global property with appropriate values. This property must be in the following form:
-
+        
     [
         {
-            "Phone":"48123123123",
-            "SMS Text":"test json msg1",
-            "Parameters": {
-                     
-            },
-            "Contact time":"2021-08-18 10:32",
-            "Config":"nexmoWhatsapp"
+          "name":"Raport number one",
+          "description":"Description of raport number one",
+          "reportUuid":"86792f05-38c4-462e-bab2-4985b8978e93",
+          "cronExpression":"0 */15 * ? * *"
         },
         {
-            "Phone":"48123123124",
-            "SMS Text":"test json msg2",
-            "Parameters": {
-         
-            },
-            "Contact time":"2021-08-18 10:33",
-            "Config":"nexmoWhatsapp"
-        },
-        {
-            "Phone":"48123123125",
-            "SMS Text":"test json msg3",
-            "Parameters": {
-                "param1":"value1",
-                "param2":"value2",
-                "param3":"value3"
-            },
-            "Contact time":"2021-08-18 10:34",
-            "Config":"nexmoWhatsapp"
-        }
-    ]
-
-    [
-        {
-            "Phone":"48123123123",
-            "SMS Text":"test json msg1",
-            "Parameters": {
-                     
-            },
-            "Contact time":"2021-08-18 10:32",
-            "Config":"nexmoWhatsapp"
-        },
-        {
-            "Phone":"48123123124",
-            "SMS Text":"test json msg2",
-            "Parameters": {
-         
-            },
-            "Contact time":"2021-08-18 10:33",
-            "Config":"nexmoWhatsapp"
-        },
-        {
-            "Phone":"48123123125",
-            "SMS Text":"test json msg3",
-            "Parameters": {
-                "param1":"value1",
-                "param2":"value2",
-                "param3":"value3"
-            },
-            "Contact time":"2021-08-18 10:34",
-            "Config":"nexmoWhatsapp"
-        }
+          "name":"Raport number two",
+          "description":"Description of raport number two",
+          "reportUuid":"66cd9ec0-4a20-11ed-b136-0242ac140002",
+          "cronExpression":"0 0 0 * * ?"
+       }
     ]
     
 
