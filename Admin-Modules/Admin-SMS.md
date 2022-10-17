@@ -371,7 +371,7 @@ The purpose of this backend functionality is possibility of scheduling/sending S
 Scheduling SMSes based on data fetched from Excel file
 Excel file structure:
 
-       Excel file must contain 5 columns in following order (order of columns is very important):
+Excel file must contain 5 columns in following order (order of columns is very important):
 
 * **Phone** - recipient's phone number
 * **SMS Text** - SMS content
@@ -383,7 +383,7 @@ Excel file structure:
 Important:
 
 * supported Excel files extensions: .xlsx, .xls
-* all values in Excel file must be in Text format (Excel often automatically converts entered values to different formats, e.g. phone number 111222333 Excel can treat as a number, or time 16:30 Excel can convert to 4:30PM etc.)
+* all values in Excel file must be in **Text** format (Excel often automatically converts entered values to different formats, e.g. phone number 111222333 Excel can treat as a number, or time 16:30 Excel can convert to 4:30PM etc.)
 * if Excel row has more than 5 values, then data from this row will be ignored and SMS will not be sent
 * header row does not have to be the first row in the sheet
 
@@ -400,7 +400,9 @@ HTTP method: POST
 Required request params:
 
 key: file 
+
 value: Excel file with supported extension
+
 [[/uploads/adhoc2.png]]
 
 **For Postman, use JSESSION cookie from Web browser with an authenticated user and be sure to remove the HttpOnly attribute in Postman's cookies view.**
@@ -412,6 +414,7 @@ Optional request params:
 key: sheetName
 
 value: name of existing sheet in Excel file
+
 [[/uploads/adhoc3.png]]
 
 
@@ -419,7 +422,7 @@ value: name of existing sheet in Excel file
 
 JSON file structure:
 
-      JSON file should contain array of JSON objects where each JSON object should contain following fields:
+JSON file should contain array of JSON objects where each JSON object should contain following fields:
 
 * **Phone** - recipient's phone number - String value
 * **SMS Text** - SMS content - String value
@@ -428,7 +431,7 @@ JSON file structure:
 * **Config** - SMS config which we want to use for sending SMSes - String value
 
 Example:
-`[
+[
         {
             "Phone":"48123123123",
             "SMS Text":"test json msg1",
@@ -459,7 +462,6 @@ Example:
             "Config":"nexmoWhatsapp"
         }
 ]
-`
 
 Usage:
 
@@ -472,7 +474,9 @@ HTTP method: POST
 Required request params:
 
 key: file 
+
 value: JSON file
+
 [[/uploads/adhoc4.png]]
 
 ### Scheduling SMSes based on data fetched from SQL Data set
@@ -483,7 +487,7 @@ To create data set definition go to System Administration → Advanced Administr
 
 SQL query structure:
 
-      Query must have following data:
+Query must have following data:
 
 * recipient's phone number as '**Phone**' alias
 * SMS content as '**SMS Text**' alias
@@ -492,7 +496,6 @@ SQL query structure:
 * SMS config which we want to use for sending SMSes as '**Config**' alias
 
 Example:
-`
 SELECT value AS Phone,
 'test message' AS 'SMS Text',
 '{}' AS Parameters,
@@ -500,7 +503,6 @@ SELECT value AS Phone,
 'nexmoWhatsapp' AS Config
 from person_attribute
     where person_attribute_type_id = (select person_attribute_type_id from person_attribute_type where name = 'Telephone Number');
-`
 
 Usage:
 
@@ -509,6 +511,7 @@ To schedule/send SMSes based on data from JSON file we need to call appropriate 
 REST Endpoint: <server>/openmrs/ws/scheduleAdHocSMS/{dataSetDefinitionUuid}
 
 HTTP method: POST
+
 [[/uploads/adhoc5.png]]
 
 
@@ -517,8 +520,7 @@ HTTP method: POST
 Application provides feature for scheduling SMSes with a given frequency. To do this we need to configure two main things: 
 
 * Create data set definition where we have to define query that will return proper data. How to create a data set and how the query should look like you can see in above point. One important thing here is mentioned query contains 'Contact time' in result. The main goal of this feature is sending SMSes on a predefined interval so hard-coded 'Contact time' does not make sense in this context. We can skip 'Contact time' in query or leave it as it is but this value will be ignored because 'Contact time' will be fetched from cron expression from global property configuration (described in next point).
-* Configure sms.scheduledMessagesDetails global property with appropriate values. This property must be in the following form:
-`
+* Configure **sms.scheduledMessagesDetails** global property with appropriate values. This property must be in the following form:
 [
     {
       "name":"Raport number one",
@@ -533,7 +535,6 @@ Application provides feature for scheduling SMSes with a given frequency. To do 
       "cronExpression":"0 0 0 * * ?"
    }
 ]
-`
 
 **name** - name of scheduled message job
 
