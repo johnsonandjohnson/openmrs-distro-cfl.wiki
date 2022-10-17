@@ -392,11 +392,11 @@ Usage:
 
 To schedule/send SMSes based on data from Excel file we need to call appropriate API: 
 
-<u> REST Endpoint: </u> <server>/openmrs/ws/scheduleAdHocSMS
+<u>REST Endpoint:</u> <server>/openmrs/ws/scheduleAdHocSMS
 
-HTTP method: POST
+<u>HTTP method:</u> POST
 
-Required request params:
+<u>Required request params:</u>
 
 key: file 
 
@@ -408,7 +408,7 @@ value: Excel file with supported extension
 
 We also have option to provide optional request param named 'sheetName'. It allows us to define sheet from which we want to extract data needed for sending SMSes. If this param is not provided, data from the first sheet will be fetched by default.
 
-Optional request params:
+<u>Optional request params:</u>
 
 key: sheetName
 
@@ -468,11 +468,11 @@ Usage:
 
 To schedule/send SMSes based on data from JSON file we need to call appropriate API: 
 
-REST Endpoint: <server>/openmrs/ws/scheduleAdHocSMS
+<u>REST Endpoint:</u> <server>/openmrs/ws/scheduleAdHocSMS
 
-HTTP method: POST
+<u>HTTP method:</u> POST
 
-Required request params:
+<u>Required request params:</u>
 
 key: file 
 
@@ -510,9 +510,9 @@ Usage:
 
 To schedule/send SMSes based on data from JSON file we need to call appropriate API: 
 
-REST Endpoint: <server>/openmrs/ws/scheduleAdHocSMS/{dataSetDefinitionUuid}
+<u>REST Endpoint:</u> <server>/openmrs/ws/scheduleAdHocSMS/{dataSetDefinitionUuid}
 
-HTTP method: POST
+<u>HTTP method:</u> POST
 
 [[/uploads/adhoc5.png]]
 
@@ -523,6 +523,7 @@ Application provides feature for scheduling SMSes with a given frequency. To do 
 
 * Create data set definition where we have to define query that will return proper data. How to create a data set and how the query should look like you can see in [above point](#scheduling-smses-based-on-data-fetched-from-sql-data-set). One important thing here is mentioned query contains 'Contact time' in result. The main goal of this feature is sending SMSes on a predefined interval so hard-coded 'Contact time' does not make sense in this context. We can skip 'Contact time' in query or leave it as it is but this value will be ignored because 'Contact time' will be fetched from cron expression from global property configuration (described in next point).
 * Configure **sms.scheduledMessagesDetails** global property with appropriate values. This property must be in the following form:
+
 
 
     [
