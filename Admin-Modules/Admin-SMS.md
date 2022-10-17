@@ -13,6 +13,12 @@
     * [SMS module API](#sms-module-api)
     * [API](#api)
 * [SMS logs](#sms-logs)
+* [AdHoc SMSes](#adhoc-smses)
+    * [Introduction](#introduction)
+    * [Scheduling SMSes based on data fetched from Excel file](#adhoc-smses-excel)
+    * [Scheduling SMSes based on data fetched from JSON file](#adhoc-smses-json)
+    * [Scheduling SMSes based on data fetched from SQL Data set](#adhoc-smses-sql)
+    * [Scheduling SMSes on a predefined interval](#adhoc-smses-with-interval)
 
 ## Introduction
 
@@ -353,3 +359,188 @@ The SMS Logs table contains the following fields:
 * Modification Date – date of sms sending request modification (Note that SMS messages are modified when their status is updated by the provider)
 * Modified By – user that was the last to change the SMS message
 * OpenMRS ID – unique OpenMRS identifier of the SMS message
+
+## AdHoc SMSes
+
+### Introduction
+
+The purpose of this backend functionality is possibility of scheduling/sending SMSes based on data retrieved from different input sources like Excel files, JSON files and SQL queries from OpenMRS data set definitions. It allows to send SMSes to multiple people without integration whole Connect for Life platform. At this moment none user interface is implemented, only backend side, so we need some REST client to use this feature.
+
+### Scheduling SMSes based on data fetched from Excel file
+
+Scheduling SMSes based on data fetched from Excel file
+Excel file structure:
+
+       Excel file must contain 5 columns in following order (order of columns is very important):
+
+* **Phone** - recipient's phone number
+* **SMS Text** - SMS content
+* **Parameters** - map of parameters in JSON String format e.g. {"param1":"value1", "param2":"value2"} (At this moment these parameters are not very useful. They works similar as Custom Params in SMS UI. They are just saved as a properties of scheduled task and seems that they are not used anywhere)
+* **Contact time** - date in format yyyy-MM-dd HH:mm, for example 2022-08-25 19:15
+* **Config** - SMS config which we want to use for sending SMSes
+
+
+Important:
+
+* supported Excel files extensions: .xlsx, .xls
+* all values in Excel file must be in Text format (Excel often automatically converts entered values to different formats, e.g. phone number 111222333 Excel can treat as a number, or time 16:30 Excel can convert to 4:30PM etc.)
+* if Excel row has more than 5 values, then data from this row will be ignored and SMS will not be sent
+* header row does not have to be the first row in the sheet
+
+[[/uploads/adhoc1.png]]
+
+Usage:
+
+To schedule/send SMSes based on data from Excel file we need to call appropriate API: 
+
+REST Endpoint: <server>/openmrs/ws/scheduleAdHocSMS
+
+HTTP method: POST
+
+Required request params:
+
+key: file 
+value: Excel file with supported extension
+[[/uploads/adhoc2.png]]
+
+**For Postman, use JSESSION cookie from Web browser with an authenticated user and be sure to remove the HttpOnly attribute in Postman's cookies view.**
+
+We also have option to provide optional request param named 'sheetName'. It allows us to define sheet from which we want to extract data needed for sending SMSes. If this param is not provided, data from the first sheet will be fetched by default.
+
+Optional request params:
+
+key: sheetName
+
+value: name of existing sheet in Excel file
+[[/uploads/adhoc3.png]]
+
+
+### Scheduling SMSes based on data fetched from JSON file
+
+JSON file structure:
+
+      JSON file should contain array of JSON objects where each JSON object should contain following fields:
+
+* **Phone** - recipient's phone number - String value
+* **SMS Text** - SMS content - String value
+* **Parameters** - map of parameters in JSON String format e.g. {"param1":"value1", "param2":"value2"} (At this moment these parameters are not very useful. They works similar as Custom Params in SMS UI. They are just saved as a properties of scheduled task and seems that they are not used anywhere)
+* **Contact time** - date in format yyyy-MM-dd HH:mm, for example 2022-08-25 19:15
+* **Config** - SMS config which we want to use for sending SMSes - String value
+
+Example:
+`[
+        {
+            "Phone":"48123123123",
+            "SMS Text":"test json msg1",
+            "Parameters": {
+                     
+            },
+            "Contact time":"2021-08-18 10:32",
+            "Config":"nexmoWhatsapp"
+        },
+        {
+            "Phone":"48123123124",
+            "SMS Text":"test json msg2",
+            "Parameters": {
+         
+            },
+            "Contact time":"2021-08-18 10:33",
+            "Config":"nexmoWhatsapp"
+        },
+        {
+            "Phone":"48123123125",
+            "SMS Text":"test json msg3",
+            "Parameters": {
+                "param1":"value1",
+                "param2":"value2",
+                "param3":"value3"
+            },
+            "Contact time":"2021-08-18 10:34",
+            "Config":"nexmoWhatsapp"
+        }
+]
+`
+
+Usage:
+
+To schedule/send SMSes based on data from JSON file we need to call appropriate API: 
+
+REST Endpoint: <server>/openmrs/ws/scheduleAdHocSMS
+
+HTTP method: POST
+
+Required request params:
+
+key: file 
+value: JSON file
+[[/uploads/adhoc4.png]]
+
+### Scheduling SMSes based on data fetched from SQL Data set
+
+We can also create OpenMRS data set definition where we can provide SQL query that return appropriate data required for scheduling SMSes.
+
+To create data set definition go to System Administration → Advanced Administration → Data Set Definitions → SQL Dataset → Click '+' button → Enter the name and description → Enter SQL query (details about query below) → Click 'Save' button. After saving data set definition we can find UUID of this data set in serialized_object table in openmrs database. This UUID will be needed in one of further steps. 
+
+SQL query structure:
+
+      Query must have following data:
+
+* recipient's phone number as '**Phone**' alias
+* SMS content as '**SMS Text**' alias
+* map of parameters in JSON String format e.g. {"param1":"value1", "param2":"value2"} as '**Parameters**' alias (At this moment these parameters are not very useful. They works similar as Custom Params in SMS UI. They are just saved as a properties of scheduled task and seems that they are not used anywhere)
+* date in format yyyy-MM-dd HH:mm, for example 2022-08-25 19:15 as '**Contact time**' alias
+* SMS config which we want to use for sending SMSes as '**Config**' alias
+
+Example:
+`
+SELECT value AS Phone,
+'test message' AS 'SMS Text',
+'{}' AS Parameters,
+'2022-08-25 10:30' As 'Contact time',
+'nexmoWhatsapp' AS Config
+from person_attribute
+    where person_attribute_type_id = (select person_attribute_type_id from person_attribute_type where name = 'Telephone Number');
+`
+
+Usage:
+
+To schedule/send SMSes based on data from JSON file we need to call appropriate API: 
+
+REST Endpoint: <server>/openmrs/ws/scheduleAdHocSMS/{dataSetDefinitionUuid}
+
+HTTP method: POST
+[[/uploads/adhoc5.png]]
+
+
+### Scheduling SMSes on a predefined interval
+
+Application provides feature for scheduling SMSes with a given frequency. To do this we need to configure two main things: 
+
+* Create data set definition where we have to define query that will return proper data. How to create a data set and how the query should look like you can see in above point. One important thing here is mentioned query contains 'Contact time' in result. The main goal of this feature is sending SMSes on a predefined interval so hard-coded 'Contact time' does not make sense in this context. We can skip 'Contact time' in query or leave it as it is but this value will be ignored because 'Contact time' will be fetched from cron expression from global property configuration (described in next point).
+* Configure sms.scheduledMessagesDetails global property with appropriate values. This property must be in the following form:
+`
+[
+    {
+      "name":"Raport number one",
+      "description":"Description of raport number one",
+      "reportUuid":"86792f05-38c4-462e-bab2-4985b8978e93",
+      "cronExpression":"0 */15 * ? * *"
+    },
+    {
+      "name":"Raport number two",
+      "description":"Description of raport number two",
+      "reportUuid":"66cd9ec0-4a20-11ed-b136-0242ac140002",
+      "cronExpression":"0 0 0 * * ?"
+   }
+]
+`
+
+**name** - name of scheduled message job
+
+**description** - description of scheduled message job
+
+**reportUuid** - uuid of report from which data will be fetched needed for proper sending of SMSes. Where to get this uuid you can find here 
+
+**cronExpression** - expression which describes frequency with which SMSes will be sent. How to generate proper expression you can check here - https://www.freeformatter.com/cron-expression-generator-quartz.html. For example 0 */15 * ? * * means 'every 15 minutes of every hour starting at 00 minute and 00 second', 0 0 0 * * ? means every day at midnight. 
+
+After saving global property two (in this case) new jobs are created and scheduled to run on the nearest date according to cron expression. After executing job, next date is automatically calculated and job is scheduled for this date etc. When **sms.scheduledMessagesDetails** global property is updated, old jobs are removed and re-created based on new data in GP. When the server is restarted, the jobs are activated automatically so restarting the server will not break anything. 
