@@ -431,6 +431,7 @@ JSON file should contain array of JSON objects where each JSON object should con
 * **Config** - SMS config which we want to use for sending SMSes - String value
 
 Example:
+
     [
         {
             "Phone":"48123123123",
