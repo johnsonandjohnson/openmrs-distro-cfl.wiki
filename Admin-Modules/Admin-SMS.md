@@ -14,13 +14,13 @@
     * [API](#api)
 * [SMS logs](#sms-logs)
 * [AdHoc SMSes](#adhoc-smses)
-    * [Introduction](#introduction)
+    * [Intro](#intro)
     * [Scheduling SMSes based on data fetched from Excel file](#scheduling-smses-based-on-data-fetched-from-excel-file)
-    * [Scheduling SMSes based on data fetched from JSON file](#adhoc-smses-json)
-    * [Scheduling SMSes based on data fetched from SQL Data set](#adhoc-smses-sql)
-    * [Scheduling SMSes on a predefined interval](#adhoc-smses-with-interval)
+    * [Scheduling SMSes based on data fetched from JSON file](#scheduling-smses-based-on-data-fetched-from-json-file)
+    * [Scheduling SMSes based on data fetched from SQL Data set](#scheduling-smses-based-on-data-fetched-from-sql-data-set)
+    * [Scheduling SMSes on a predefined interval](#scheduling-smses-on-a-predefined-interval)
 
-## Introduction
+## Intro
 
 The SMS Module was created to enable and track SMS sending for OpenMRS users.
 
@@ -381,7 +381,6 @@ Excel file must contain 5 columns in following order (order of columns is very i
 
 
 Important:
-
 * supported Excel files extensions: .xlsx, .xls
 * all values in Excel file must be in **Text** format (Excel often automatically converts entered values to different formats, e.g. phone number 111222333 Excel can treat as a number, or time 16:30 Excel can convert to 4:30PM etc.)
 * if Excel row has more than 5 values, then data from this row will be ignored and SMS will not be sent
@@ -463,6 +462,7 @@ Example:
             "Config":"nexmoWhatsapp"
         }
     ]
+
 
 Usage:
 
