@@ -523,7 +523,7 @@ Application provides feature for scheduling SMSes with a given frequency. To do 
 
 * Create data set definition where we have to define query that will return proper data. How to create a data set and how the query should look like you can see in [above point](#scheduling-smses-based-on-data-fetched-from-sql-data-set). One important thing here is mentioned query contains 'Contact time' in result. The main goal of this feature is sending SMSes on a predefined interval so hard-coded 'Contact time' does not make sense in this context. We can skip 'Contact time' in query or leave it as it is but this value will be ignored because 'Contact time' will be fetched from cron expression from global property configuration (described in next point).
 * Configure **sms.scheduledMessagesDetails** global property with appropriate values. This property must be in the following form:
-        
+    
     [
         {
           "name":"Raport number one",
