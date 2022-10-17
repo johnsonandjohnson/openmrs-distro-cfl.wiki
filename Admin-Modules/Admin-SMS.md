@@ -15,7 +15,7 @@
 * [SMS logs](#sms-logs)
 * [AdHoc SMSes](#adhoc-smses)
     * [Introduction](#introduction)
-    * [Scheduling SMSes based on data fetched from Excel file](#adhoc-smses-excel)
+    * [Scheduling SMSes based on data fetched from Excel file](#scheduling-smses-based-on-data-fetched-from-excel-file)
     * [Scheduling SMSes based on data fetched from JSON file](#adhoc-smses-json)
     * [Scheduling SMSes based on data fetched from SQL Data set](#adhoc-smses-sql)
     * [Scheduling SMSes on a predefined interval](#adhoc-smses-with-interval)
