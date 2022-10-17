@@ -38,10 +38,9 @@ Docker is a multiplatform tool in which you should be able to execute this insta
 
 ## Security considerations
 
-The default installation of Connect for Life serves the application over HTTP protocol. 
+The default installation of Connect for Life™ serves the application over HTTP protocol. 
 The HTTP is simple to use as it doesn't require to setup encyption certificates, but it's not secure. 
-It is highly recommended to setup Web Application Firewall before the application host server, 
-and to expose the Connect for Life applicatin over WAF's HTTPS connection to the Internet.
+It is highly recommended to setup Web Application Firewall before the application host server and to expose the Connect for Life™ application over WAF's HTTPS connection to the internet.
 
 ## Install Docker and Docker Compose
 
