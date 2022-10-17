@@ -5,11 +5,9 @@
 * [Homepage](#homepage)
 * [Report Overview Page](#report-overview-page)
 * [Report Page](#report-page)
-        * [Queued or Running Section](#queuued-or-running)      
-        * [Available for Download Section](#available-for-download)   
-        * [Run report Section](#run-report)     
-
-
+    * [Queued or Running Section](#queuued-or-running)
+    * [Available for Download Section](#available-for-download)
+    * [Run report Section](#run-report)
 
 ## Homepage
 
