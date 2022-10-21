@@ -8,10 +8,10 @@
     * [Release 3](#release-3)
 * [Modules](#modules)
     * [Callflows](#callflows) 
+    * [CfL Charts](#cfl-charts)
     * [CfL Config](#cfl-config)
     * [CfL Core](#cfl-core) 
     * [CfL OWA](#cfl-owa)
-    * [Charts](#charts)
     * [ETL Lite](#etl-lite)
     * [Messages](#messages)
     * [SMS](#sms)
@@ -213,6 +213,16 @@ _Maintenance release_
 
 #### 1.1.5 (CfL v3.0)
 
+### CfL Charts
+
+Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
+
+#### 1.0.1
+_Maintenance release_
+
+#### 1.0.0
+1. New: Configurable report charts extracted from Cfl OWA
+
 ### CfL Config
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
@@ -331,16 +341,6 @@ _Maintenance release_
 4. New: Location management supports cluster and country code attributes
 
 #### 1.5.2 (CfL v3.0)
-
-### Charts
-
-Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
-
-#### 1.0.1
-_Maintenance release_
-
-#### 1.0.0
-1. New: Configurable report charts extracted from Cfl OWA
 
 ### ETL Lite
 
