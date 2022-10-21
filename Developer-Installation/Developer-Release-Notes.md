@@ -12,7 +12,7 @@
     * [CfL Core](#cfl-core) 
     * [CfL OWA](#cfl-owa)
     * [Charts](#charts)
-    * [ETL](#etl)
+    * [ETL Lite](#etl-lite)
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
@@ -42,6 +42,7 @@
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
 |	Callflows module	|	callflows	|	1.1.9	|
+|	CfL Charts Module	|	cflcharts	|	1.0.1	|
 |	CfL Config Module	|	cfl	|	1.3.5	|
 |	CfL Core Module	|	cflcore	|	1.9.3	|
 |	CfL OWA	|	cfl-owa	|	1.7.8	|
@@ -49,7 +50,6 @@
 |	Messages module	|	messages	|	1.5.8	|
 |	SMS module	|	sms	|	1.2.7	|
 |	Visits Module	|	visits	|	1.3.8	|
-|	CfL Charts Module	|	cflcharts	|	1.0.1	|
 
 #### OpenMRS modules
 
@@ -342,7 +342,7 @@ _Maintenance release_
 #### 1.0.0
 1. New: Configurable report charts extracted from Cfl OWA
 
-### ETL
+### ETL Lite
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://github.com/johnsonandjohnson/openmrs-module-etllite)
 
