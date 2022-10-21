@@ -21,6 +21,7 @@
 
 * [[Allergies|Admin-Allergies]]
 * [[Call Flows|Admin-Call-Flows]]
+* [[Charts|Admin-Charts]]
 * [[Conditions|Admin-Conditions]]
 * [[Dashboards|Admin-Dashboards]]
 * [[ETL Lite|Admin-ETL-Lite]]
