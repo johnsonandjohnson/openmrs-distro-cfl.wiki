@@ -3,9 +3,9 @@
 ## Table of contents
 
 * [Distributions](#distributions)
-    * [5.0](#50)
-    * [4.0](#40)
-    * [3.0](#30)
+    * [Release 5](#release-5)
+    * [Release 4](#release-4)
+    * [Release 3](#release-3)
 * [Modules](#modules)
     * [Callflows](#callflows) 
     * [CfL Config](#cfl-config)
@@ -19,7 +19,7 @@
 
 ## Distributions
 
-### 5.0
+### Release 5
 
 #### Changes
 
@@ -94,7 +94,7 @@
 |	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
 |	UI Library Module	|	uilibrary	|	2.0.6	|
 
-### 4.0
+### Release 4
 
 #### Changes
 
@@ -171,7 +171,7 @@
 |	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
 |	UI Library Module	|	uilibrary	|	2.0.6	|
 
-### 3.0
+### Release 3
 
 #### Connect for Life modules
 
