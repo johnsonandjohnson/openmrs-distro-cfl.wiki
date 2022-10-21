@@ -8,6 +8,7 @@
     * [Release 3](#release-3)
 * [Modules](#modules)
     * [Callflows](#callflows) 
+    * [Charts](#charts)
     * [CfL Config](#cfl-config)
     * [CfL Core](#cfl-core) 
     * [CfL OWA](#cfl-owa)
@@ -15,7 +16,6 @@
     * [Messages](#messages)
     * [SMS](#sms)
     * [Visits](#visits)
-    * [Charts](#charts)
 
 ## Distributions
 
@@ -332,6 +332,16 @@ _Maintenance release_
 
 #### 1.5.2 (CfL v3.0)
 
+### Charts
+
+Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
+
+#### 1.0.1
+_Maintenance release_
+
+#### 1.0.0
+1. New: Configurable report charts extracted from Cfl OWA
+
 ### ETL
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://github.com/johnsonandjohnson/openmrs-module-etllite)
@@ -432,13 +442,3 @@ _Maintenance release_
 1. New: Various code quality improvements
 
 #### 1.3.2 (CfL v3.0)
-
-### Charts
-
-Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
-
-#### 1.0.1
-_Maintenance release_
-
-#### 1.0.0
-1. New: Configurable report charts extracted from Cfl OWA
