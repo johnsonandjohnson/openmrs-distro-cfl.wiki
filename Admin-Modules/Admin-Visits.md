@@ -182,7 +182,10 @@ The medication list available from the dropdown on the "Medicine refill visit no
 When we schedule a new or reschedule an existing visit we just fill in the form, save the visit and visit is created/updated right away. Connect for Life app also provides additional feature for displaying some extra information during (re)scheduling a visit e.g. when the preceding and next visit is planned or being scheduled visit date is on holiday day. To enable this feature we need to set value of **visits.extraSchedulingInformationEnabled** global property to true. 
 
 When we re(schedule) a visit, we will get a new pop-up with extra information. For each visit we will see the following message:
-'The visit will be saved on /weekday/ /date/', for example: 'The visit will be saved on Friday, 28 Oct 2022.'
+
+**'The visit will be saved on /weekday/ /date/'**, for example: 
+
+**'The visit will be saved on Friday, 28 Oct 2022.'**
 
 For a visit that has preceding and next visit we will see:
 
