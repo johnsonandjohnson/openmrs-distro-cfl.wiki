@@ -196,9 +196,10 @@ For a visit that has preceding and next visit we will see:
 
 If no preceding or next visit is available, this part of the message will be skipped.
 
-If visit is planned on one of holiday weekdays, the message 'The visit will be saved on /weekday/ /date/' will be displayed in red. 
+If visit is planned on one of holiday weekdays, the message: **The visit will be saved on /weekday/, /date/** will be displayed in red. 
 
 How to confgure hooliday weekdays?
+
 Set the **visits.holidayWeekdays** global property with appropriate values. Default values are Saturday and Sunday. 
 
 Example:
