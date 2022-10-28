@@ -16,7 +16,7 @@
 * [Actual date validation](#actual-date-validation)
 * [Enabling non-coded diagnoses](#enabling-non-coded-diagnoses)
 * [Medication list](#medication-list)
-* [Extra information during re(scheduling) visit](#extra-information-during-re(scheduling)-visit)
+* [Extra information during scheduling visit](#extra-information-during-scheduling-visit)
 
 ## Introduction
 
@@ -179,19 +179,19 @@ The medication list available from the dropdown on the "Medicine refill visit no
 
 ## Extra information during re(scheduling) visit
 
-When we schedule a new or reschedule an existing visit we just fill in the form, save the visit and visit is created/updated right away. Connect for Life app also provides additional feature for displaying some extra information during (re)scheduling a visit e.g. when the preceding and next visit is planned or being scheduled visit date is on holiday day. To enable this feature we need to set value of 'visits.extraSchedulingInfromationEnabled' global property to true. 
+When we schedule a new or reschedule an existing visit we just fill in the form, save the visit and visit is created/updated right away. Connect for Life app also provides additional feature for displaying some extra information during (re)scheduling a visit e.g. when the preceding and next visit is planned or being scheduled visit date is on holiday day. To enable this feature we need to set value of **visits.extraSchedulingInfromationEnabled** global property to true. 
 
 When we re(schedule) a visit, we will get a new pop-up with extra information. For each visit we will see the following message:
-'The visit will be saved on <weekday> <date>', for example: 'The visit will be saved on Friday, 28 Oct 2022.'
+'The visit will be saved on /weekday/ /date/', for example: 'The visit will be saved on Friday, 28 Oct 2022.'
 
 For a visit that has preceding and next visit we will see:
 'The preceding visit is planned <X> days before, while the next visit is planned <Y> days after the visit', for example: 'The preceding visit is planned 3 day(s) before, while the next visit is planned 10 day(s) after the visit.' 
 If no preceding or next visit is available, this part of the message will be skipped.
 
-If visit is planned on one of holiday weekdays, the message 'The visit will be saved on <weekday> <date>' will be displayed in red. 
+If visit is planned on one of holiday weekdays, the message 'The visit will be saved on /weekday/ /date/' will be displayed in red. 
 
 How to confgure hooliday weekdays?
-Set the 'visits.holidayWeekdays' global property with appropriate values. Default values are Saturday and Sunday. 
+Set the** visits.holidayWeekdays** global property with appropriate values. Default values are Saturday and Sunday. 
 
 Example:
 
