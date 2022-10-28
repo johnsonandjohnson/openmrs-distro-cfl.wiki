@@ -186,9 +186,10 @@ When we re(schedule) a visit, we will get a new pop-up with extra information. F
 
 For a visit that has preceding and next visit we will see:
 
-'The preceding visit is planned /X/ days before, while the next visit is planned /Y/ days after the visit', for example: 
+**'The preceding visit is planned /X/ days before, while the next visit is planned /Y/ days after the visit'**, for example: 
 
-'The preceding visit is planned 3 day(s) before, while the next visit is planned 10 day(s) after the visit.' 
+
+**'The preceding visit is planned 3 day(s) before, while the next visit is planned 10 day(s) after the visit.'** 
 
 If no preceding or next visit is available, this part of the message will be skipped.
 
