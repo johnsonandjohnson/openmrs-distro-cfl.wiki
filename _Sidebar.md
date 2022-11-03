@@ -65,6 +65,7 @@
 * [[Release Notes|Developer-Release-Notes]]
 </details>
 
+<details>
 <summary>Governance</summary>
 
 * [[Governance|CfL_Governance_Board]]
