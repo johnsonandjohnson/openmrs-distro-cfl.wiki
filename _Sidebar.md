@@ -64,3 +64,8 @@
 * [[Installation Guide|Developer-Installation-Guide]]
 * [[Release Notes|Developer-Release-Notes]]
 </details>
+
+<summary>Governance</summary>
+
+* [[Governance|CfL_Governance_Board]]
+</details>
