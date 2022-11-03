@@ -16,7 +16,7 @@
 * [Actual date validation](#actual-date-validation)
 * [Enabling non-coded diagnoses](#enabling-non-coded-diagnoses)
 * [Medication list](#medication-list)
-* [Extra information during scheduling visit](#extra-information-during-scheduling-visit)
+* [Displaying extra information during (re)scheduling visit](#displaying-extra-information-during--re-scheduling-visit)
 
 ## Introduction
 
@@ -183,7 +183,7 @@ When we schedule a new or reschedule an existing visit we fill in the form, save
 
 When we (re)schedule a visit, we will get a new pop-up with extra information. For each visit we will see the following message:
 
-**The visit will be saved on /weekday/, /date/**, for example: 
+**The visit will be saved on /weekday/, /date/**., for example: 
 
 **The visit will be saved on Friday, 28 Oct 2022.**
 
@@ -195,12 +195,12 @@ If the visit has a preceding and a next visit we will see:
 
 If no preceding or next visit is available, this part of the message will be skipped.
 
-If the visit is (re)scheduled on a day the clinic is closed for visits, the message: **The visit will be saved on /weekday/, /date/** will be displayed in red.
+If the visit is (re)scheduled on a day the clinic is closed for visits, the message: **The visit will be saved on /weekday/, /date/.** will be displayed in red.
 
 How to configure the days a clinic is closed for visits?
 
 Set the **visits.holidayWeekdays** global property with appropriate values. Default values are Saturday and Sunday. 
 
-Example:
+Example of a complete message:
 
 [[/uploads/visitSchedule1.png]]
