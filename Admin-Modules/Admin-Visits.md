@@ -16,7 +16,7 @@
 * [Actual date validation](#actual-date-validation)
 * [Enabling non-coded diagnoses](#enabling-non-coded-diagnoses)
 * [Medication list](#medication-list)
-* [Displaying extra information during (re)scheduling visit](#displaying-extra-information-during--re-scheduling-visit)
+* [Displaying extra information during (re)scheduling visit](#displaying-extra-information-during-re-scheduling-visit)
 
 ## Introduction
 
