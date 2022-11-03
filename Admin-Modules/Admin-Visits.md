@@ -189,7 +189,7 @@ When we (re)schedule a visit, we will get a new pop-up with extra information. F
 
 If the visit has a preceding and a next visit we will see:
 
-**The preceding visit is planned /X/ days before, while the next visit is planned /Y/ days after the visit.**, for example: 
+**The preceding visit is planned /X/ day(s) before, while the next visit is planned /Y/ day(s) after the visit.**, for example: 
 
 **The preceding visit is planned 3 day(s) before, while the next visit is planned 10 day(s) after the visit.** 
 
@@ -201,6 +201,6 @@ How to configure the days a clinic is closed for visits?
 
 Set the **visits.holidayWeekdays** global property with appropriate values. Default values are Saturday and Sunday. 
 
-Example of a complete message:
+Example of a message:
 
 [[/uploads/visitSchedule1.png]]
