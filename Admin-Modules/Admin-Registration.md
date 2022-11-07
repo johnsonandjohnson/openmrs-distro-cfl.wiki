@@ -589,10 +589,11 @@ User can use different registration forms depending on location to which is curr
 
 1. Find the location for which we want to display custom registration form (Configure Metadata -> Manage Locations).
 2. Click Edit icon and set the project name for location ('Project' field).
-3. Create specific registration for a location (System Administration -> Manage Apps -> Add App Definition). It is important that the name of registration app must consist of three parts:
-    * main part of name -> cflui.registerPatient
-    * dot (.)
-    * suffix which is a project name set in 2nd point.
+3. Create specific registration form for a location (System Administration -> Manage Apps -> Add App Definition). It is important that the name of registration app must consist of three parts:
+    * main part of name -> **cflui.registerPatient**
+    * dot (**.**)
+    * suffix which is a **project name** set in 2nd point.
+
 For example, if we set project name to 'XYZ' then registration app must have 'cflui.registerPatient.XYZ' name.
 
 From now, this specfic registration app will be displayed for users who logged in to the location chosen in first point.
