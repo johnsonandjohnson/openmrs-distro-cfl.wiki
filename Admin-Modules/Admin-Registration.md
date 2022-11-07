@@ -9,6 +9,7 @@
 * [Supported field types](#supported-field-types)
 * [Consent validation](#consent-validation)
 * [Patient identifiers](#patient-identifiers)
+* [Specific registration app based on location](#specific-registration-app-based-on-location)
 
 ## Introduction
 
@@ -581,3 +582,19 @@ Manage Identifier Types page consists of a list of created identifier types that
 Mentioned Aadhar number is implemented with regex format. UUID for this patient identifier is marked on the screenshot below.
 
 [[/uploads/reg31.png]]
+
+## Specific registration app based on location
+
+User can use different registration forms depending on location to which is currently logged in. This is especially useful when registration form is different for each location/region/clinic. To enable this functionality we have to configure following things (via admin account): 
+
+1. Find the location for which we want to display custom registration form (Configure Metadata -> Manage Locations).
+2. Click Edit icon and set the project name for location ('Project' field).
+3. Create specific registration for a location (System Administration -> Manage Apps -> Add App Definition). It is important that the name of registration app must consist of three parts:
+    * main part of name -> cflui.registerPatient
+    * dot (.)
+    * suffix which is a project name set in 2nd point.
+For example, if we set project name to 'XYZ' then registration app must have 'cflui.registerPatient.XYZ' name.
+
+From now, this specfic registration app will be displayed for users who logged in to the location chosen in first point.
+
+If location does not have this property set then default registration form (cflui.registerPatient) will be displayed.
