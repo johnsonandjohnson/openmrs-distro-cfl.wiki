@@ -599,3 +599,5 @@ For example, if we set project name to 'XYZ' then registration app must have 'cf
 From now, this specfic registration app will be displayed for users who logged in to the location chosen in first point.
 
 If location does not have this property set then default registration form (cflui.registerPatient) will be displayed.
+
+All the above process can be applied to caregiver registration app as well. In case of caregiver registration, app name must consist of main part **cflui.registerCaregiver**, dot(**.**) and suffix which is a **project name** e.g. 'cflui.registerCaregiver.XYZ'.
