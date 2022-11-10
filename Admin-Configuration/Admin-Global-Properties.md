@@ -56,3 +56,8 @@ This property is responsible for determining the maximum allowed number of faile
 * security.unlockAccountWaitingTime
 
 This property is responsible for determining the amount of time (in minutes) that the user has to wait to get his account unlocked after locking it due to multiple failed logins.
+
+* cfl.captchaEnable
+
+This property is responsible for determining wheather captcha should appear on login page or not
+
