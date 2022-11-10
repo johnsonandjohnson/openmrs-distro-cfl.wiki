@@ -61,3 +61,11 @@ This property is responsible for determining the amount of time (in minutes) tha
 
 This property is responsible for determining wheather captcha should appear on login page or not
 
+* google.recaptcha.secret.key
+
+This property is reponsible for storing captcha secret key. It is important for captcha to work.
+
+* google.recaptcha.site.key
+
+This property is reponsible for storing captcha site key. It is important for captcha to work.
+
