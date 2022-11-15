@@ -594,10 +594,10 @@ A user can use different registration forms depending on the location to which h
     * dot (**.**)
     * suffix which is a **project name** set in the 2nd point.
 
-For example, if we set project name to 'XYZ' then the registration app must have the name "cflui.registerPatient.XYZ".
+For example, if we set project name to "XYZ" then the registration app must have the name "cflui.registerPatient.XYZ".
 
 From now, this specfic registration app will be displayed for users who logged in to the location chosen in the 1st point.
 
 If the location does not have this property set, then the default registration form (cflui.registerPatient) will be displayed.
 
-The above process can be applied to caregiver registration app as well. In case of caregiver registration, the app name must consist of main part **cflui.registerCaregiver**, dot(**.**) and suffix which is a **project name** e.g. 'cflui.registerCaregiver.XYZ'.
+The above process can be applied to caregiver registration app as well. In case of caregiver registration, the app name must consist of main part **cflui.registerCaregiver**, dot(**.**) and suffix which is a **project name** e.g. "cflui.registerCaregiver.XYZ".
