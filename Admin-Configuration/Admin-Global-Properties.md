@@ -66,3 +66,5 @@ This property is reponsible for storing the captcha secret key. Without this sec
 ### google.recaptcha.site.key
 
 This property is reponsible for storing captcha site key. Without this site key, captcha will not work.
+
+To get Site key and Secret Key we need to register site on Google Recaptcha Site https://www.google.com/recaptcha/admin  
