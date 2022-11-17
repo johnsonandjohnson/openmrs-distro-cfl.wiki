@@ -13,9 +13,7 @@ More information about Global Properties in OpenMRS can be found [here](https://
 
 ## Manage global properties
 
-### cfl.supportedActorType
-### cfl.supportedActorType.actorPosition
-### cfl.supportedActorTypeName
+### cfl.supportedActorType / cfl.supportedActorType.actorPosition / cfl.supportedActorTypeName
 
 These properties are responsible for Caregiver/Patient relationship. "cfl.supportedActorType” property should have the same uuid as Caregiver/Patient relationship. "cfl.supportedActorType.actorPosition” should have value "A” as the caregiver is on "A” side of the relationship. "cfl.supportedActorTypeName” should have value "Caregiver”.
 
@@ -59,13 +57,12 @@ This property is responsible for determining the amount of time (in minutes) tha
 
 ### cfl.captchaEnable
 
-This property is responsible for determining wheather captcha should appear on login page or not
+This property is responsible for determining whether captcha should appear on the login page or not.
 
 ### google.recaptcha.secret.key
 
-This property is reponsible for storing captcha secret key. It is important for captcha to work.
+This property is reponsible for storing the captcha secret key. Without this secret key, captcha will not work.
 
 ### google.recaptcha.site.key
 
-This property is reponsible for storing captcha site key. It is important for captcha to work.
-
+This property is reponsible for storing captcha site key. Without this site key, captcha will not work.
