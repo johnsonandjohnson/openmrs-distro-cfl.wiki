@@ -25,7 +25,7 @@ Removing the uuid from "cfl.supportedActorType” property results in not displa
 
 ### cfl.person.attribute.identifier
 
-This property is responsible for the Person Identifier that is displayed on the Caregiver Dashboard. It should be the same as Person Identifier on "Person Attribute Management" page. To get to the "Person Attribute Management" page, click on “Manage Person Attribute Types” in the Person Section of the "Advanced Administration" page.
+This property is responsible for the Person Identifier that is displayed on the Caregiver Dashb-oard. It should be the same as Person Identifier on "Person Attribute Management" page. To get to the "Person Attribute Management" page, click on “Manage Person Attribute Types” in the Person Section of the "Advanced Administration" page.
 
 [[/uploads/admin3.1.png]]
 
@@ -67,4 +67,5 @@ This property is reponsible for storing the captcha secret key. Without this sec
 
 This property is reponsible for storing captcha site key. Without this site key, captcha will not work.
 
-To get Site key and Secret Key we need to register site on Google Recaptcha Site https://www.google.com/recaptcha/admin  
+
+Site key and Secret Key would be provided when website is register on Google Recaptcha  [https://www.google.com/recaptcha/admin](https://www.google.com/recaptcha/admin)  
