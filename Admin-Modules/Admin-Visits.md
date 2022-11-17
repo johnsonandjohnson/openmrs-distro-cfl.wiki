@@ -179,7 +179,7 @@ The medication list available from the dropdown on the "Medicine refill visit no
 
 ## Displaying extra information during (re)scheduling visit
 
-When we schedule a new or reschedule an existing visit we fill in the form, save the visit and the visit is created/updated right away. Connect for Life also provides an additional feature for displaying some extra information during (re)scheduling a visit. The extra information will indicate when the preceding visit and the next visit is planned and if the (re)scheduled visit date is on a day the clinic is closed for visits. To enable this feature set the value of **visits.extraSchedulingInformationEnabled** global property to true. 
+When we schedule a new or reschedule an existing visit we fill in the form, save the visit and the visit is created/updated right away. Connect for Life™ also provides an additional feature for displaying some extra information during (re)scheduling a visit. The extra information will indicate when the preceding visit and the next visit is planned and if the (re)scheduled visit date is on a day the clinic is closed for visits. To enable this feature set the value of **visits.extraSchedulingInformationEnabled** global property to true. 
 
 When we (re)schedule a visit, we will get a new pop-up with extra information. For each visit we will see the following message:
 
