@@ -13,9 +13,9 @@ More information about Global Properties in OpenMRS can be found [here](https://
 
 ## Manage global properties
 
-* cfl.supportedActorType
-* cfl.supportedActorType.actorPosition
-* cfl.supportedActorTypeName
+### cfl.supportedActorType
+### cfl.supportedActorType.actorPosition
+### cfl.supportedActorTypeName
 
 These properties are responsible for Caregiver/Patient relationship. "cfl.supportedActorType” property should have the same uuid as Caregiver/Patient relationship. "cfl.supportedActorType.actorPosition” should have value "A” as the caregiver is on "A” side of the relationship. "cfl.supportedActorTypeName” should have value "Caregiver”.
 
@@ -25,7 +25,7 @@ When clicking the link, details about this relationship should be presented. Bot
 
 Removing the uuid from "cfl.supportedActorType” property results in not displaying information whether a patient is also a caregiver and a caregiver is also a patient on "Patient" and "Caregiver" dashboards respectively.
 
-* cfl.person.attribute.identifier
+### cfl.person.attribute.identifier
 
 This property is responsible for the Person Identifier that is displayed on the Caregiver Dashb-oard. It should be the same as Person Identifier on "Person Attribute Management" page. To get to the "Person Attribute Management" page, click on “Manage Person Attribute Types” in the Person Section of the "Advanced Administration" page.
 
@@ -37,35 +37,35 @@ On the "Person Attribute Management" page you can see the Person Identifier link
 
 When clicking on the link you should see the uuid which is the same as "cfl.person.attribute.identifier”. If its value is empty, the caregiver identifier on both Caregiver Overview and Caregiver Dashboard is not shown.
 
-* cfl.reportingui.reports
+### cfl.reportingui.reports
 
 This property is responsible for managing overview reports (Home Page -> Reports).
 
-* cfl.person.identifier.source
+### cfl.person.identifier.source
 
 This property is responsible for determining which identifier is shown as a caregiver id. In the Patient section of the "Advanced Administration" page, there is a "Manage Patient Identifier Sources" link. After clicking it, the "[Manage Patient Identifier Sources ](https://wiki.openmrs.org/display/docs/Administering+Patient+Identifiers)" page appears. When clicking the "Display” button near chosen identifier, it’s source page is displayed. The value from the "First Identifier Base” field is the one that should be put in "cfl.person.identifier.source” to make the chosen identifier appear.
 
-* cfl.environment
+### cfl.environment
 
 This property is responsible for determining wheather the CFL logo and message "Welcome to Connect for Life" should be shown on the login page or not. When value is set to 'Staging' (irrespective of case) the logo and welcome-message are hidden.
 
-* security.allowedFailedLoginsBeforeLockout
+### security.allowedFailedLoginsBeforeLockout
 
 This property is responsible for determining the maximum allowed number of failed logins. Once reached the user is locked out.
 
-* security.unlockAccountWaitingTime
+### security.unlockAccountWaitingTime
 
 This property is responsible for determining the amount of time (in minutes) that the user has to wait to get his account unlocked after locking it due to multiple failed logins.
 
-* cfl.captchaEnable
+### cfl.captchaEnable
 
 This property is responsible for determining wheather captcha should appear on login page or not
 
-* google.recaptcha.secret.key
+### google.recaptcha.secret.key
 
 This property is reponsible for storing captcha secret key. It is important for captcha to work.
 
-* google.recaptcha.site.key
+### google.recaptcha.site.key
 
 This property is reponsible for storing captcha site key. It is important for captcha to work.
 
