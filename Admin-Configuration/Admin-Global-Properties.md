@@ -71,4 +71,4 @@ Site key and Secret Key would be provided when website is registered on Google R
 
 ### google.recaptcha.max.failed.attempts
 
-This property is responsible for determining the maximum allowed number of failed attempts in captcha. User gets blocked 
+This property is responsible for determining the maximum allowed number of failed attempts in captcha.
