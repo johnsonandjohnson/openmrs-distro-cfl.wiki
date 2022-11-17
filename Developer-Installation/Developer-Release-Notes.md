@@ -26,7 +26,7 @@
 1. Added default set of security HTTP headers, which improve general security of the application, intended for HTTPS connections.
 2. Registration form improvements: 
     1. New field types "static" and "time".
-    2. Possibility to configure Connect for Life to start sending messages immediately after registration.
+    2. Possibility to configure Connect for Life™ to start sending messages immediately after registration.
     3. Fixed "date" field type and relationship input.
     4. Possibility to set "OpenMRS ID" (or any other main patient identifier) directly from a registration form's field.
 3. Visits Overview page got an option to change status of multiple visits at once.
@@ -35,7 +35,7 @@
 
 #### Upgrade notes
 
-1. When your Connect for Life application is served over HTTP protocol, you need to disable "Secure" attribute for HTTP cookies in _openmrs-distro-cfl/cfl/web/config/tomcat/web.xml_.
+1. When your Connect for Life™ application is served over HTTP protocol, you need to disable "Secure" attribute for HTTP cookies in _openmrs-distro-cfl/cfl/web/config/tomcat/web.xml_.
 
 #### Connect for Life modules
 
@@ -55,7 +55,7 @@
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
-|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life fork!)	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
 |	Admin UI Module	|	adminui	|	1.3.0	|
 |	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
@@ -81,15 +81,15 @@
 |	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
 |	Open Web Apps Module	|	owa	|	1.10.0	|
 |	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
-|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Provider Management Module	|	providermanagement	|	2.10.0	|
 |	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
 |	Registration Core Module	|	registrationcore	|	1.9.0	|
-|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
 |	Reporting REST	|	reportingrest	|	1.11.0	|
 |	Reporting UI Module	|	reportingui	|	1.6.0	|
-|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
 |	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
 |	UI Library Module	|	uilibrary	|	2.0.6	|
@@ -100,7 +100,7 @@
 
 1. Renamed openmrs-cfl-module to openmrs-module-cflcore module.
 2. Renamed openmrs-module-cfldistribution module to openmrs-module-cfl module.
-3. Removed demo configuration and OpenMRS reference configuration from the Connect for Life distribution.
+3. Removed demo configuration and OpenMRS reference configuration from the Connect for Life™ distribution.
     1. It makes customizing configuration easier.
     2. It removes configuration which was 'undeletable', making it possible to have only things which are relevant.
 3. Open Concept Lab import during the initial startup.
@@ -110,10 +110,10 @@
 
 #### Upgrade notes
 
-1. Before starting Connect for Life v4.0 on v3.0 server, the modules with old names must be removed. If regular installation process is used, then it's enough to delete all files from .OpenMRS/modules directory from inside web app's Docker container.
+1. Before starting Connect for Life™ v4.0 on v3.0 server, the modules with old names must be removed. If regular installation process is used, then it's enough to delete all files from .OpenMRS/modules directory from inside web app's Docker container.
 2. After the start, there will be a new liqubase changelogs in DB - this is expected, they are backwards compatible.
 
-#### Connect for Life modules
+#### Connect for Life™ modules
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
@@ -130,7 +130,7 @@
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
-|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life fork!)	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
 |	Admin UI Module	|	adminui	|	1.3.0	|
 |	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
@@ -158,22 +158,22 @@
 |	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
 |	Open Web Apps Module	|	owa	|	1.10.0	|
 |	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
-|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Provider Management Module	|	providermanagement	|	2.10.0	|
 |	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
 |	Registration Core Module	|	registrationcore	|	1.9.0	|
-|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
 |	Reporting REST	|	reportingrest	|	1.11.0	|
 |	Reporting UI Module	|	reportingui	|	1.6.0	|
-|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life fork!)	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
 |	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
 |	UI Library Module	|	uilibrary	|	2.0.6	|
 
 ### Release 3
 
-#### Connect for Life modules
+#### Connect for Life™ modules
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
@@ -335,7 +335,7 @@ _Maintenance release_
 1. New: Notification configuration pulls countries from concepts
 
 #### 1.6.0
-1. Fix: CfL UI contains pages which are not part of Connect for Life
+1. Fix: CfL UI contains pages which are not part of Connect for Life™
 2. New: Address hierarchy shows information about invalid records from the uploaded file
 3. New: Provider account can be created from manage user account page
 4. New: Location management supports cluster and country code attributes
