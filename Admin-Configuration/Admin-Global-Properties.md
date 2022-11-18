@@ -62,12 +62,12 @@ This property is responsible for determining whether captcha should appear on th
 ### google.recaptcha.secret.key
 
 This property is reponsible for storing the captcha secret key. Without this secret key, captcha will not work.
+To obtain the secret key register the website on the Google Recaptcha website [https://www.google.com/recaptcha/admin](https://www.google.com/recaptcha/admin).
 
 ### google.recaptcha.site.key
 
 This property is reponsible for storing captcha site key. Without this site key, captcha will not work.
-
-Site key and Secret Key would be provided when website is registered on Google Recaptcha site [https://www.google.com/recaptcha/admin](https://www.google.com/recaptcha/admin)
+To obtain the site key register the website on the Google Recaptcha website [https://www.google.com/recaptcha/admin](https://www.google.com/recaptcha/admin).
 
 ### google.recaptcha.max.failed.attempts
 
