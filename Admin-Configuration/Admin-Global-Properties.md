@@ -11,7 +11,7 @@
     * [cfl.environment](#cfl-environment)
     * [security.allowedFailedLoginsBeforeLockout](#security-allowedFailedLoginsBeforeLockout)
     * [security.unlockAccountWaitingTime](#security-unlockAccountWaitingTime)
-    * [cfl.captchaEnable](#cfl-captchaEnable)
+    * [cfl.captchaEnable](#cfl-captchaenable)
     * [google.recaptcha.secret.key](#google-recaptcha-secret-key)
     * [google.recaptcha.site.key](#google-recaptcha-site-key)
     * [google.recaptcha.max.failed.attempts](#google-recaptcha-max-failed-attempts)
