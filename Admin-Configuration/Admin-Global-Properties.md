@@ -82,4 +82,4 @@ To obtain the site key register the website on the Google Recaptcha website [htt
 
 ### google.recaptcha.max.failed.attempts
 
-This property is responsible for determining the maximum allowed number of failed attempts in captcha.
+This properhty is responsible for determining the maximum allowed number of failed attempts in captcha. once reached to maximum tries user's IP gets blocked and is unblocked after 4 hours.
