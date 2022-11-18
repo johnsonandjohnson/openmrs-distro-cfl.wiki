@@ -4,6 +4,17 @@
 
 * [Introduction](#introduction)
 * [Manage global properties](#manage-global-properties)
+** [cfl.supportedActorType / cfl.supportedActorType.actorPosition / cfl.supportedActorTypeName](#cfl-supportedactortype-cfl-supportedactortype-actorposition-cfl-supportedactortypename)
+** [cfl.person.attribute.identifier](#cfl-person-attribute-identifier)
+** [cfl.reportingui.reports](#cfl-reportingui-reports)
+** [cfl.person.identifier.source](#cfl-person-identifier-source)
+** [cfl.environment](#cfl-environment)
+** [security.allowedFailedLoginsBeforeLockout](#security-allowedFailedLoginsBeforeLockout)
+** [security.unlockAccountWaitingTime](#security-unlockAccountWaitingTime)
+** [cfl.captchaEnable](#cfl-captchaEnable)
+** [google.recaptcha.secret.key](#google-recaptcha-secret-key)
+** [google.recaptcha.site.key](#google-recaptcha-site-key)
+** [google.recaptcha.max.failed.attempts](#google-recaptcha-max-failed-attempts)
 
 ## Introduction
 
