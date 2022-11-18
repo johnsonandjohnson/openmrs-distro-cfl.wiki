@@ -72,14 +72,14 @@ This property is responsible for determining whether captcha should appear on th
 
 ### google.recaptcha.secret.key
 
-This property is reponsible for storing the captcha secret key. Without this secret key, captcha will not work.
+This property is responsible for storing the captcha secret key. Without this secret key, captcha will not work.
 To obtain the secret key register the website on the Google Recaptcha website [https://www.google.com/recaptcha/admin](https://www.google.com/recaptcha/admin).
 
 ### google.recaptcha.site.key
 
-This property is reponsible for storing captcha site key. Without this site key, captcha will not work.
+This property is responsible for storing the captcha site key. Without this site key, captcha will not work.
 To obtain the site key register the website on the Google Recaptcha website [https://www.google.com/recaptcha/admin](https://www.google.com/recaptcha/admin).
 
 ### google.recaptcha.max.failed.attempts
 
-This properhty is responsible for determining the maximum allowed number of failed attempts in captcha. once reached to maximum tries user's IP gets blocked and is unblocked after 4 hours.
+This property is responsible for determining the maximum allowed number of failed attempts in captcha. Once reached the maximum attempts the user's IP will get blocked for 4 hours.
