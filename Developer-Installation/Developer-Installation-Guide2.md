@@ -20,8 +20,8 @@
 * [Backup the distribution data](#backup-the-distribution-data)
 * [Update the distribution data](#update-the-distribution-data)
 * [Delete the distribution data](#delete-the-distribution-data)
-* [How to login into server container](#how-to-login-into-server-container)
-* [How to manage the docker containers](#how-to-manage-the-docker-containers)
+* [Login into server container](#login-into-server-container)
+* [Manage the docker containers](#manage-the-docker-containers)
 * [Sources](#sources)
 
 ## Introduction
@@ -49,6 +49,7 @@ It is highly recommended to setup Web Application Firewall before the applicatio
 Installation of Docker looks different according to the operating system. To install Docker choose the platform and follow the instructions placed on the official page: [[https://docs.docker.com/get-docker]]
 
 After installation of Docker you should be able to install docker-compose which also depends on the operating system. The installation process is distributed on the following page: [[https://docs.docker.com/compose/install]]
+*docker-compose is included in docker. This paragraph is not correct.*
 
 ### Running Docker on remote cloud
 
@@ -71,6 +72,7 @@ CFL is installed as a unit and this is the reason why the Docker tool was chosen
 To perform the installation process you will need the following things:
 
 * Get the docker-compose.yml file (described in the ‘[Docker compose file](#docker-compose-file)’ section)
+** *There is no such file (docker-compose.yml) in this folder.*
 * Execute the following command: docker-compose up (described in the ‘[Set up distribution](#set-up-distribution)’ section).
 
 More information about that will be described in the following subsections.
@@ -81,7 +83,7 @@ The distribution files are available under the following link: [[https://github.
 
 ### Docker compose file
 
-In the CFL distribution files (cfl/ directory) you can find the main docker-compose.yml which is used to create required distribution modules.
+In the CFL distribution files (cfl/ directory) you can find the main docker-compose.yml *(no such file!)* which is used to create required distribution modules.
 
 	version: '2'
 	
@@ -105,7 +107,7 @@ In the CFL distribution files (cfl/ directory) you can find the main docker-comp
 	volumes:
 		web-data:
 		
-The CFL distribution is based on the reference application distribution. That’s why the configuration is similar to the configuration of refApp distribution. For the distribution several docker compose profiles, which can be used based on preferred configuration, are prepared. Those profiles are defined by the following docker-compose files:
+The CFL distribution is based on the reference application distribution. That’s why the configuration is similar to the configuration of refApp *(is this a specific name of a distribution? If not I would write it full out as is done in the previous sentence)* distribution. For the distribution several docker compose profiles, which can be used based on preferred configuration, are prepared. Those profiles are defined by the following docker-compose files:
 
 * Docker-compose.db.yml - used to host the database in a local environment. Note: important if you don’t intend to use external database
 * Docker-compose.dev.yml - used to run distribution with development mode. More info: [[https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module]]
@@ -115,11 +117,11 @@ The CFL distribution is based on the reference application distribution. That’
 
 ### Docker image file
 
-In the “cfl/web/” directory a file can be found used to prepare the CFL web application docker image.
+In the “cfl/web/” directory a file can be found used to prepare the CFL web application docker image. *(Which file is that? Dockerfile?)*
 
 ### Environment variable - configuration
 
-Most of the environment variables are defined in the “cfl/web/.env” file. Example of values can be found below:
+Most of the environment variables are defined in the “cfl/web/.env” file *(no such file! There is .env.example in folder cfl)*. Example of values can be found below:
 
 	MYSQL_DEV_PORT=3306
 	TOMCAT_DEV_PORT=8080
@@ -132,7 +134,7 @@ Most of the environment variables are defined in the “cfl/web/.env” file. Ex
 	DEV_MODE_DIR=/home/user/cfl
 	DEV_MODE_MODULES=messages
 	
-**Note:** By default the distribution is prepared to work with dockerized Database. In order to change that you have to change the following environment variables:
+**Note:** By default the distribution is prepared to work with dockerized Database. In order to change that you have to change the following environment variables: *(this is also in the next paragraph)*
 
 * DB_HOST
 * DB_USERNAME
@@ -146,7 +148,7 @@ In order to run distribution with RDS you have to change the following environme
 * DB_USERNAME
 * DB_PASSWORD
 
-### Set up distribution
+### Set up distribution *(add "in production mode"?)*
 
 Follow the steps below to set up the cfl distribution:
 
@@ -155,7 +157,7 @@ Follow the steps below to set up the cfl distribution:
 
 		cd cfl/
 	
-3. Make sure that environment variables are set properly (in file “cfl/web/.env”)
+3. Make sure that environment variables are set properly (in file “cfl/web/.env”) *(no such file! There is .env.example in folder cfl)*
 4. Run the following command:
 
 		docker-compose -f docker-compose.yml -f docker-compose.prod.yml -f docker-compose.module-reload.yml up --build -d
@@ -168,7 +170,7 @@ Follow the steps below to set up the cfl distribution:
 	
 6. All required images should be downloaded and build, after that CFL distribution should be accessible under the: [[http://localhost/openmrs]]
 
-### Run in development mode
+### Run in development mode *(Change title into "Set up distribution in development mode"?)*
 
 Follow the steps below to set up the cfl distribution:
 
@@ -197,7 +199,7 @@ Execute the following command to stop the distribution:
 	
 ## Backup the distribution data
 
-The script placed below can be used to create the dump of the database and to copy the OpenMRS configuration files (from .OpenMRS directory). Database user and password can be placed on the top variables. 
+The script placed below can be used to create the dump of the database and to copy the OpenMRS configuration files (from .OpenMRS directory) *(Where is this folder? This one: /usr/local/tomcat/.OpenMRS?)*. Database user and password can be placed on the top variables. 
 
 	#!/bin/bash
 	DB_USER=root
@@ -241,13 +243,13 @@ To delete the distribution data execute the following command:
 
 	docker-compose down -v
 
-Because of the CFL distribution copied modules and related OWA apps into ~/.cfl-dev directory, this directory should be removed. The following line can be used:
+Because of the CFL distribution copied modules and related OWA apps into ~/.cfl-dev directory *(Where is this folder?)*, this directory should be removed. The following line can be used:
 
 	sudo rm -rf ~/.cfl-dev/
 
-## How to login into server container
+## Login into server container
 
-In order to log in into the server you need to know the docker container name or container id. The following command can be used to determine that value:
+In order to login into the server you need to know the docker container name or container id. The following command can be used to determine that value:
 
 	docker ps --filter "name=cfl_web*" -q
 
@@ -263,7 +265,7 @@ Commands above can also be concatenated:
 
 	docker exec -it $(docker ps --filter "name=cfl_web*" -q) bash
 
-## How to manage the docker containers
+## Manage the docker containers
 
 More useful information (and commands) related to docker can be found in the official documentation: [[https://docs.docker.com/engine/reference/commandline/docker]]
 
