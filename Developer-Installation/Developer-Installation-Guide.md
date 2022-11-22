@@ -20,8 +20,8 @@
 * [Backup the distribution data](#backup-the-distribution-data)
 * [Update the distribution data](#update-the-distribution-data)
 * [Delete the distribution data](#delete-the-distribution-data)
-* [How to login into server container](#how-to-login-into-server-container)
-* [How to manage the docker containers](#how-to-manage-the-docker-containers)
+* [Login into server container](#login-into-server-container)
+* [Manage the docker containers](#manage-the-docker-containers)
 * [Sources](#sources)
 
 ## Introduction
@@ -245,9 +245,9 @@ Because of the CFL distribution copied modules and related OWA apps into ~/.cfl-
 
 	sudo rm -rf ~/.cfl-dev/
 
-## How to login into server container
+## Login into server container
 
-In order to log in into the server you need to know the docker container name or container id. The following command can be used to determine that value:
+In order to login into the server you need to know the docker container name or container id. The following command can be used to determine that value:
 
 	docker ps --filter "name=cfl_web*" -q
 
@@ -263,7 +263,7 @@ Commands above can also be concatenated:
 
 	docker exec -it $(docker ps --filter "name=cfl_web*" -q) bash
 
-## How to manage the docker containers
+## Manage the docker containers
 
 More useful information (and commands) related to docker can be found in the official documentation: [[https://docs.docker.com/engine/reference/commandline/docker]]
 
