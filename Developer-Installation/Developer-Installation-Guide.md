@@ -105,10 +105,10 @@ In the CFL distribution files (cfl/ directory) you can find the main docker-comp
 	volumes:
 		web-data:
 		
-The CFL distribution is based on the reference application distribution. That’s why the configuration is similar to the configuration of refApp distribution. For the distribution several docker compose profiles, which can be used based on preferredconfiguration, are prepared. Those profile are defined by the following docker-compose files:
+The CFL distribution is based on the reference application distribution. That’s why the configuration is similar to the configuration of refApp distribution. For the distribution several docker compose profiles, which can be used based on preferred configuration, are prepared. Those profiles are defined by the following docker-compose files:
 
-* Docker-compose.db.yml - used to host the database in a local environment. Note: important if you don’t intend to use external Database
-* Docker-compose.dev.yml  -used to run distribution with development mode. More info: [[https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module]]
+* Docker-compose.db.yml - used to host the database in a local environment. Note: important if you don’t intend to use external database
+* Docker-compose.dev.yml - used to run distribution with development mode. More info: [[https://wiki.openmrs.org/display/docs/Using+the+UI+Framework+in+Your+Module]]
 * Docker-compose.module-reload.yml - used to reload CFL specific modules
 * Docker-compose.override.yml - default port mapping and mode used during development
 * Docker-compose.prod.yml - port mapping recommended for production mode
