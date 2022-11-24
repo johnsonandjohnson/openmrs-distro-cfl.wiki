@@ -364,8 +364,8 @@ _Example:_
 [[/uploads/regForm3.png]]
 
 * **number** - renderers input field where we can enter only number. We can type it manually or using up/down arrows
-_
-Example:_
+
+_Example:_
 ```
 "fields": [
   {
@@ -537,11 +537,11 @@ Consent validation is activated by default, but by the suitable global property 
 
 To access the global property, click “Manage Global Properties” button on the admin panel.
 
-[[/uploads/reg28.png]]
+[[/uploads/int2.11.png]]
 
 Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row.
 
-[[/uploads/reg29.png]]
+[[/uploads/int2.12.png]]
 
 On the edit global property page change the value from “true” to “false” and save it. This action will remove consent validation for both patient and caregiver.
 
