@@ -32,6 +32,7 @@
 * [[Search|Admin-Search]]
 * [[SMS|Admin-SMS]]
 * [[Visits|Admin-Visits]]
+* [[Flags Overview|Flags-Overview]]
 </details>
 
 <details>
