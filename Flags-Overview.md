@@ -39,7 +39,7 @@ We can define which columns we want to display on patient flags overview page. T
 
 These aliases are: **patientIdentifier**, **patientName**, **phoneNumber**, **patientStatus**, **gender**
 
-We can also define labels which we will be displayed in header cells of table. Labels can be whatever we want. Whole configuration of table columns must be included in the same app definition (cfl.patientFlagsOverview) in '_config_' -> '_tableColumns_' section. Each column definiton consist of colon separated label text and columns alias e.g. "Identifier":"patientIdentifier"
+We can also define labels which we will be displayed in header cells of table. Labels can be whatever we want. Whole configuration of table columns must be included in the same app definition (cfl.patientFlagsOverview) in _config_ -> _tableColumns_ section. Each column definiton consist of colon separated label text and columns alias e.g. "Identifier":"patientIdentifier"
 
 The example of whole app definition with configured all possible columns:
 
