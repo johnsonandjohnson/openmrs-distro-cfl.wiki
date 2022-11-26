@@ -32,7 +32,7 @@
 * [[Search|Admin-Search]]
 * [[SMS|Admin-SMS]]
 * [[Visits|Admin-Visits]]
-* [[Patient Flags Overview|Flags-Overview]]
+* [[Patient Flags Overview|Patient-Flags-Overview]]
 </details>
 
 <details>
