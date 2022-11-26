@@ -16,31 +16,22 @@ App definition for patient flags overview page must be named **cfl.patientFlagsO
 
 Definition of app is as follows:
 
-        {
+    {
+        "id": "cfl.patientFlagsOverview",
+        "label": "Patient Flags Overview",
+        "description": "Patient Flags Overview",
+        "extensions": [
+          {
             "id": "cfl.patientFlagsOverview",
+            "extensionPointId": "org.openmrs.cfl.homepageLink",
+            "type": "link",
+            "order": 5,
             "label": "Patient Flags Overview",
-            "description": "Patient Flags Overview",
-            "extensions": [
-              {
-                "id": "cfl.patientFlagsOverview",
-                "extensionPointId": "org.openmrs.cfl.homepageLink",
-                "type": "link",
-                "order": 5,
-                "label": "Patient Flags Overview",
-                "url": "owa/cfl/index.html#/patient-flags-overview",
-                "icon": "icon-calendar"
-              }
-            ],
-            "config": {
-               "tableColumns": {
-                 "Identifier":"patientIdentifier",
-                 "Name":"patientName",
-                 "Phone number":"phoneNumber",
-                 "Status":"patientStatus",
-                 "Gender":"gender"
-                }
-            }
-        }
+            "url": "owa/cfl/index.html#/patient-flags-overview",
+            "icon": "icon-calendar"
+          }
+        ]
+    }
   
 ## How to configure displayed columns
 
@@ -52,21 +43,30 @@ We can also define labels which we will be displayed in header cells of table. L
 
 The example of whole app definition with configured all possible columns:
 
-        {
+    {
+        "id": "cfl.patientFlagsOverview",
+        "label": "Patient Flags Overview",
+        "description": "Patient Flags Overview",
+        "extensions": [
+          {
             "id": "cfl.patientFlagsOverview",
+            "extensionPointId": "org.openmrs.cfl.homepageLink",
+            "type": "link",
+            "order": 5,
             "label": "Patient Flags Overview",
-            "description": "Patient Flags Overview",
-            "extensions": [
-              {
-                "id": "cfl.patientFlagsOverview",
-                "extensionPointId": "org.openmrs.cfl.homepageLink",
-                "type": "link",
-                "order": 5,
-                "label": "Patient Flags Overview",
-                "url": "owa/cfl/index.html#/patient-flags-overview",
-                "icon": "icon-calendar"
-              }
-            ]
+            "url": "owa/cfl/index.html#/patient-flags-overview",
+            "icon": "icon-calendar"
+          }
+        ],
+         "config": {
+           "tableColumns": {
+             "Identifier":"patientIdentifier",
+             "Name":"patientName",
+             "Phone number":"phoneNumber",
+             "Status":"patientStatus",
+             "Gender":"gender"
+            }
         }
+    }
   
   If 'tableColumns' section is not configured then all columns will be displayed by default.
