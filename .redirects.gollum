@@ -21,3 +21,4 @@ User-Report.md: User-Modules/User-Report.md
 Flags-Overview.md: Patient-Flags-Overview.md
 Patient-Flags-Overview.md: Admin-Modules/Admin_Patient-Flags-Overview.md
 Admin-Modules/Admin_Patient-Flags-Overview.md: Admin-Modules/Admin-Patient-Flags-Overview.md
+User-Modules/user-patient-flags.md: User-Modules/user-patient-flags-overview.md
