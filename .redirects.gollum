@@ -19,3 +19,4 @@ User-Core/User-Registration.md: User-Modules/User-Registration.md
 User-Core/User-Search.md: User-Modules/User-Search.md
 User-Report.md: User-Modules/User-Report.md
 Flags-Overview.md: Patient-Flags-Overview.md
+Patient-Flags-Overview.md: Admin-Modules/Admin_Patient-Flags-Overview.md
