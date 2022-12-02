@@ -35,13 +35,13 @@ Definition of app is as follows:
   
 ## How to configure displayed columns
 
-We can define which columns we want to display on patient flags overview page. There is 5 predefined values/columns we can display: patient identifier, patient name, patient phone number, patient status and gender. Each of these values has own valid alias that must be used in configuration if we want to display such value. 
+We can define which columns we want to display on the patient flags overview page. There are 5 predefined values/columns we can display: patient identifier, name, phone number, status and gender. Each of these values have their own valid alias that must be used in the configuration if we want to display such value. 
 
 These aliases are: **patientIdentifier**, **patientName**, **phoneNumber**, **patientStatus**, **gender**
 
-We can also define labels which we will be displayed in header cells of table. Labels can be whatever we want. Whole configuration of table columns must be included in the same app definition (cfl.patientFlagsOverview) in _config_ -> _tableColumns_ section. Each column definiton consist of colon separated label text and columns alias e.g. "Identifier":"patientIdentifier"
+We can also define labels which will be displayed in the header of the table. Labels can be whatever we want. The whole configuration of table columns must be included in the same app definition (cfl.patientFlagsOverview) in the _config_ -> _tableColumns_ section. Each column definiton consist of a colon separated label text and columns alias e.g. "Identifier":"patientIdentifier".
 
-The example of whole app definition with configured all possible columns:
+Here is an example of an app definition with all possible columns configured:
 
     {
         "id": "cfl.patientFlagsOverview",
@@ -69,4 +69,4 @@ The example of whole app definition with configured all possible columns:
         }
     }
   
-  If 'tableColumns' section is not configured then all columns will be displayed by default.
+If the 'tableColumns' section is not configured, then all columns will be displayed by default.
