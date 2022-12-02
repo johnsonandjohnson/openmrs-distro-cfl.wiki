@@ -55,6 +55,7 @@
 * [[Reports|User-Report]]
 * [[Search|User-Search]]
 * [[Visits|User-Visits]]
+* [[Patient Flags Overview|User-patient-flags-overview]]
 </details>
 
 **DEVELOPER GUIDE**
