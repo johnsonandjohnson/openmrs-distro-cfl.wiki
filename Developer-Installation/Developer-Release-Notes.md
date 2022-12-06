@@ -395,6 +395,14 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.com/johnsonandjohnson/openmrs-module-sms)
 
+#### 1.2.10
+_Maintenance release_
+
+#### 1.2.9
+1. Fix: SMS provider template generates wrong content type
+2. Fix: Made SMS module compatible with Spring 5
+3. Add: AdHoc SMS APIs and periodic scheduling of SMS based on reporting Data Set result
+
 #### 1.2.8
 1. Fix: SMS which failed to be sent becasue of provider error are not resend
 2. Add: New API for scheduling Adhoc SMS
