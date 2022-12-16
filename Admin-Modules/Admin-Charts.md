@@ -205,7 +205,7 @@ So only users with **Configure Charts** privilege will see link to Charts config
 
 ## Access to Charts visualization page
 
-To protect access to Charts configuration page from unauthorized users we have to include appropriate privelege in app definition. This privelege is named **View Charts**.
+To protect access to Charts visualization page from unauthorized users we have to include appropriate privelege in app definition. This privelege is named **View Charts**.
 
 Configuration of 'Visualization' tile on Home page page may look like this:
 
