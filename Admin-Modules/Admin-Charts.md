@@ -197,4 +197,12 @@ We can configure which charts will be visible for which user roles. How to do it
 
 [[/uploads/chartPermissions1.png]]
 
-4. After that save configuration. From this moment chart will be only visible for users who have roles configured in 3. point. 
+After that save configuration. From this moment chart will be only visible for users who have roles configured in 3. point. 
+
+Example:
+
+[[/uploads/chartPermissions2.png]]
+
+Based on screen above only users with 'Privilege Level: Analyst' and 'Privilege Level: Doctor' roles will be able to see this chart. 
+
+If we leave this multiselect field empty then all users will be able to see this chart. 
