@@ -211,6 +211,10 @@ Configuration of 'Visualization' tile on Home page page may look like this:
 
 [[/uploads/chartsVisualizationPage1.png]]
 
+The result of this configuration is:
+
+[[/uploads/chartsVisualizationPage2.png]]
+
 So only users with **View Charts** privilege will see this tile on Home page.
 
 ## Configure permissions for charts
