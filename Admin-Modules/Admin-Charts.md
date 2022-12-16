@@ -11,6 +11,8 @@
 * [Manage Data Visualization](#manage-data-visualization)
     * [An example of data visualization in a line chart](#an-example-of-data-visualization-in-a-line-chart)
     * [An example of data visualization in a bar chart](#an-example-of-data-visualization-in-a-bar-chart)
+* [Access to Charts configuration page](#access-to-charts-configuration-page)
+* [Access to Charts visualization page](#access-to-charts-visualization-page)
 * [Configure permissions for charts](#configure-permissions-for-charts)
 
 ## Uuid of the report
@@ -186,6 +188,30 @@ The Manage Data Visualization page maps the configuration of your reports from M
 ### An example of data visualization in a bar chart
 
 [[/uploads/Bar_Chart_Visualization.png]]
+
+## Access to Charts configuration page
+
+To protect access to Charts configuration page from unauthorized users we have to include appropriate privelege in app definition. This privelege is named **Configure Charts**.
+
+Configuration of 'Report Visualization' section in 'Configure Metadata' page may look like this:
+
+[[/uploads/chartsConfigurationPage1.png]]
+
+The result of this configuration is:
+
+[[/uploads/chartsConfigurationPage2.png]]
+
+So only users with **Configure Charts** privilege will see link to Charts configuration page.
+
+## Access to Charts visualization page
+
+To protect access to Charts configuration page from unauthorized users we have to include appropriate privelege in app definition. This privelege is named **View Charts**.
+
+Configuration of 'Visualization' tile on Home page page may look like this:
+
+[[/uploads/chartsVisualizationPage1.png]]
+
+So only users with **View Charts** privilege will see this tile on Home page.
 
 ## Configure permissions for charts
 
