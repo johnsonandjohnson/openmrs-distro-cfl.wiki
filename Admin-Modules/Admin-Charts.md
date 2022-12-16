@@ -11,6 +11,7 @@
 * [Manage Data Visualization](#manage-data-visualization)
     * [An example of data visualization in a line chart](#an-example-of-data-visualization-in-a-line-chart)
     * [An example of data visualization in a bar chart](#an-example-of-data-visualization-in-a-bar-chart)
+* [Configure permissions for charts](#configure-permissions-for-charts)
 
 ## Uuid of the report
 To configure the report for data visualization (charts), you need to know the report's uuid.
@@ -185,3 +186,15 @@ The Manage Data Visualization page maps the configuration of your reports from M
 ### An example of data visualization in a bar chart
 
 [[/uploads/Bar_Chart_Visualization.png]]
+
+## Configure permissions for charts
+
+We can configure which charts will be visible for which user roles. How to do it?:
+
+1. Go to the Charts configuration page.
+2. Expand report section.
+3. Select roles for which given chart will be shown. You can do it in _Visible for user roles (leave empty for all)_ multiselect field.
+
+[[/uploads/chartPermissions1.png]]
+
+4. After that save configuration. From this moment chart will be only visible for users who have roles configured in 3. point. 
