@@ -69,6 +69,7 @@ This property is responsible for determining the amount of time (in minutes) tha
 ### cfl.captchaEnable
 
 This property is responsible for determining whether captcha should appear on the login page or not.
+**Note:** Enabling captcha without adding the global properties for the secret key and the site key will block everyone, including the admin, from logging in. Make sure this doesn't happen.
 
 ### google.recaptcha.secret.key
 
