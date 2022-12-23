@@ -6,3 +6,4 @@
 * [[How to create new charts on the patient dashboard?|Admin-FAQ-How-to-create-new-charts-on-the-patient-dashboard]]
 * [[How to use Metadata sharing?|Admin-FAQ-How-to-use-Metadata-sharing]]
 * [[How to add and configure the programs widget?|Admin-FAQ-How-to-add-and-configure-the-programs-widget]]
+* [[What to do if I can't login anymore and get a message about Captcha?|Admin-FAQ-What-to-do-if-I-cant-login-anymore-and-get-a-message-about-Captcha]]
