@@ -437,7 +437,7 @@ _Example:_
 ]
 ```
 
-* **time** - renderers time picker (hours 0-23, minutes 0-59). There is no specific additional configuration for this input type
+* **time** - renderers time picker (hours 0-23, minutes 0-59). We can specify default time which will be prefilled by default using 'defaultValue' property.
 
 _Example:_
 ```
@@ -446,11 +446,12 @@ _Example:_
     "name":"Best contact time",
     "type":"time",
     "label": "Best Contact Time"
+    "defaultValue": "09:00"
   }
 ]
 ```
 
-[[/uploads/regForm7.png]]
+[[/uploads/regForm7_2.png]]
 
 * **static** - adds hidden input field with preconfigured static value. It allows to set properties of Patient in background, without user's involvement. For example, when you don't want to collect Patient names, you can use static field to set 'NA' as patient name. Another example, would be setting a value of Person Attribute which configures patient's vaccination schedule in a system where there is only one schedule.
 
