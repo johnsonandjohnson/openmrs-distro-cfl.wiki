@@ -3,6 +3,7 @@
 ## Table of contents
 
 * [Distributions](#distributions)
+    * [Release 6](#release-6)
     * [Release 5](#release-5)
     * [Release 4](#release-4)
     * [Release 3](#release-3)
@@ -18,6 +19,80 @@
     * [Visits](#visits)
 
 ## Distributions
+
+### Release 6
+
+#### Changes
+
+1. Added new configuration field to Charts module like filterBy and userRoles. Charts can be displayed only for user with appropriate roles
+2. Added captcha feature on login page
+3. Added Patient Flags Overview page
+4. Possibility of multiple registration forms based on user location
+5. Configurable hiding/showing gender/age in patient header
+6. Added default value to time input field
+7. Set default location in registration form
+8. Added some new translations
+9. Made modules compatible with OpenMRS v2.4
+10. Fixed multiple recalls creation
+11. Added extra info pop-up when visit is scheduled
+12. Upgrade Tomcat server to version 8.5
+
+#### Connect for Life modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	Callflows module	|	callflows	|	1.1.11	|
+|	CfL Charts Module	|	cflcharts	|	1.1.0	|
+|	CfL Config Module	|	cfl	|	1.4.0	|
+|	CfL Core Module	|	cflcore	|	1.10.0	|
+|	CfL OWA	|	cfl-owa	|	1.8.0	|
+|	ETL Lite	|	etllite	|	1.1.10	|
+|	Messages module	|	messages	|	1.6.0	|
+|	SMS module	|	sms	|	1.2.11	|
+|	Visits Module	|	visits	|	1.4.0	|
+
+#### OpenMRS modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
+|	Admin UI Module	|	adminui	|	1.3.0	|
+|	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
+|	App Framework Module	|	appframework	|	2.15.0-SNAPSHOT	|
+|	App UI Module	|	appui	|	1.13.0-SNAPSHOT	|
+|	Attachments	|	attachments	|	2.4.0	|
+|	Calculation	|	calculation	|	1.2	|
+|	Core Apps Module	|	coreapps	|	1.29.0	|
+|	Data Exchange Module	|	dataexchange	|	1.3.4	|
+|	EMR API Module	|	emrapi	|	1.29.0-SNAPSHOT	|
+|	Event Module	|	event	|	2.9.0-SNAPSHOT	|
+|	FHIR Module	|	fhir	|	1.20.0	|
+|	Form Entry App Module	|	formentryapp	|	1.4.2	|
+|	HTML Form Entry	|	htmlformentry	|	4.0.0	|
+|	HTML Form Entry UI Framework Integration Module	|	htmlformentryui	|	2.0.0-SNAPSHOT	|
+|	HTML Widgets	|	htmlwidgets	|	1.10.0	|
+|	ID Generation	|	idgen	|	4.5.0	|
+|	Legacy UI Module	|	legacyui	|	1.6.0	|
+|	Location Based Access Control	|	locationbasedaccess	|	0.3.0-SNAPSHOT	|
+|	Metadata Deploy	|	metadatadeploy	|	1.11.0	|
+|	Metadata Mapping	|	metadatamapping	|	1.3.4	|
+|	Metadata Sharing	|	metadatasharing	|	1.6.0	|
+|	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
+|	Open Web Apps Module	|	owa	|	1.10.0	|
+|	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
+|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Provider Management Module	|	providermanagement	|	2.10.0	|
+|	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
+|	Registration Core Module	|	registrationcore	|	1.9.0	|
+|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
+|	Reporting REST	|	reportingrest	|	1.11.0	|
+|	Reporting UI Module	|	reportingui	|	1.6.0	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
+|	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
+|	UI Library Module	|	uilibrary	|	2.0.6	|
 
 ### Release 5
 
