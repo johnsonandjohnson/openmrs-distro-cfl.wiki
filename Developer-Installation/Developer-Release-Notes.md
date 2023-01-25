@@ -192,10 +192,17 @@
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://github.com/johnsonandjohnson/openmrs-module-callflows)
 
-#### 1.1.10
+#### 1.1.12
 _Maintenance release_
 
-#### 1.1.9
+#### 1.1.11 (CfL v6.0)
+1. Fix: Fixed some checkmarx issues
+2. Fix: Restored checkmarx issues from above point because of some UI problems
+
+#### 1.1.10
+1. New: Removed one email from Jenkins file config
+
+#### 1.1.9 (CfL v5.0)
 1. Fix: Callflows fails to schedule a call when a maximum concurrent calls limit is reached
 3. New: Various code quality improvements
 
@@ -217,8 +224,17 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
 
-#### 1.0.1
+#### 1.1.1
 _Maintenance release_
+
+#### 1.1.0 (CfL v6.0)
+1. New: Added new fields to configuration page (filterBy, userRoles)
+2. New: Displaying charts based on configured permissions
+3. New: Changed landing page after saving the configuration
+4. New: Added breadcrumbs to charts pages
+
+#### 1.0.1 (CfL v5.0)
+1. Moved some components from external source to Charts repo itself
 
 #### 1.0.0
 1. New: Configurable report charts extracted from Cfl OWA
@@ -227,7 +243,21 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
 
-#### 1.3.5
+#### 1.4.1
+_Maintenance release_
+
+#### 1.4.0 (CfL v6.0)
+1. New: Overwritten OpenMRS legacy UI exception page
+2. New: Added Patient Flags overview app
+3. New: Iplemented captcha on login page
+4. New: Added 'Project' location attribute type
+5. New: Replaced user app extensions on home page with project specific extensions
+6. New: Made module compatible with OpenMRS 2.4
+7. New: Added some translations
+8. Fix: Fixed not visible selected date in date picker in html forms
+9. Fix: Fixed some SonarQube issues
+
+#### 1.3.5 (CfL v5.0)
 1. Fix: Content-Security-Policy HTTP header should now allow 'data:' URLs for images and fonts 
 
 #### 1.3.4
@@ -267,7 +297,24 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.c
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://github.com/johnsonandjohnson/openmrs-module-cfl-core)
 
-#### 1.9.3
+#### 1.10.1
+_Maintenance release_
+
+#### 1.10.0 (CfL v6.0)
+
+1. New: Added visit time to cfl.vaccines information
+2. New: Saving patient location in the background if not present in registration form
+3. Fix: Skipping creating new best contact time if already exits
+4. Fix: Fixed creating duplicated visits when visit note is submitted
+5. New: Added backend for Flags Overview page
+6. New: Added endpoint for fetching only register and and find patient/caregiver apps
+7. New: Made module compatible with OpenMRS 2.4 
+8. New: Added GPs for showing/hiding age and gender in patient header
+9. New: Added some translations
+10. Fix: Fixed one of failing liquibase changeset
+11. Fix: Fixed SonarQube issues
+
+#### 1.9.3 (CfL v5.0)
 1. New: Registration form UI allows to have OpenMRS Identifier (the main identifier of patient) as input field.
 2. New: CfL can now create Message Patient templates automatically after patient's registration. It allows to have messages sent to patients already after registartion, without any other action from user.
 
@@ -303,10 +350,22 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://git
 
 Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/johnsonandjohnson/openmrs-owa-cfl)
 
-#### 1.7.8
+#### 1.8.1
 _Maintenance release_
 
-#### 1.7.7
+#### 1.8.0 (CfL v6.0)
+1. New: Set default location in registration form
+2. New: Getting address fields from address hierarchy configuration
+3. New: Implemented Patient Flags Overview page
+4. New: Using specific apps for registration and finding patient/caregiver based on user location
+5. New: Added some translations
+6. New: Added GPs for showing/hiding age and gender in patient header
+7. New: Made displayed columns configurable on Patient Flags Overview page
+8. Fix: Fixed translations in registration form when labels are empty
+9. New: Added default value option to time input field
+10. New: Changed landing page after removing the patient
+
+#### 1.7.7 (CfL v5.0)
 1. Fix: Now, relationship input on registration form allows to delete the last relationship.
 2. New: Registration form allows to have hidden fields with static values. This allows to set the same name, gender, location or any other person attribute for all patients registered in the system.
 
@@ -346,10 +405,17 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://github.com/johnsonandjohnson/openmrs-module-etllite)
 
-#### 1.1.9
+#### 1.1.11
 _Maintenance release_
 
-#### 1.1.8
+#### 1.1.10 (CfL v6.0)
+1. Fix: Fixed checkmarx issues
+2. New: Made module compatible with OpenMRS 2.4
+
+#### 1.1.9
+1. New: Removed email from Jenkins config file
+
+#### 1.1.8 (CfL v5.0)
 1. New: Various code quality improvements
 
 #### 1.1.7 (CfL v4.0)
@@ -367,10 +433,20 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://github.com/johnsonandjohnson/openmrs-module-messages)
 
-#### 1.5.9
+#### 1.6.1
 _Maintenance release_
 
-#### 1.5.8
+#### 1.6.0 (CfL v6.0)
+1. Fix: Fixed checkmarx issues
+2. Fix: Fixed error when Manage Messages page is saved successfully
+3. New: Added some translations
+4. New: Added GPs for showing/hiding age and gender in patient header
+5. Fix: Fixed multiple recalls creation
+
+#### 1.5.9
+1. New: Removed email from Jenkins config file
+
+#### 1.5.8 (CfL v5.0)
 1. Fix: For some cases messages are delivered after best contact time
 2. Fix: Invalid Best contact time of a patient, breaks messages service for all other patients
 
@@ -395,8 +471,15 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.com/johnsonandjohnson/openmrs-module-sms)
 
-#### 1.2.10
+#### 1.2.12
 _Maintenance release_
+
+#### 1.2.11 (CfL v6.0)
+1. New: Excluding SMS incoming and statues endpoints from SMS authorization filter
+2. Fix: Fixed checkmarx issues
+
+#### 1.2.10
+1. Fix: Fixed inconsistent unit test
 
 #### 1.2.9
 1. Fix: SMS provider template generates wrong content type
@@ -407,7 +490,7 @@ _Maintenance release_
 1. Fix: SMS which failed to be sent becasue of provider error are not resend
 2. Add: New API for scheduling Adhoc SMS
 
-#### 1.2.7
+#### 1.2.7 (CfL v5.0)
 1. Fix: Long messages which are split into smaller don't work with some providers
 
 #### 1.2.6
@@ -431,7 +514,18 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://github.com/johnsonandjohnson/openmrs-module-visits)
 
-#### 1.3.8
+#### 1.4.1
+_Maintenance release_
+
+#### 1.4.0 (CfL v6.0)
+1. New: Added extra info pop-up when visit is scheduled
+2. New: Added some translations
+3. New: Added GPs for showing/hiding age and gender in patient header
+4. Fix: Fixed displayed number of records shown in Visit Overview page
+5. New: Refreshing manage visits page after updating the visit
+6. Fix: Fixed order of visits displayed in visits widget on patient dashboard
+
+#### 1.3.8 (CfL v5.0)
 1. New: Visit status bulk change feature
 
 #### 1.3.7
