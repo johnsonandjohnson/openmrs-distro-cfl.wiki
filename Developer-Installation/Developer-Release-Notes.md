@@ -24,18 +24,18 @@
 
 #### Changes
 
-1. Added new configuration field to Charts module like filterBy and userRoles. Charts can be displayed only for user with appropriate roles
-2. Added captcha feature on login page
-3. Added Patient Flags Overview page
-4. Possibility of multiple registration forms based on user location
-5. Configurable hiding/showing gender/age in patient header
-6. Added default value to time input field
-7. Set default location in registration form
-8. Added some new translations
-9. Made modules compatible with OpenMRS v2.4
-10. Fixed multiple recalls creation
-11. Added extra info pop-up when visit is scheduled
-12. Upgrade Tomcat server to version 8.5
+1. Added new configuration field to Charts module like filterBy and userRoles. Charts can be displayed only for users with appropriate roles.
+2. Added captcha feature on login page.
+3. Added Patient Flags Overview page.
+4. Possibility of multiple registration forms based on user location.
+5. Configurable hiding/showing gender/age in patient header.
+6. Added default value to time input field.
+7. Set default location in registration form.
+8. Added some new translations.
+9. Made modules compatible with OpenMRS v2.4.
+10. Fixed multiple recalls creation.
+11. Added extra info pop-up when visit is scheduled.
+12. Upgrade Tomcat server to version 8.5.
 
 #### Connect for Life modules
 
