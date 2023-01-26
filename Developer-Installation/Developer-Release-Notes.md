@@ -36,6 +36,7 @@
 10. Fixed multiple recalls creation.
 11. Added extra info pop-up when visit is scheduled.
 12. Upgrade Tomcat server to version 8.5.
+13. Various small fixes and code quality improvements.
 
 #### Connect for Life modules
 
