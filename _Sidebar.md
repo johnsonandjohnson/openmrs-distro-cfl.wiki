@@ -48,6 +48,7 @@
 
 * [[Allergies|User-Allergies]]
 * [[Conditions|User-Conditions]]
+* [[Charts|User-Charts]]
 * [[Dashboards|User-Dashboards]]
 * [[Messages|User-Messages]]
 * [[Programs|User-Programs]]
