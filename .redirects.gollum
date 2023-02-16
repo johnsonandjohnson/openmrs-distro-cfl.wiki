@@ -23,3 +23,4 @@ Patient-Flags-Overview.md: Admin-Modules/Admin_Patient-Flags-Overview.md
 Admin-Modules/Admin_Patient-Flags-Overview.md: Admin-Modules/Admin-Patient-Flags-Overview.md
 User-Modules/user-patient-flags.md: User-Modules/user-patient-flags-overview.md
 Admin-FAQ/What to do if I can't login anymore and get a message about Captcha?.md: Admin-FAQ/Admin-FAQ-What-to-do-if-I-cant-login-anymore-and-get-a-message-about-Captcha.md
+User-Modules/user-patient-flags-overview.md: User-Modules/User-patient-flags-overview.md
