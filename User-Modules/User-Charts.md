@@ -60,10 +60,10 @@ For a user with System Developer role (usually only admin) all locations in the 
 
 #### Example configuration with SQL Data Set
 
-1. The SQL Data Set must have locationIds parameter. Actually, at this step the name doesn't metter yet, but it's good to have it consistant. Some entities in OpenMRS reference Locations directly (like Visit), others indirectly (like Patient has a reference to PatientIdentifer which references Location), it's up to the author of the SQL Data Set to properly implement the filter. Below example shows SQL query with Patients filtered by their location, take note the SQL's IN operator is used.
+1. The SQL Data Set must have locationIds parameter. Actually, at this step the name doesn't metter yet, but it's good to have it consistant. Some entities in OpenMRS reference Locations directly (like Visit), others indirectly (like Patient has a reference to PatientIdentifer which references Location), it's up to the author of the SQL Data Set to properly implement the filter. Example below shows an SQL query with Patients filtered by their location, take note the SQL's IN operator is used.
 [[/uploads/Chart_Visualization_locationbased_sqldataset.png]]
 
-2. When creating Report Defintion, you need to create a parameter with exact name: locationIds.
+2. When creating Report Defintion, you need to create a parameter with the exact name: locationIds.
 [[/uploads/Chart_Visualization_locationbased_report.png]]
 
 3. Also remember to properly map parameter from Report Definition to parameter in the Data Set.
