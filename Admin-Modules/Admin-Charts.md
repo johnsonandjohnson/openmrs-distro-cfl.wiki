@@ -11,6 +11,7 @@
 * [Access to Charts configuration page](#access-to-charts-configuration-page)
 * [Access to Charts visualization page](#access-to-charts-visualization-page)
 * [Configure permissions for charts](#configure-permissions-for-charts)
+* [Location-based chart data](#location-based-chart-data)
 
 ## Uuid of the report
 To configure the report for data visualization (charts), you need to know the report's uuid.
@@ -193,3 +194,25 @@ Example:
 Based on screen above only users with 'Privilege Level: Analyst' and 'Privilege Level: Doctor' roles will be able to see this chart. 
 
 If we leave this multiselect field empty then all users will be able to see this chart. 
+
+## Location-based chart data
+
+The source of chart's data is an OpenMRS report. It is possible to create seperate reports, and charts, for different locations, and using role-based access to show the charts only to the specific users, but it might not be most convenient. 
+The charts module provides a way to make a single chart with a single report, that shows data from the user's login location only.
+
+To allow charts module to show only data from user's login location, the chart's report must have a location filter. 
+The location filter must be named **locationIds** and must support a set of values.
+
+The charts module ensures that the location filter is set with user's login location. 
+For a user with System Developer role (usually only admin) all locations in the system are set, meaning System Developer will see all data.
+
+### Example configuration with SQL Data Set
+
+1. The SQL Data Set must have locationIds parameter. Actually, at this step the name doesn't metter yet, but it's good to have it consistant. Some entities in OpenMRS reference Locations directly (like Visit), others indirectly (like Patient has a reference to PatientIdentifer which references Location), it's up to the author of the SQL Data Set to properly implement the filter. Example below shows an SQL query with Patients filtered by their location, take note the SQL's IN operator is used.
+[[/uploads/Chart_Visualization_locationbased_sqldataset.png]]
+
+2. When creating Report Defintion, you need to create a parameter with the exact name: **locationIds**.
+[[/uploads/Chart_Visualization_locationbased_report.png]]
+
+3. Also remember to properly map parameter from Report Definition to parameter in the Data Set.
+[[/uploads/Chart_Visualization_locationbased_report_map.png]]
