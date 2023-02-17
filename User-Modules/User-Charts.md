@@ -49,8 +49,8 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 ### Location-based chart data
 
-The source of chart's data is an OpenMRS report. It is possible to create seperate reports, and charts, for different locations, and using role-based limitations show the charts only to the specific users, but it might not be most convenient. 
-The charts module provides a way to make a single chart with a single related report, that shows data depending on the user's login location.
+The source of chart's data is an OpenMRS report. It is possible to create seperate reports, and charts, for different locations, and using role-based access to show the charts only to the specific users, but it might not be most convenient. 
+The charts module provides a way to make a single chart with a single report, that shows data from the user's login location only.
 
 To allow charts module to show only data from user's login location, the chart's report must have a location filter. 
 The location filter must be named **locationIds** and must support a set of values.
