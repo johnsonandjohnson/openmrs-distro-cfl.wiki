@@ -13,13 +13,8 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 ### Configuration
 
-1. From Home page enter Configure Metadata.
-
-	[[/uploads/Configure_Metadata.png]]
-
-2. Then enter Manage Data Visualization in CFL section.
-
-	[[/uploads/Configure_Metadata_CFL_Section-v2.png]]
+1. From Home page enter Visualization
+[[/uploads/Configure_Metadata_CFL_Section-v2.png]]
 
 3. Each tab corresponds to the chart that has been configured.
 
