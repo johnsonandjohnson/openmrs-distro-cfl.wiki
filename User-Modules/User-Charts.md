@@ -14,28 +14,27 @@ The Manage Data Visualization page maps the configuration of your reports from M
 ### Configuration
 
 1. From Home page enter Visualization
-
 [[/uploads/Configure_Metadata_CFL_Section-v3.png]]
 
-3. Each tab corresponds to the chart that has been configured.
+2. Each tab corresponds to the chart that has been configured.
 
-4. Each chart has:
+3. Each chart has:
 	* Title in the middle of the page
 	* The legend on the right, where you can filter the data
 	* X and Y scale
 	* Description, if provided
-5. A bar chart:
+4. A bar chart:
 	* Filter on the X scale, there is a selection for this with options at the top of the page
 	* The sum of the data is displayed above each bar
-6. The line chart has a table summarizing the data from the chart.
+5. The line chart has a table summarizing the data from the chart.
 
 	[[/uploads/LIne_Chart_Matrix_Table.png]]
 
-7. The chart should show data related to the selected filters, unless the selected filters are mutually exclusive (no data) then the graph shows all data as when first loaded.
+6. The chart should show data related to the selected filters, unless the selected filters are mutually exclusive (no data) then the graph shows all data as when first loaded.
 
-8. The return button takes you to the previous page.
+7. The return button takes you to the previous page.
 
-9. The download csv button allows you to download a csv file with the data that is mapped on the chart with active filters.
+8. The download csv button allows you to download a csv file with the data that is mapped on the chart with active filters.
 
 ### An example of data visualization in a line chart
 
