@@ -10,7 +10,7 @@
     * [Flow and content of messages](#flow-and-content-of-messages)
     * [Add messages types](#add-message-types)
     * [Consent validation](#consent-validation)
-* [Adhoc messages](#ad-hoc-messages)
+* [Ad hoc messages](#ad-hoc-messages)
     * [Parameters](#parameters)
     * [Target patients](#target-patients)
 * [Responsive messages](#responsive-messages)
