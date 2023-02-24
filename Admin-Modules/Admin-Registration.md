@@ -607,6 +607,7 @@ The above process can be applied to caregiver registration app as well. In case 
 ## Custom elements in Confirm section
 
 User can also define some custom elements in 'Confirm' section. Those elements are displayed between main section and buttons. On this moment only **checkbox** with corresponding label is supported. 
+
 Example:
 
 [[/uploads/confirmSection1.png]]
