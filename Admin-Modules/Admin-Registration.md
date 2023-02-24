@@ -614,6 +614,8 @@ Example:
 
 Required fields (with red asterisk symbol) must be checked to be able to register a patient, otherwise the 'Confirm' button is disabled.
 
+Those fields are only visible during registration. When editing a patient's profile, fields are not displayed.
+
 To configure those fields, we have to add following section to registration form app definition:
 
     "confirmPageCustomElements":[
