@@ -10,6 +10,7 @@
 * [Consent validation](#consent-validation)
 * [Patient identifiers](#patient-identifiers)
 * [Specific registration app based on location](#specific-registration-app-based-on-location)
+* [Custom elements in Confirm section](#custom-elements-in-confirm-section)
 
 ## Introduction
 
@@ -602,3 +603,47 @@ From now, this specfic registration app will be displayed for users who logged i
 If the location does not have this property set, then the default registration form (cflui.registerPatient) will be displayed.
 
 The above process can be applied to caregiver registration app as well. In case of caregiver registration, the app name must consist of main part **cflui.registerCaregiver**, dot(**.**) and suffix which is a **project name** e.g. "cflui.registerCaregiver.XYZ".
+
+## Custom elements in Confirm section
+
+User can also define some custom elements in 'Confirm' section. Those elements are displayed between main section and buttons. On this moment only **checkbox** with corresponding label is supported. 
+Example:
+
+[[/uploads/confirmSection1.png]]
+
+Required fields (with red asterisk symbol) must be checked to be able to register a patient, otherwise the 'Confirm' button is disabled.
+
+To configure those fields, we have to add following sections to registration form app definition:
+
+"confirmPageCustomElements":[
+   {
+      "name":"DoctorConsent1",
+      "label":"Some text 1",
+      "required":false
+   },
+   {
+      "name":"DoctorConsent2",
+      "label":"Some text 2",
+      "required":true
+   },
+   {
+      "name":"DoctorConsent3",
+      "label":"Some text 3",
+      "required":false
+   },
+   {
+      "name":"DoctorConsent4",
+      "label":"Some text 4",
+      "required":true
+   },
+   {
+      "name":"DoctorConsent5",
+      "label":"Some text 5",
+      "required":false
+   }
+]
+
+It is simple JSON array containing objects. Each object consist of three fields:
+* name - name of person attribute where value (true/false/empty) will be saved
+* label - translation key or plain text that will be used for displaying text next to the corresponding checkbox
+* required - determines if field is required to continue registration
