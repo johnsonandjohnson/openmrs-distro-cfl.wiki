@@ -613,35 +613,35 @@ Example:
 
 Required fields (with red asterisk symbol) must be checked to be able to register a patient, otherwise the 'Confirm' button is disabled.
 
-To configure those fields, we have to add following sections to registration form app definition:
+To configure those fields, we have to add following section to registration form app definition:
 
-"confirmPageCustomElements":[
-   {
-      "name":"DoctorConsent1",
-      "label":"Some text 1",
-      "required":false
-   },
-   {
-      "name":"DoctorConsent2",
-      "label":"Some text 2",
-      "required":true
-   },
-   {
-      "name":"DoctorConsent3",
-      "label":"Some text 3",
-      "required":false
-   },
-   {
-      "name":"DoctorConsent4",
-      "label":"Some text 4",
-      "required":true
-   },
-   {
-      "name":"DoctorConsent5",
-      "label":"Some text 5",
-      "required":false
-   }
-]
+    "confirmPageCustomElements":[
+       {
+          "name":"DoctorConsent1",
+          "label":"Some text 1",
+          "required":false
+       },
+       {
+          "name":"DoctorConsent2",
+          "label":"Some text 2",
+          "required":true
+       },
+       {
+          "name":"DoctorConsent3",
+          "label":"Some text 3",
+          "required":false
+       },
+       {
+          "name":"DoctorConsent4",
+          "label":"Some text 4",
+          "required":true
+       },
+       {
+          "name":"DoctorConsent5",
+          "label":"Some text 5",
+          "required":false
+       }
+    ]
 
 It is simple JSON array containing objects. Each object consist of three fields:
 * name - name of person attribute where value (true/false/empty) will be saved
