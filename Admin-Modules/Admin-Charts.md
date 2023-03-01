@@ -131,13 +131,15 @@ Manage Data Visualization Configuration page is used to configure selected repor
 
 9. Inputs with margins and colors, pre-filled with the possibility of changing.
 
-10. The add new report button creates a new, empty section for the next report to select and configure.
+10. Switch button 'Allow user to show table under the graph' allows admin to decide if table under the graph will be shown for user.
 
-11. Blank or incomplete report cannot be saved.
+11. The add new report button creates a new, empty section for the next report to select and configure.
 
-12. The return button takes you to the previous page without saving your configuration.
+12. Blank or incomplete report cannot be saved.
 
-13. The save button saves the configuration if all fields except the description are filled, otherwise an error message appears and empty fields are highlighted.
+13. The return button takes you to the previous page without saving your configuration.
+
+14. The save button saves the configuration if all fields except the description are filled, otherwise an error message appears and empty fields are highlighted.
 
 ### An example of a line chart configuration
 
