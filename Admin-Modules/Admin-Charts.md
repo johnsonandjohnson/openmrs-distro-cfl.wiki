@@ -141,11 +141,11 @@ Manage Data Visualization Configuration page is used to configure selected repor
 
 ### An example of a line chart configuration
 
-[[/uploads/Line_Chart_Configuration_Example.png]]
+[[/uploads/Line_Chart_Configuration_Example_v2.png]]
 
 ### An example of a bar chart configuration
 
-[[/uploads/Bar_Chart_Configuration_Example.png]]
+[[/uploads/Bar_Chart_Configuration_Example_v2.png]]
 
 ## Access to Charts configuration page
 
