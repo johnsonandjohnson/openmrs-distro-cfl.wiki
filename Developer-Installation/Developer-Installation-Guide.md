@@ -274,9 +274,9 @@ Connect for Life platform is largely focused on messaging interaction with patie
 
 In that case it is highly recommended to change interval of this job to up to few minutes at most e.g. 5 minutes. To do it go to the 'System Adminstration' -> 'Advanced Administration -> 'Manage Scheduler' -> Find '**Message Deliveries Job Task**' and click it -> Go to 'Schedule' tab -> Set 5 minutes in 'Repeat interval' field -> Click 'Save' button. 
 
-Important thing here is that this change is valid only during current application runtime. When app is restarted then repeat interval value is set to default value which is defined in **messages.messageDeliveryJobInterval** global property, so the best will be setting this property to proper value after the application is launched for the first time. 
+Important thing here is that this change is valid only during current application runtime. When app is restarted then repeat interval value is set to default value which is defined in **messages.messageDeliveryJobInterval** global property, so the best will be setting this property to correct value after the application is launched for the first time. 
 
-Another related GP is **messages.messageDeliveryJobStartTime** - it determines start time(24-hour format in system timezone) of job. This time is set within each server restart as well.
+Another related GP is **messages.messageDeliveryJobStartTime** - it determines start time (24-hour format in system timezone) of job. This time is set within each server restart as well.
 
 ## Sources
 
