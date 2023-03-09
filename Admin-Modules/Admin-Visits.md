@@ -198,6 +198,7 @@ If no preceding or next visit is available, this part of the message will be ski
 If the visit is (re)scheduled on a day the clinic is closed for visits, the message: **The visit will be saved on /weekday/, /date/.** will be displayed in red.
 
 If the (re)scheduled visit date is duplicated, we will see:
+
 **The visit will be saved on /weekday/, /date/.**
 **Another visit already exists on this date.**, for example:
 
