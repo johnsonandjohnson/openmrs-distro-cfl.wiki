@@ -30,7 +30,7 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 	[[/uploads/chartTable.png]]
 	
-**	When filters are selected then results in table are reflected accordingly.**
+When filters are selected then results in table are reflected accordingly.
 
 6. The chart shows data related to the selected filters, unless the selected filters are mutually exclusive (no data) then the graph shows all data as when first loaded.
 
