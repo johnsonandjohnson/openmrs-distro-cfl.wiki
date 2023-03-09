@@ -42,7 +42,7 @@ Each caregiver can be related to numerous patients (eg. a mother can be the care
 
 The settings are slightly different for every message type. It is the message template that dictates what input fields are available in a particular message type, and how they affect the messages that are sent to the patient.
 
-A message template is a set of parameters suitable for a message type, like frequency, start date of messages, end date of messages, call or SMS, etc. It can be added, edited and deleted by injecting proper SQL. Templates are customizable at the implementation level. 
+A message template is a set of parameters suitable for a message type, like frequency, start date of messages, end date of messages, call, SMS or WhatsApp, etc. It can be added, edited and deleted by injecting proper SQL. Templates are customizable at the implementation level. 
 
 Setting default templates feature is only accessible by the application administrator. It allows to set default values for best contact time and message settings for patients and caregivers – excluding the start date of messages. Options set on this page are the default settings for the message schedule of a new patient.
 
@@ -57,7 +57,7 @@ Go to the "Messages" page via "System Administration" - Messages.
 * Best contact time for patients, caregivers and other relations (time picker)
 * Tabs with available messages types where you set the global defaults same as at the patient level
 
-[[/uploads/mes19.png]]
+[[/uploads/adminMessages1.png]]
 
 One difference between messages settings in the application administrator view and the user view is the form of the “Other” option in the "End date" of sending messages section.
 
@@ -79,7 +79,7 @@ Message flows are sets of messages types combined into ordered strings.
 
 Composing phone call flows takes part through the call flows module and is described in the [[Call flows designer section|Admin-Call-Flows]] of the Call Flow module documentation.
 
-Composing SMS flows is available through global properties. All of the global properties presented below are customizable.
+Composing SMS/WhatsApp flows is available through global properties. All of the global properties presented below are customizable.
 
 The following bulleted list presents the list of Global Properties used by default by the "Messages" module.
 
@@ -307,7 +307,7 @@ The columns to set with their descriptions:
 
 The list of possible template_field_type:
 
-* **SERVICE_TYPE** - radio button: Call/SMS/Deactivate service
+* **SERVICE_TYPE** - radio button: Call/SMS/WhatsApp/Deactivate service
 * **MESSAGING_FREQUENCY_DAILY_OR_WEEKLY_OR_MONTHLY** - radio button Daily/Weekly/Monthly
 * **MESSAGING_FREQUENCY_WEEKLY_OR_MONTHLY** - radio button Weekly/Monthly
 * **DAY_OF_WEEK** - checkbox multichoice Monday/Tuesday/Wednesday/Thursday/Friday/Saturday/Sunday
@@ -507,7 +507,7 @@ ORDER BY 1 DESC;
 With defined SQL put in the database, to create a fully working service, following actions need to be fulfilled:
 
 * Create call flow in the call flows designer
-* Create global properties defining the SMS content of message (see examples of existing services)
+* Create global properties defining the SMS/WhatsApp content of message (see examples of existing services)
 * Update the “messages.notificationTemplate.injectedServices” global property
 
 ### Consent validation
@@ -526,11 +526,11 @@ On the edit global property page change the value from “true” to “false”
 
 ## Ad Hoc Messages
 
-This page allows you to send ad hoc messages and define the content of built-in SMS and Calls that will be sent to the target patient population.
+This page allows you to send ad hoc messages and define the content of built-in SMS, WhatsApp and Calls that will be sent to the target patient population.
 
 To access the “Ad hoc Message” page, go to the "Advanced Administration" page and clickon the "Ad hoc Message" link in the "CFL Module" section.
 
-[[/uploads/adhoc-3.png]]
+[[/uploads/adhocConfig1.png]]
 
 You will be  redirected to the “Ad hoc Message” page.
 
@@ -544,13 +544,13 @@ First you have to define when you want to send the message. Choose a date from t
 
 [[/uploads/adhoc-5.png]]
 
-For channel you can pick sms and/or call.
+For channel you can pick SMS and/or WhatsApp and/or call.
 
 For call, you need to pass the Call Flow name of the message voicefile. This file will then be used for the call.
 
-For SMS, you need to input the text using a velocity template.
+For SMS, WhatsApp and WhatsApp, you need to input the text using a velocity template.
 
-[[/uploads/adhoc-6.png]]
+[[/uploads/adhocConfig2.png]]
 
 ### Target patients
 
@@ -586,7 +586,7 @@ After reviewing the patient list, you can click "Send" to send the message. You 
 
 After pressing OK, you get the confirmation that the message has been send to the patients.
 
-[[/uploads/adhoc-11.png]]
+[[/uploads/adhocConfig3.png]]
 
 ## Responsive messages
 
