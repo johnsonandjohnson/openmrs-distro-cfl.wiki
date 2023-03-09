@@ -199,10 +199,10 @@ If the visit is (re)scheduled on a day the clinic is closed for visits, the mess
 
 If the (re)scheduled visit date is duplicated, we will see:
 
-**The visit will be saved on /weekday/, /date/.**
+**The visit will be saved on /weekday/, /date/.**  
 **Another visit already exists on this date.**, for example:
 
-**The visit will be saved on Friday, 28 Oct 2022.**
+**The visit will be saved on Friday, 28 Oct 2022.**  
 **Another visit already exists on this date.**, and if the duplicated visit date is on a day when clinic is closed for visits whole message will be displayed in red.
 
 How to configure the days a clinic is closed for visits?
