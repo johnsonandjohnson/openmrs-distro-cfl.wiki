@@ -40,7 +40,7 @@ Connect for Life™ allows sending messages to the phones of patients and caregi
 
 The Messages module is an outreach module. It facilitates staying in touch with patients and encouraging them to take care of themselves throughout the therapy with regularly sent messages like pill reminders, visit reminders or adherence reporting.
 
-All of the message types can be scheduled for patients and their caregiver(s) (or other related persons), both as interactive voice response calls (IVR) or SMS messages. When and how the messages are sent is defined in a call flow. The Messages module interacts with the Call flow module in order to achieve that.
+All of the message types can be scheduled for patients and their caregiver(s) (or other related persons), both as interactive voice response calls (IVR), SMS or WhatsApp messages. When and how the messages are sent is defined in a call flow. The Messages module interacts with the Call flow module in order to achieve that.
 
 ## Message types
 
@@ -56,7 +56,7 @@ The list of message types shown in the implementation can be reduced or extended
 
 For every particular patient/caregiver, there is a possibility to modify the following parameters of received messages:
 
-* **Service type**: Allows selecting whether the given message type is delivered via IVR call or SMS or wether the given message type is deactivated.
+* **Service type**: Allows selecting whether the given message type is delivered via IVR call, SMS or WhatsApp or wether the given message type is deactivated.
 * **Frequency of the message**: Allows setting how frequently the given message type is delivered, for example daily, weekly or monthly. Messages scheduled on a monthly basis are scheduled for the first chosen weekday of the month.
 * **Weekday of delivering a message**: Allows selecting on which days in the week the given message type will be sent. Days can be checked and unchecked.
 * **Start of messages**: Allows picking the initial date for sending the given message type. The default setting is Today.
@@ -147,7 +147,7 @@ Manage Messages as seen for the patient.
 The application user can set the best contact time for the patient or caregivers. A default best contact time is set by the application administrator.
 
 The purpose of best contact time functionality is to establish the exact time of delivering the scheduled messages.
-If both call and SMS are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time, eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time.
+If both call and messages(SMS or WhatsApp) are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time, eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time.
 
 #### Time zone
 
@@ -170,11 +170,11 @@ The list of available message types is shown on the left pane. Every tab in this
 
 #### Setting adherence report daily
 
-The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a daily basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which days those messages are sent to the patient or caregiver.
+The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a daily basis. The feedback is delivered via an IVR call, SMS or WhatsApp. Application users can check on which days those messages are sent to the patient or caregiver.
 
 The values to be defined are:
 
-* Service type: IVR, SMS or deactivate the service. If the message is sent via IVR, the patient can report pill intake by pressing a number on the phone keypad. This is called adherence reporting and the responses are shown as a graph on the dashboard.
+* Service type: IVR, SMS, WhatsApp or deactivate the service. If the message is sent via IVR, the patient can report pill intake by pressing a number on the phone keypad. This is called adherence reporting and the responses are shown as a graph on the dashboard.
 * Days to deliver the message: days can be checked or unchecked.
 * Start of messages: the default setting is today.
 * End of messages: the messages can stop after a fixed number of time or on a certain date or can have ‘no end date’.
@@ -183,15 +183,15 @@ If caregivers are enabled, the same settings need to be configured for each care
 
 Parameters to set:
 
-[[/uploads/mes3.png]]
+[[/uploads/adhRepDailyConfig.png]]
 
 #### Setting adherence report weekly
 
-The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a weekly basis. The feedback is delivered either via an IVR call or SMS. Application users can check on which day of the week those messages are sent to the patient or caregivers.
+The basic usage of this service is sending a reminder about taking pills and gathering info about the regularity of taking prescribed medication on a weekly basis. The feedback is delivered via an IVR call, SMS or WhatsApp. Application users can check on which day of the week those messages are sent to the patient or caregivers.
 
 The values to be defined are:
 
-* Service type: IVR, SMS or deactivate the service. If the message is sent via IVR, the patient can report pill intake by pressing a number on the phone keypad. This is called adherence reporting and the responses are shown as a graph on the dashboard.
+* Service type: IVR, SMS, WhatsApp or deactivate the service. If the message is sent via IVR, the patient can report pill intake by pressing a number on the phone keypad. This is called adherence reporting and the responses are shown as a graph on the dashboard.
 * Days to deliver the message: days can be checked or unchecked.
 * Start of messages: the default setting is today.
 * End of messages: the messages can stop after a fixed number of time or on a certain date or can have ‘no end date’.
@@ -202,7 +202,7 @@ If caregivers are enabled, the same settings need to be configured for each care
 
 Parameters to set:
 
-[[/uploads/mes4.png]]
+[[/uploads/adhRepWeeklyConfig.png]]
 
 #### Setting adherence feedback
 
@@ -242,7 +242,7 @@ A new patient is registered and activated. Adherence report daily via call IVR i
 
 Parameters to set:
 
-[[/uploads/mes5.png]]
+[[/uploads/adhRepWeeklyConfig.png]]
 
 #### Setting health tips
 
@@ -263,7 +263,7 @@ Available health tips categories:
 
 Parameters to set:
 
-[[/uploads/mes6.png]]
+[[/uploads/adhRepWeeklyConfig.png]]
 
 #### Setting visit reminder
 
@@ -275,7 +275,7 @@ By default, Visit Reminders are scheduled 7 days and 1 day before a planned visi
 
 Parameters to set:
 
-[[/uploads/mes7.png]]
+[[/uploads/visitReminderConfig.png]]
 
 ## Scheduling messages
 
