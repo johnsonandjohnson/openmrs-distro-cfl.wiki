@@ -206,7 +206,7 @@ for example:
 
 **The visit will be saved on Friday, 28 Oct 2022.**  
 **Another visit already exists on this date.**  
-and if the duplicated visit date is on a day when clinic is closed for visits whole message will be displayed in red.
+and if the duplicated visit date is on a day when clinic is closed for visits, whole message will be displayed in red.
 
 How to configure the days a clinic is closed for visits?
 
