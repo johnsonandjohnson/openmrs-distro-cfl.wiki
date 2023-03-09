@@ -26,11 +26,13 @@ The Manage Data Visualization page maps the configuration of your reports from M
 4. A bar chart:
 	* Filter on the X scale, there is a selection for this with options at the top of the page
 	* The sum of the data is displayed above each bar
-5. The line chart has a table summarizing the data from the chart.
+5. Charts have a table summarizing the data from the chart.
 
-	[[/uploads/LIne_Chart_Matrix_Table.png]]
+	[[/uploads/chartTable.png]]
+	
+**	When filters are selected then results in table are reflected accordingly.**
 
-6. The chart should show data related to the selected filters, unless the selected filters are mutually exclusive (no data) then the graph shows all data as when first loaded.
+6. The chart shows data related to the selected filters, unless the selected filters are mutually exclusive (no data) then the graph shows all data as when first loaded.
 
 7. The return button takes you to the previous page.
 
@@ -38,8 +40,12 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 ### An example of data visualization in a line chart
 
-[[/uploads/Line_Chart_Visualization.png]]
+[[/uploads/lineChart.png]]
+
+[[/uploads/lineChartWithTable.png]]
 
 ### An example of data visualization in a bar chart
 
-[[/uploads/Bar_Chart_Visualization.png]]
+[[/uploads/barChart.png]]
+
+[[/uploads/barChartWithTable.png]]
