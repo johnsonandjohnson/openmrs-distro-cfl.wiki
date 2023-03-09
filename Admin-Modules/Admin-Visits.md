@@ -179,7 +179,7 @@ The medication list available from the dropdown on the "Medicine refill visit no
 
 ## Displaying extra information during (re)scheduling visit
 
-When we schedule a new or reschedule an existing visit we fill in the form, save the visit and the visit is created/updated right away. Connect for Life™ also provides an additional feature for displaying some extra information during (re)scheduling a visit. The extra information will indicate when the preceding visit and the next visit is planned and if the (re)scheduled visit date is on a day the clinic is closed for visits. To enable this feature set the value of **visits.extraSchedulingInformationEnabled** global property to true. 
+When we schedule a new or reschedule an existing visit we fill in the form, save the visit and the visit is created/updated right away. Connect for Life™ also provides an additional feature for displaying some extra information during (re)scheduling a visit. The extra information will indicate when the preceding visit and the next visit is planned, if the (re)scheduled visit date is on a day the clinic is closed for visits and if the (re)scheduled visit date is already assigned to exisiting visit. To enable this feature set the value of **visits.extraSchedulingInformationEnabled** global property to true. 
 
 When we (re)schedule a visit, we will get a new pop-up with extra information. For each visit we will see the following message:
 
@@ -196,6 +196,13 @@ If the visit has a preceding and a next visit we will see:
 If no preceding or next visit is available, this part of the message will be skipped.
 
 If the visit is (re)scheduled on a day the clinic is closed for visits, the message: **The visit will be saved on /weekday/, /date/.** will be displayed in red.
+
+If the (re)scheduled visit date is duplicated, we will see:
+**The visit will be saved on /weekday/, /date/.**
+**Another visit already exists on this date.**, for example:
+
+**The visit will be saved on Friday, 28 Oct 2022.**
+**Another visit already exists on this date.**, and if the duplicated visit date is on a day when clinic is closed for visits whole message will be displayed in red.
 
 How to configure the days a clinic is closed for visits?
 
