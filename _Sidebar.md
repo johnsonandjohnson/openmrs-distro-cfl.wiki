@@ -64,7 +64,7 @@
 <details>
 <summary>Installation</summary>
 
-* [[Architecture|architectural-goals-constraints]]
+* [[Architecture|Developer-Architecture]]
 * [[Installation Guide|Developer-Installation-Guide]]
 * [[Release Notes|Developer-Release-Notes]]
 </details>
