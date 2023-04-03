@@ -6,6 +6,62 @@
 * [Architectural Goals & Constraints](#architectural-goals---constraints)
     * [Goals](#goals)
 
+## Introduction
+
+The Connect for Life™ application is build on top of the OpenMRS open source framework. The framework is build using JAVA and OSGI technology and is comprised of a core system and a series of additional modules that can be dynamically plugged into the platform. Each of these modules offers a technical or a functional service that can be leveraged in the context of Connect for Life™.
+
+Modules have their own functional context with clear boundaries. It means that all the logic needed in the functional context covered by the module is encapsulated inside it.  Technically, the modules are built as OSGI bundles on top of the core platform. Thanks to the OSGI technology these modules can be hot plugged into the platform.
+
+Services available are exposed as OSGI services, however an Event-Driven communication is also foreseen to enable decoupled communication between the different modules.  A simple and intuitive event-driven mechanism is available from the OpenMRS core platform.  Modules can publish an event when a certain condition is met and any modules can subscribe to this event and execute the appropriate action. 
+The sender of the Event is not aware who subscribes and what action will be triggered upon receiving this event.
+To summarize, communication between the different modules can be done using:
+-	Direct OSGI Service Call (High coupling)
+-	Publish and Subscribe to OpenMRS specific events (Low coupling)
+
+## Architectural Goals & Constraints
+
+This section describes the main architectural goals and constraints related to the Connect for Life™ application and its implementation. 
+It is based on the functional and non-functional requirements available for Connect for Life™ as well as potential constraints imposed by the environment in which the software must operate. 
+These goals and constraints will shape our architectural decisions to ensure that the Connect for Life™ solution will meet the needs of the Product Owner and the users. 
+
+### Goals
+
+#### Security
+
+Special attention must be given on securing access to the application and to the infrastructure hosting the application. Role based access rules need to be defined and enforced for each type of actor interacting with the system.  This includes IVR, web, phone app, B2B services, and any other channel through which Connect for Life™ services can be consumed. 
+
+#### OpenMRS Framework Usage
+
+Connect for Life™ will be built using the OpenMRS framework that provides a set of useful functionalities in our context.
+
+#### Reuse Existing OpenMRS modules
+
+Accelerate the development by reusing the functionalities that are already implemented in the OpenMRS platform.
+
+#### Contribute to OpenMRS
+
+Contribute as much as possible to the enhancement/extension of the OpenMRS platform by:
+* Enhancing existing modules with generic functionalities that are required in Connect for Life™.
+* Proposing new modules to be integrated into the platform that have been developed in the Connect for Life™ context.
+
+#### Delivery Channels
+
+Multiple interfaces will allow different actors to interact with the system.
+IVR: Connect for Life™ must be able to interact with patient using an IVR system (by calling the patient or by receiving calls)
+SMS: Connect for Life™ must be able to notify the clinician using SMS.
+WhatsApp: Connect for Life™ must be able to notify the clinician using WhatsApp.
+Web interface: A web application will be created for the clinician and the administrator of Connect for Life™. The web Application must work with role based access and show only the menu/pages that the current user is allowed to see given its current role. 
+Others: The system must be designed so that another delivery channel can be easily added.
+
+#### Extensibility and Adaptability
+
+It must be intuitive and straightforward for developers to extend the Connect for Life™ platform by adding new modules or modifying existing modules. Appropriate documentation and examples must be provided. The web front end must be easily configurable, changeable and adaptable without the need to modify the business components.
+
+#### Configurability
+
+Connect for Life™ behavior must be easily configurable and customizable out of the box without the need to change code. All configurable behavior must be clearly documented with examples. Intuitive interface need to be available for non-technical people so that they can change the business rules without the intervention of technical staff.
+
+#### Open Source Software
 
 The Connect for Life™ application needs to be built using open source software only. No extra license costs other than infrastructure & IVR must be needed to install and run the system in production mode.
 
