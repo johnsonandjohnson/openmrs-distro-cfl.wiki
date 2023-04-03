@@ -3,7 +3,7 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Architectural Goals & Constraints](#architectural-goals---constraints)
+* [Architectural Goals & Constraints](#architectural-goals-constraints)
     * [Goals](#goals)
 
 ## Introduction
