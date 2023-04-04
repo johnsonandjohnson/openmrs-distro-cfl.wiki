@@ -10,13 +10,14 @@
 
 The Connect for Life™ application is build on top of the OpenMRS open source framework. The framework is build using Java Spring framework. The OpenMRS introduces own solution for modular architecture of the application. The modules are used to tailor the specific OpenMRS implementation to the user's needs. Each modules offers a technical or a functional service that can be leveraged in the context of Connect for Life™.
 
-Modules have their own functional context with clear boundaries. It means that all the logic needed in the functional context covered by the module is encapsulated inside it.  Technically, the modules are built as OSGI bundles on top of the core platform. Thanks to the OSGI technology these modules can be hot plugged into the platform.
+The OpenMRS is made from the Core which provides common functions of the Medical Record System application and it provides the infrastructore for the modules. Modules can be added or removed during runtime and provide new, or can modify existing functions. Compared to other solutions for modular applications, like OSGi, there are much less requirements to fulfill during the implemnation of a OpenMRS module and more flexibility.
 
-Services available are exposed as OSGI services, however an Event-Driven communication is also foreseen to enable decoupled communication between the different modules.  A simple and intuitive event-driven mechanism is available from the OpenMRS core platform.  Modules can publish an event when a certain condition is met and any modules can subscribe to this event and execute the appropriate action. 
-The sender of the Event is not aware who subscribes and what action will be triggered upon receiving this event.
-To summarize, communication between the different modules can be done using:
--	Direct OSGI Service Call (High coupling)
--	Publish and Subscribe to OpenMRS specific events (Low coupling)
+The OpenMRS flexibility allows to have:
+
+* small and simple modules which modify functions from the Core or other modules, leveraging Spring AOP, encapsulating changes specific to the specific implementation;
+* modules which provide common utilities for the developers, making the development work less prone to errors and solutions more reliable;
+* modules which provide full end-to-end solutions, containing new data models, APIs, pages, integrations with other systems. Although, in the OpenMRS, a single module rarely provides all the functions to fulfill a complex use-case end-to-end, that are usually solved by multiple modules working together.
+
 
 ## Architectural Goals & Constraints
 
@@ -28,7 +29,7 @@ These goals and constraints will shape our architectural decisions to ensure tha
 
 #### Security
 
-Special attention must be given on securing access to the application and to the infrastructure hosting the application. Role based access rules need to be defined and enforced for each type of actor interacting with the system.  This includes IVR, web, phone app, B2B services, and any other channel through which Connect for Life™ services can be consumed. 
+Special attention must be given on securing access to the application and to the infrastructure hosting the application. Role based access rules need to be defined and enforced for each type of actor interacting with the system. This includes IVR, web, phone app, B2B services, and any other channel through which Connect for Life™ services can be consumed.
 
 #### OpenMRS Framework Usage
 
@@ -73,7 +74,7 @@ Installation must be easy to perform. Little to no manual intervention should be
 
 ### Patient privacy
 
-Specific privacy considerations need to be taken into account as the system will hold personal data as well as medical data. Proper encryption mechanism should be used..
+Specific privacy considerations need to be taken into account as the system will hold personal data as well as medical data. Proper encryption mechanism should be used.
 When interacting with the IVR system (inbound or outbound calls), the privacy of the patient needs to be protected by an authentication token. This token will be systematically requested prior to every interaction with the IVR system.
 
 ### Deployment in Resource Constrained Countries
