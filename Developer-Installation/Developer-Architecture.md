@@ -87,21 +87,22 @@ When interacting with the IVR system (inbound or outbound calls), the privacy of
 ## Connect for Life™ Layered Architecture
 
 From the different architectural goals associated to the Connect for Life™ application, we can clearly understand that Connect for Life™ is more a living platform than static single-purpose software. 
-In this context a highly flexible, adaptable and extendable architecture is required and special attention needs to be paid on avoiding negative coupling between consumers and internal business logic. Connect for Life™ will be deployed as a series of modules packaged as OSGI bundles into the OpenMRS OSGi container. This will allow leveraging the power of the hosting OSGi platform.
-The presentation logic will be separated from the business logic and packaged in different OSGI bundles to decouple the internal business logic from the channels thru which this logic will be consumed. This will allow modifying and/or extending the different channels without impacting the business components, but also allow modifying the internal business logic without breaking the external facing APIs.
+In this context a highly flexible, adaptable and extendable architecture is required and special attention needs to be paid on avoiding negative coupling between consumers and internal business logic. Connect for Life™ will be deployed as a series of modules packaged togather with an OpenMRS Core application.
+The presentation logic will be separated from the business logic and packaged in different OpenMRS module to decouple the internal business logic from the channels thru which this logic will be consumed. This will allow modifying and/or extending the different channels without impacting the business components, but also allow modifying the internal business logic without breaking the external facing APIs.
 The Connect for Life™ system will be split in 3 different logical layers, each layer must be independent from each other and communication is allowed only through a well defined interface. 
 
 ### Connect for Life™ Web Application Layer
 
-HTML/AngularJS (client MVC pattern implementation) web application will consume the REST services exposed by the Web API Layer. The Web application will be completely separated from the other layers.
+Although, the OpenMRS framework allows to choose any Web technology for it's Web Application Layer, the Connect for Life™ will use React. The React Web application will consume REST interfaces exposed by Connect for Life™ Web API Layer - including REST interfaces exposed by OpenMRS community-made modules.
 
 ### Connect for Life™ Web API Layer
 
-Each OpenMRS module has it's own Web API Layer that will encapsulate the core business logic. OSGI services will be exposed so that the services can be consumed by other modules. The services exposed by this layer should be as generic as possible.
-Internally, Connect for Life™ modules may use one or multiple OpenMRS modules and will communicate with the framework components using the OpenMRS OSGI services. In any case, the OpenMRS platform will be completely abstracted to the other layers. This separation will allow low coupling between the different layers. Persistence will be archived using the MDS ORM functionality framework which is part of the core platform.
+Each OpenMRS module has it's own Web API Layer that encapsulates the business logic. The Web API Layer will include, but won't be limited to, REST interfaces, server-side-rendered HTML pages and specialized HTTP-based interfaces.
+
+The ETL functions for the MHS integration channel, the IVR and SMS communication will be encapsulated in seperate OpenMRS modules, each providing own Web API Layer.
 
 ### Connect for Life™ Service Layer
 
-Specific modules will allow handling different channels through which Connect for Life™ functionalities will be consumed. These modules will also be deployed inside the OSGI container and will consume the OSGI services exposed in the Connect for Life™ Web API Layer. A new channel service can easily be plugged into the platform without having any impact on the business components from the Web API Layer. For now, REST Controllers (API for the Web application), ETL module for the MHS integration channel and an IVR and SMS communication channel will be deployed as services and consume the business logic exposed by the Web API layer.
+Each OpenMRS module exposes own Service Layer. The Service Layer, or in OpenMRS terminology a Module API, is used by modules to communicate between each other. The Connect for Life™ modules will consume Service Layer of the comminity modules and expose own Service Layer for the next community modules.
 
 [[/uploads/Architecture.png]]
