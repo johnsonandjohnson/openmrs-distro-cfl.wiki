@@ -8,7 +8,7 @@
 
 ## Introduction
 
-The Connect for Life™ application is build on top of the OpenMRS open source framework. The framework is build using JAVA and OSGI technology and is comprised of a core system and a series of additional modules that can be dynamically plugged into the platform. Each of these modules offers a technical or a functional service that can be leveraged in the context of Connect for Life™.
+The Connect for Life™ application is build on top of the OpenMRS open source framework. The framework is build using Java Spring framework. The OpenMRS introduces own solution for modular architecture of the application. The modules are used to tailor the specific OpenMRS implementation to the user's needs. Each modules offers a technical or a functional service that can be leveraged in the context of Connect for Life™.
 
 Modules have their own functional context with clear boundaries. It means that all the logic needed in the functional context covered by the module is encapsulated inside it.  Technically, the modules are built as OSGI bundles on top of the core platform. Thanks to the OSGI technology these modules can be hot plugged into the platform.
 
