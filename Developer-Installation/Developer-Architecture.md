@@ -3,8 +3,13 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Architectural Goals & Constraints](#architectural-goals-constraints)
-    * [Goals](#goals)
+* [Connect for Life™ Distribution](#Connect-for-Life™-Distribution)
+	* [Modular Framework](#Modular-Framework)
+	* [Layered Architecture](#Layered-Architecture)
+		* [Web Application Layer](#Web-Application-Layer)
+		* [Web API Layer](#Web-API-Layer)
+		* [Service Layer](#Service-Layer)
+	* [Delivery Channels](#Delivery-Channels)
 
 ## Introduction
 
