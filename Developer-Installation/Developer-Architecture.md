@@ -3,13 +3,13 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Connect for Life™ Distribution](#Connect-for-Life™-Distribution)
-	* [Modular Framework](#Modular-Framework)
-	* [Layered Architecture](#Layered-Architecture)
-		* [Web Application Layer](#Web-Application-Layer)
-		* [Web API Layer](#Web-API-Layer)
-		* [Service Layer](#Service-Layer)
-	* [Delivery Channels](#Delivery-Channels)
+* [Connect for Life™ Distribution](#connect-for-Life-distribution)
+	* [Modular Framework](#modular-framework)
+	* [Layered Architecture](#layered-architecture)
+		* [Web Application Layer](#web-application-layer)
+		* [Web API Layer](#web-api-layer)
+		* [Service Layer](#service-layer)
+	* [Delivery Channels](#delivery-channels)
 
 ## Introduction
 
