@@ -24,11 +24,13 @@ Connect for Life™ is deployed as a series of modules packaged together with an
 
 OpenMRS Core provides common functions of the Medical Record System application and it provides the infrastructure for the modules. Modules can be added or removed during runtime and provide new, or can modify existing functions. Compared to other solutions for modular applications, like OSGi, there are much less requirements to fulfill during the implementation of an OpenMRS module and there is more flexibility.
 
-Community made modules have been added for extra existing OpenMRS functionalities.
+Community-made modules have been added to make use of existing OpenMRS functionalities.
 
 Own CfL modules have been created to add the specific Connect for Life™ functionalities. All these modules are explained in the "Modules" menu item.
 
-A CFL OWA module has been created to add a new UI layer for the specific use of Connect for Life™.
+The CFL OWA module contains a new optional UI layer for the specific use of Connect for Life™.
+
+All modules connect to one database via the Spring framework.
 
 ### Layered Architecture
 
