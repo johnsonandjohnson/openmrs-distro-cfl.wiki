@@ -3,7 +3,7 @@
 ## Table of contents
 
 * [Introduction](#introduction)
-* [Connect for Life™ Distribution](#connect-for-Life-distribution)
+* [Connect for Life™ Distribution](#connect-for-life-distribution)
 	* [Modular Framework](#modular-framework)
 	* [Layered Architecture](#layered-architecture)
 		* [Web Application Layer](#web-application-layer)
