@@ -3,6 +3,7 @@
 ## Table of contents
 
 * [Distributions](#distributions)
+    * [Release 7](#release-7)
     * [Release 6](#release-6)
     * [Release 5](#release-5)
     * [Release 4](#release-4)
@@ -19,6 +20,76 @@
     * [Visits](#visits)
 
 ## Distributions
+
+### Release 7
+
+#### Changes
+
+1. Configured showing/hiding data table under charts.
+2. Introduced mechanism which uses translations from backend (in Charts module).
+3. Added WhatsApp as a separate channel type.
+4. Added support for JWT (obtained from API) authentication for sending SMSes.
+5. Added suport for checkbox fields in Confirm section in registration form.
+6. Performance improvements related to HTML forms.
+7. Various small fixes and improvements.
+
+#### Connect for Life modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	Callflows module	|	callflows	|	1.1.12	|
+|	CfL Charts Module	|	cflcharts	|	1.2.0	|
+|	CfL Config Module	|	cfl	|	1.4.1	|
+|	CfL Core Module	|	cflcore	|	1.11.1	|
+|	CfL OWA	|	cfl-owa	|	1.9.0	|
+|	ETL Lite	|	etllite	|	1.1.10	|
+|	Messages module	|	messages	|	1.7.0	|
+|	SMS module	|	sms	|	1.3.0	|
+|	Visits Module	|	visits	|	1.4.0	|
+
+#### OpenMRS modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
+|	Admin UI Module	|	adminui	|	1.3.0	|
+|	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
+|	App Framework Module	|	appframework	|	2.15.0-SNAPSHOT	|
+|	App UI Module	|	appui	|	1.13.0-SNAPSHOT	|
+|	Attachments	|	attachments	|	2.4.0	|
+|	Calculation	|	calculation	|	1.2	|
+|	Core Apps Module	|	coreapps	|	1.29.0	|
+|	Data Exchange Module	|	dataexchange	|	1.3.4	|
+|	EMR API Module	|	emrapi	|	1.29.0-SNAPSHOT	|
+|	Event Module	|	event	|	2.9.0-SNAPSHOT	|
+|	FHIR Module	|	fhir	|	1.20.0	|
+|	Form Entry App Module	|	formentryapp	|	1.4.2	|
+|	HTML Form Entry	|	htmlformentry	|	4.0.1-cfl.1 (Custom Connect for Life™ fork!)	|
+|	HTML Form Entry UI Framework Integration Module	|	htmlformentryui	|	2.0.0-SNAPSHOT	|
+|	HTML Widgets	|	htmlwidgets	|	1.10.0	|
+|	ID Generation	|	idgen	|	4.5.0	|
+|	Legacy UI Module	|	legacyui	|	1.6.0	|
+|	Location Based Access Control	|	locationbasedaccess	|	0.3.0-SNAPSHOT	|
+|	Metadata Deploy	|	metadatadeploy	|	1.11.0	|
+|	Metadata Mapping	|	metadatamapping	|	1.3.4	|
+|	Metadata Sharing	|	metadatasharing	|	1.6.0	|
+|	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
+|	Open Web Apps Module	|	owa	|	1.10.0	|
+|	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
+|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Provider Management Module	|	providermanagement	|	2.10.0	|
+|	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
+|	Registration Core Module	|	registrationcore	|	1.9.0	|
+|	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
+|	Reporting REST	|	reportingrest	|	1.11.0	|
+|	Reporting UI Module	|	reportingui	|	1.6.0	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
+|	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
+|	UI Library Module	|	uilibrary	|	2.0.6	|
+
 
 ### Release 6
 
@@ -268,8 +339,11 @@
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://github.com/johnsonandjohnson/openmrs-module-callflows)
 
-#### 1.1.12
+#### 1.1.13
 _Maintenance release_
+
+#### 1.1.12 (CfL v7.0)
+1. Fix: Fixed some DB connection leaks
 
 #### 1.1.11 (CfL v6.0)
 1. Fix: Fixed some checkmarx issues
@@ -300,8 +374,14 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
 
-#### 1.1.1
+#### 1.2.1
 _Maintenance release_
+
+#### 1.2.0 (CfL v7.0)
+1. New: Added API for locations base chart report data
+2. New: Configured option for showing/hiding data table below the charts
+3. Fix: Fixed displaying grand total value when all column values are empty
+4. New: Introduced mechanism that uses translations from backend
 
 #### 1.1.0 (CfL v6.0)
 1. New: Added new fields to configuration page (filterBy, userRoles)
@@ -319,8 +399,11 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
 
-#### 1.4.1
+#### 1.4.2
 _Maintenance release_
+
+#### 1.4.1 (CfL v7.0)
+1. New: Redirecting to patient dashboard after saving program form
 
 #### 1.4.0 (CfL v6.0)
 1. New: Overwritten OpenMRS legacy UI exception page
@@ -373,11 +456,16 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://github.com/johnsonandjohnson/openmrs-module-cfl-core)
 
-#### 1.10.1
+#### 1.11.2
 _Maintenance release_
 
-#### 1.10.0 (CfL v6.0)
+#### 1.11.1 (CfL v7.0)
+1. Fix: Fixed race condition in Welcome Message vs Create default templates for patient
+2. New: Support WhatsApp as a separate option
+3. New: Improved ad hoc message input box to contain a message text only instead of a template input
+4. New: Added some common translations
 
+#### 1.10.0 (CfL v6.0)
 1. New: Added visit time to cfl.vaccines information
 2. New: Saving patient location in the background if not present in registration form
 3. Fix: Skipping creating new best contact time if already exits
@@ -426,8 +514,14 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/johnsonandjohnson/openmrs-owa-cfl)
 
-#### 1.8.1
+#### 1.9.1
 _Maintenance release_
+
+#### 1.9.0 (CfL v7.0)
+1. Fix: Some fixes and improvements on Manage Notification Configuration page
+2. New: Added WhatsApp as a separate option in Manage Notification Configuration page
+3. New: Support checkbox fields in Confirm section in registration form
+4. Fix: Applying patient header adjustments after every change in DOM tree
 
 #### 1.8.0 (CfL v6.0)
 1. New: Set default location in registration form
@@ -484,6 +578,9 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://gith
 #### 1.1.11
 _Maintenance release_
 
+#### 1.1.10 (CfL v7.0)
+-
+
 #### 1.1.10 (CfL v6.0)
 1. Fix: Fixed checkmarx issues
 2. New: Made module compatible with OpenMRS 2.4
@@ -509,8 +606,14 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://github.com/johnsonandjohnson/openmrs-module-messages)
 
-#### 1.6.1
+#### 1.7.1
 _Maintenance release_
+
+#### 1.7.0 (CfL v7.0)
+1. Fix: Avoiding reading all task definitions
+2. Fix: Fixed DB connectionn leaks
+3. Fix: Fixed duplicated patient template creation
+4. New: Handled WhatsApp as a separate channel
 
 #### 1.6.0 (CfL v6.0)
 1. Fix: Fixed checkmarx issues
@@ -547,8 +650,12 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.com/johnsonandjohnson/openmrs-module-sms)
 
-#### 1.2.12
+#### 1.3.1
 _Maintenance release_
+
+#### 1.3.0 (CfL v7.0)
+1. New: Optimized way of searching SMS records
+2. New: Support for JWT obtained from API
 
 #### 1.2.11 (CfL v6.0)
 1. New: Excluding SMS incoming and statues endpoints from SMS authorization filter
@@ -592,6 +699,9 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://githu
 
 #### 1.4.1
 _Maintenance release_
+
+#### 1.4.0 (CfL v7.0)
+-
 
 #### 1.4.0 (CfL v6.0)
 1. New: Added extra info pop-up when visit is scheduled
