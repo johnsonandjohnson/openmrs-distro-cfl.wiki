@@ -51,7 +51,7 @@
 
 |	Description	|	Name	|	Version	|
 |	----	|	----	|	----	|
-|	OpenMRS Core	|	openmrs-core	|	2.3.6-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	OpenMRS Core	|	openmrs-core	|	2.3.1-cfl.2 (Custom Connect for Life™ fork!)	|
 |	Address Hierarchy	|	addresshierarchy	|	2.11.0	|
 |	Admin UI Module	|	adminui	|	1.3.0	|
 |	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
