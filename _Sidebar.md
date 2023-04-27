@@ -73,4 +73,5 @@
 <summary>Governance</summary>
 
 * [[Governance|CfL_Governance_Board]]
+* [[Use of Terms|Use-Of-Terms]]
 </details>
