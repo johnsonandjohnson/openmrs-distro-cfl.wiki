@@ -27,3 +27,4 @@ User-Modules/user-patient-flags-overview.md: User-Modules/User-patient-flags-ove
 User-Modules/User-patient-flags-overview.md: User-Modules/User-Patient-Flags-Overview.md
 Developer-Installation/CfL_Governance_Board.md: Developer-Installation/Developer-Governance/CfL_Governance_Board.md
 Developer-Installation/Developer-Governance/CfL_Governance_Board.md: Developer-Governance/CfL_Governance_Board.md
+Developer-Installation/Terms-Of-Use.md: Developer-Governance/Terms-Of-Use.md
