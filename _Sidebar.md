@@ -73,5 +73,5 @@
 <summary>Governance</summary>
 
 * [[Governance|Governance]]
-* [[Terms of Use|Terms-Of-Use]]
+* [[Software Terms of Use|Software-Terms-Of-Use]]
 </details>
