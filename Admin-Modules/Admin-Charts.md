@@ -127,27 +127,29 @@ Manage Data Visualization Configuration page is used to configure selected repor
 
 7. X-Axis, Y-Axis, Legend select with options corresponding to the name of columns in the database for a given report.
 
-8. Chart description, pre-filled by default if provided on the Home -> System Administration -> Advanced Administration -> Manage Report Definitions -> Report Administration page, the ability to change to another, the only optional field that may be empty.
+8. Y-Axis Numbers Type, select with options in which we declare what type of numbers (Integers or Decimals) should be use in Y-Axis.
 
-9. Inputs with margins and colors, pre-filled with the possibility of changing.
+9. Chart description, pre-filled by default if provided on the Home -> System Administration -> Advanced Administration -> Manage Report Definitions -> Report Administration page, the ability to change to another, the only optional field that may be empty.
 
-10. Switch button 'Allow user to show table under the graph' allows admin to decide if table under the graph will be shown for user.
+10. Inputs with margins and colors, pre-filled with the possibility of changing.
 
-11. The add new report button creates a new, empty section for the next report to select and configure.
+11. Switch button 'Allow user to show table under the graph' allows admin to decide if table under the graph will be shown for user.
 
-12. Blank or incomplete report cannot be saved.
+12. The add new report button creates a new, empty section for the next report to select and configure.
 
-13. The return button takes you to the previous page without saving your configuration.
+13. Blank or incomplete report cannot be saved.
 
-14. The save button saves the configuration if all fields except the description are filled, otherwise an error message appears and empty fields are highlighted.
+14. The return button takes you to the previous page without saving your configuration.
+
+15. The save button saves the configuration if all fields except the description are filled, otherwise an error message appears and empty fields are highlighted.
 
 ### An example of a line chart configuration
 
-[[/uploads/Line_Chart_Configuration_Example_v2.png]]
+[[/uploads/Line_Chart_Configuration_Example_v4.png]]
 
 ### An example of a bar chart configuration
 
-[[/uploads/Bar_Chart_Configuration_Example_v2.png]]
+[[/uploads/Bar_Chart_Configuration_Example_v4.png]]
 
 ## Access to Charts configuration page
 
