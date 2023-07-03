@@ -5,6 +5,7 @@
 * [Introduction](#introduction)
 * [App Definition](#app-definition)
 * [How to configure displayed columns](#how-to-configure-displayed-columns)
+* [Default Flags](#default-flags)
 
 ## Introduction
 
@@ -70,3 +71,11 @@ Here is an example of an app definition with all possible columns configured:
     }
   
 If the 'tableColumns' section is not configured, then all columns will be displayed by default.
+
+## Default Flags
+
+Connect for Life currently has following default patient flags:
+
+* Missed last 3 visits - indicates when the patient missed the last 3 visits (in a row)
+* Consent pending - indicates when the patient did not consent to receive messages from CfL platform
+* Incorrect pincode - indicates when the patient entered incorrect pincode three times during a call
