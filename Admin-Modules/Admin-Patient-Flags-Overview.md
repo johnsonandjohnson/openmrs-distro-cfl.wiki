@@ -76,6 +76,6 @@ If the 'tableColumns' section is not configured, then all columns will be displa
 
 Connect for Life currently has following default patient flags:
 
-* Missed last 3 visits - indicates when the patient missed the last 3 visits (in a row)
-* Consent pending - indicates when the patient did not consent to receive messages from CfL platform
-* Incorrect pincode - indicates when the patient entered incorrect pincode three times during a call
+* **Missed last 3 visits** - indicates when the patient missed the last 3 visits (in a row)
+* **Consent pending** - indicates when the patient did not consent to receive messages from CfL platform
+* **Incorrect pincode** - indicates when the patient entered incorrect pincode three times during a call
