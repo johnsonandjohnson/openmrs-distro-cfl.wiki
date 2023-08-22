@@ -36,11 +36,13 @@ Project entry can be added directly to the database but more convenient method i
 Endpoint URL: 
 <server_address>/openmrs/ws/rest/v1/project
 HTTP Method: POST
-`Example JSON Body:
-{
-    "name": "Test Project",
-    "slug": "test-project"
-}`
+Example JSON Body:
+`
+    {
+        "name": "Test Project",
+        "slug": "test-project"
+    }
+`
 
 To verify if project has been added successfully we can list all of the projects using following API:
 Endpoint URL: 
