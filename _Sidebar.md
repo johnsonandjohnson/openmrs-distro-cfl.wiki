@@ -33,6 +33,7 @@
 * [[SMS|Admin-SMS]]
 * [[Visits|Admin-Visits]]
 * [[Patient Flags Overview|Admin-Patient-Flags-Overview]]
+* [[Multiproject|Multiproject]]
 </details>
 
 <details>
