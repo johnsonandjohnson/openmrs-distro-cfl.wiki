@@ -7,7 +7,8 @@
 
 ## Introduction
 
-Multiproject is a module that allows making a lot of configurable things in application depending on a 'Project'. Project is a simple entity stored as a location attribute that can be set when creating/editing a location. The main idea of this approach is having multiple implementations on one server and different configuration for each of them. 
+Multiproject is a module that allows making a lot of configurable things in application depending on a 'Project'. Project is a simple entity stored as a location attribute that can be set when creating/editing a location. 
+The main idea of this approach is having multiple implementations on one server and different configuration for each of them. 
 
 Example:
 
@@ -15,7 +16,8 @@ We want to have Impl_A and Impl_B. Each of them wants to have different registra
 
 How to solve it?
 
-We create two Projects - Project_ImplA and Project_ImplB, assign them to locations, configure appropriate registration forms for them, assign these forms to appropriate projects. From now when the user logs in to the application he will see the registration form that has been assigned to the project connected to the location chosen during logging in.
+We create two Projects - Project_ImplA and Project_ImplB -> assign them to locations -> configure appropriate registration forms for them -> assign these forms to appropriate projects. 
+From now when the user logs in to the application he will see the registration form that has been assigned to the project connected to the location chosen during logging in.
 
 **This module has no UI so whole configuration is performed via backend.**
 
@@ -25,7 +27,7 @@ We create two Projects - Project_ImplA and Project_ImplB, assign them to locatio
 * Some CfL entities
 * Some global properties
 
-Details in How to configure project assignments?
+Details in [How to configure project assignments](#how-to-configure-project-assignments)
 
 ## How to configure project?
 
@@ -35,12 +37,11 @@ Project is a simple database entity (multiproject_project) that has two main req
 
 Project entry can be added directly to the database but more convenient method is to call the API that will create appropriate entry in database:
 
-Endpoint URL:
-server_address/openmrs/ws/rest/v1/project
+_Endpoint URL_: server_address/openmrs/ws/rest/v1/project
 
-HTTP Method: POST
+_HTTP Method:_ POST
 
-Example JSON Body:
+_Example JSON Body:_
 
     {
         "name": "Test Project",
@@ -50,9 +51,9 @@ Example JSON Body:
 
 To verify if project has been added successfully we can list all of the projects using following API:
 
-Endpoint URL: server_address/openmrs/ws/rest/v1/project
+_Endpoint URL_: server_address/openmrs/ws/rest/v1/project
 
-HTTP Method: GET
+_HTTP Method:_ GET
 
 ## How to configure project assignments?
 
@@ -79,17 +80,17 @@ Examples:
 If any object of a given class has no assignment then it will be available for each project.
  
 Project assignment requires three main fields:
-* project - uuid of Project to which we want to assign the object
-* objectClass - full path to the object class we want to assign
-* objectId - uuid of the object we want to assign
+    * project - uuid of Project to which we want to assign the object
+    * objectClass - full path to the object class we want to assign
+    * objectId - uuid of the object we want to assign
  
 API for creating entry in database:
 
-Endpoint URL: server_address/openmrs/ws/rest/v1/projectAssignment
+_Endpoint URL:_ server_address/openmrs/ws/rest/v1/projectAssignment
 
-HTTP Method: POST
+_HTTP Method:_ POST
 
-Example JSON Body:
+_Example JSON Body:_
     
     {
         "project": "59edb919-7e5b-454d-b6d5-91db99060722",
