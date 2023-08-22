@@ -33,16 +33,18 @@ Project is a simple database entity (multiproject_project) that has two main req
 
 Project entry can be added directly to the database but more convenient method is to call the API that will create appropriate entry in database:
 
-Endpoint URL: <server_address>/openmrs/ws/rest/v1/project
+Endpoint URL: 
+<server_address>/openmrs/ws/rest/v1/project
 HTTP Method: POST
-Example JSON Body:
+`Example JSON Body:
 {
     "name": "Test Project",
     "slug": "test-project"
-}
+}`
 
 To verify if project has been added successfully we can list all of the projects using following API:
-Endpoint URL: <server_address>/openmrs/ws/rest/v1/project
+Endpoint URL: 
+<server_address>/openmrs/ws/rest/v1/project
 HTTP Method: GET
 
 ## How to configure project assignments?
@@ -76,14 +78,15 @@ Project assignment requires three main fields:
  
 API for creating entry in database:
 
-Endpoint URL: <server_address>/openmrs/ws/rest/v1/projectAssignment
+Endpoint URL: 
+<server_address>/openmrs/ws/rest/v1/projectAssignment
 HTTP Method: POST
 Example JSON Body:
-{
+`{
     "project": "59edb919-7e5b-454d-b6d5-91db99060722",
     "objectClass": "org.openmrs.module.visits.api.entity.VisitTime",
     "objectId": "786f87d2-15be-11ee-91ba-0242ac130005"
-}
+}`
  
 Result: Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
 
