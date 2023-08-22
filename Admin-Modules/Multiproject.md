@@ -13,7 +13,7 @@ The main idea of this approach is having multiple implementations on one server 
 
 Example:
 
-We want to have Impl_A and Impl_B. Each of them wants to have different registration form. 
+We want to have Impl_A and Impl_B on one instance. Each of them wants to have different registration form. 
 
 How to solve it?
 
