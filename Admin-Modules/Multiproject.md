@@ -108,7 +108,7 @@ Result:
 
 Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
 
-* New global properties with project slug suffix, used for following GPs:
+* **New global properties with project slug suffix, used for following GPs:**
     - visits.extraSchedulingInformationEnabled
     - visits.holidayWeekdays
     - visits.upcoming-visits-limit
@@ -121,6 +121,6 @@ Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for us
     - messages.shouldSendReminderViaCall
     - messages.shouldSendReminderViaWhatsApp
 
-Examples:
+Example:
 
 visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
