@@ -7,39 +7,99 @@
 
 ## Introduction
 
-Multiproject is a module that allows making a lot of configurable things in application depending on a 'Project'. Project is a location attribute that can be set when creating/editing a location. The main idea of this approach is having multiple implementations on one server and different configuration for each of them. 
+Multiproject is a module that allows making a lot of configurable things in application depending on a 'Project'. Project is a simple entity stored as a location attribute that can be set when creating/editing a location. The main idea of this approach is having multiple implementations on one server and different configuration for each of them. 
 
-Example: 
+Example:
+
 We want to have Impl_A and Impl_B. Each of them wants to have different registration form. How to solve it?
+
 We create two Projects - Project_ImplA and Project_ImplB, assign them to locations, configure appropriate registration forms for them, assign these forms to appropriate projects. From now when the user logs in to the application he will see the registration form that has been assigned to the project connected to the location chosen during logging in.
 
 **This module has no UI so whole configuration is performed via backend.**
 
 ## What is supported by Multiproject?
 
-* Tiles on Homepage
-* Registration forms
-* Programs visible on patient dashboard
-* Widgets on patient dashboard
-* Patient flags
-* Application logo
-* Visit statuses
-* Visit times
-* Visit types
-* Message types
-* Some of global properties related to Visits:
-    * visits.extraSchedulingInformationEnabled
-    * visits.holidayWeekdays
-    * visits.upcoming-visits-limit
-    * visits.past-visits-limit
-    * visits.visit-form-uris
-    * message.daysToCallBeforeVisit.default
-    * visits.shouldCreateFirstVisit
-    * visits.shouldCreateFutureVisit
-    * messages.shouldSendReminderViaSms
-    * messages.shouldSendReminderViaCall
-    * messages.shouldsendReminderViaWhatsApp
+* Apps/Extensions
+* Some CfL entities
+* Some global properties
 
-## How to configure projects?
+Details in How to configure project assignments?
+
+## How to configure project?
+
+Project is a simple database entity (multiproject_project) that has two main required fields:
+* name - project name, visible in Project select when creating a location, e.g. Test Project
+* slug - project 'alias', used in backend actions, the best to avoid white characters, e.g. test-project
+
+Project entry can be added directly to the database but more convenient method is to call the API that will create appropriate entry in database:
+
+Endpoint URL: <server_address>/openmrs/ws/rest/v1/project
+HTTP Method: POST
+Example JSON Body:
+{
+    "name": "Test Project",
+    "slug": "test-project"
+}
+
+To verify if project has been added successfully we can list all of the projects using following API:
+Endpoint URL: <server_address>/openmrs/ws/rest/v1/project
+HTTP Method: GET
 
 ## How to configure project assignments?
+
+There are three ways how different things can be assigned to the project:
+
+* New app/extension id with project slug suffix, used for:
+ - tiles
+ - registration forms
+ - widgets on patient dashboard
+ - aplication logos
+
+Examples:
+- Main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
+- main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
+
+* New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
+ - programs
+ - patient flags
+ - visit statuses
+ - visit times
+ - visit types
+ - messages templates
+ 
+If any object of a given class has no assignment then it will be available for each project.
+ 
+Project assignment requires three main fields:
+* project - uuid of Project to which we want to assign the object
+* objectClass - full path to the object class we want to assign
+* objectId - uuid of the object we want to assign
+ 
+API for creating entry in database:
+
+Endpoint URL: <server_address>/openmrs/ws/rest/v1/projectAssignment
+HTTP Method: POST
+Example JSON Body:
+{
+    "project": "59edb919-7e5b-454d-b6d5-91db99060722",
+    "objectClass": "org.openmrs.module.visits.api.entity.VisitTime",
+    "objectId": "786f87d2-15be-11ee-91ba-0242ac130005"
+}
+ 
+Result: Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
+
+* New global properties with project slug suffix, used for following GPs:
+- visits.extraSchedulingInformationEnabled
+- visits.holidayWeekdays
+- visits.upcoming-visits-limit
+- visits.past-visits-limit
+- visits.visit-form-uris
+- message.daysToCallBeforeVisit.default
+- visits.shouldCreateFirstVisit
+- visits.shouldCreateFutureVisit
+- messages.shouldSendReminderViaSms
+- messages.shouldSendReminderViaCall
+- messages.shouldSendReminderViaWhatsApp
+
+Examples:
+
+- visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
