@@ -11,7 +11,9 @@ Multiproject is a module that allows making a lot of configurable things in appl
 
 Example:
 
-We want to have Impl_A and Impl_B. Each of them wants to have different registration form. How to solve it?
+We want to have Impl_A and Impl_B. Each of them wants to have different registration form. 
+
+How to solve it?
 
 We create two Projects - Project_ImplA and Project_ImplB, assign them to locations, configure appropriate registration forms for them, assign these forms to appropriate projects. From now when the user logs in to the application he will see the registration form that has been assigned to the project connected to the location chosen during logging in.
 
@@ -59,22 +61,22 @@ HTTP Method: GET
 There are three ways how different things can be assigned to the project:
 
 * New app/extension id with project slug suffix, used for:
- - tiles
- - registration forms
- - widgets on patient dashboard
- - aplication logos
+     - tiles
+     - registration forms
+     - widgets on patient dashboard
+     - aplication logos
 
 Examples:
-- Main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
-- main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
+    - Main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
+    - main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
 
 * New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
- - programs
- - patient flags
- - visit statuses
- - visit times
- - visit types
- - messages templates
+     - programs
+     - patient flags
+     - visit statuses
+     - visit times
+     - visit types
+     - messages templates
  
 If any object of a given class has no assignment then it will be available for each project.
  
@@ -86,8 +88,11 @@ Project assignment requires three main fields:
 API for creating entry in database:
 
 Endpoint URL: 
-<server_address>/openmrs/ws/rest/v1/projectAssignment
+
+server_address/openmrs/ws/rest/v1/projectAssignment
+
 HTTP Method: POST
+
 Example JSON Body:
     {
         "project": "59edb919-7e5b-454d-b6d5-91db99060722",
@@ -95,21 +100,23 @@ Example JSON Body:
         "objectId": "786f87d2-15be-11ee-91ba-0242ac130005"
     }
  
-Result: Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
+Result: 
+
+Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
 
 * New global properties with project slug suffix, used for following GPs:
-- visits.extraSchedulingInformationEnabled
-- visits.holidayWeekdays
-- visits.upcoming-visits-limit
-- visits.past-visits-limit
-- visits.visit-form-uris
-- message.daysToCallBeforeVisit.default
-- visits.shouldCreateFirstVisit
-- visits.shouldCreateFutureVisit
-- messages.shouldSendReminderViaSms
-- messages.shouldSendReminderViaCall
-- messages.shouldSendReminderViaWhatsApp
+    - visits.extraSchedulingInformationEnabled
+    - visits.holidayWeekdays
+    - visits.upcoming-visits-limit
+    - visits.past-visits-limit
+    - visits.visit-form-uris
+    - message.daysToCallBeforeVisit.default
+    - visits.shouldCreateFirstVisit
+    - visits.shouldCreateFutureVisit
+    - messages.shouldSendReminderViaSms
+    - messages.shouldSendReminderViaCall
+    - messages.shouldSendReminderViaWhatsApp
 
 Examples:
 
-- visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
+    - visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
