@@ -34,7 +34,7 @@ Project is a simple database entity (multiproject_project) that has two main req
 Project entry can be added directly to the database but more convenient method is to call the API that will create appropriate entry in database:
 
 Endpoint URL:
-<server_address>/openmrs/ws/rest/v1/project
+server_address/openmrs/ws/rest/v1/project
 HTTP Method: POST
 Example JSON Body:
 
