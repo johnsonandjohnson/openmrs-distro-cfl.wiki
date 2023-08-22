@@ -50,9 +50,7 @@ Example JSON Body:
 
 To verify if project has been added successfully we can list all of the projects using following API:
 
-Endpoint URL: 
-
-server_address/openmrs/ws/rest/v1/project
+Endpoint URL: server_address/openmrs/ws/rest/v1/project
 
 HTTP Method: GET
 
@@ -87,13 +85,12 @@ Project assignment requires three main fields:
  
 API for creating entry in database:
 
-Endpoint URL: 
-
-server_address/openmrs/ws/rest/v1/projectAssignment
+Endpoint URL: server_address/openmrs/ws/rest/v1/projectAssignment
 
 HTTP Method: POST
 
 Example JSON Body:
+    
     {
         "project": "59edb919-7e5b-454d-b6d5-91db99060722",
         "objectClass": "org.openmrs.module.visits.api.entity.VisitTime",
@@ -119,4 +116,4 @@ Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for us
 
 Examples:
 
-    - visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
+visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
