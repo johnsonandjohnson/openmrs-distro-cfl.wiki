@@ -8,6 +8,7 @@
 ## Introduction
 
 Multiproject is a module that allows making a lot of configurable things in application depending on a 'Project'. Project is a simple entity stored as a location attribute that can be set when creating/editing a location. 
+
 The main idea of this approach is having multiple implementations on one server and different configuration for each of them. 
 
 Example:
@@ -17,6 +18,7 @@ We want to have Impl_A and Impl_B. Each of them wants to have different registra
 How to solve it?
 
 We create two Projects - Project_ImplA and Project_ImplB -> assign them to locations -> configure appropriate registration forms for them -> assign these forms to appropriate projects. 
+
 From now when the user logs in to the application he will see the registration form that has been assigned to the project connected to the location chosen during logging in.
 
 **This module has no UI so whole configuration is performed via backend.**
@@ -32,8 +34,8 @@ Details in [How to configure project assignments](#how-to-configure-project-assi
 ## How to configure project?
 
 Project is a simple database entity (multiproject_project) that has two main required fields:
-* name - project name, visible in Project select when creating a location, e.g. Test Project
-* slug - project 'alias', used in backend actions, the best to avoid white characters, e.g. test-project
+* **name** - project name, visible in Project select when creating a location, e.g. Test Project
+* **slug** - project 'alias', used in backend actions, the best to avoid white characters, e.g. test-project
 
 Project entry can be added directly to the database but more convenient method is to call the API that will create appropriate entry in database:
 
@@ -49,6 +51,7 @@ _Example JSON Body:_
     }
 
 
+
 To verify if project has been added successfully we can list all of the projects using following API:
 
 _Endpoint URL_: server_address/openmrs/ws/rest/v1/project
@@ -59,17 +62,18 @@ _HTTP Method:_ GET
 
 There are three ways how different things can be assigned to the project:
 
-* New app/extension id with project slug suffix, used for:
+* **New app/extension id with project slug suffix, used for:**
      - tiles
      - registration forms
      - widgets on patient dashboard
      - aplication logos
 
 Examples:
-    - Main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
-    - main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
 
-* New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
+- main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
+- main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
+
+* **New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:**
      - programs
      - patient flags
      - visit statuses
@@ -77,12 +81,14 @@ Examples:
      - visit types
      - messages templates
  
-If any object of a given class has no assignment then it will be available for each project.
+**If any object of a given class has no assignment then it will be available for each project.**
  
 Project assignment requires three main fields:
-    * project - uuid of Project to which we want to assign the object
-    * objectClass - full path to the object class we want to assign
-    * objectId - uuid of the object we want to assign
+
+* **project** - uuid of Project to which we want to assign the object
+* **objectClass** - full path to the object class we want to assign
+* **objectId** - uuid of the object we want to assign
+
  
 API for creating entry in database:
 
