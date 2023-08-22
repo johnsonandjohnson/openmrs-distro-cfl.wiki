@@ -9,7 +9,7 @@
 
 Multiproject is a module that allows making a lot of configurable things in application depending on a 'Project'. Project is a simple entity stored as a location attribute that can be set when creating/editing a location. 
 
-**The main idea of this approach is having multiple implementations on one server and different configuration for each of them. **
+The main idea of this approach is having multiple implementations on one server and different configuration for each of them.
 
 Example:
 
