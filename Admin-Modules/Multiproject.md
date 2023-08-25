@@ -35,7 +35,7 @@ Details in [How to configure project assignments](#how-to-configure-project-assi
 
 Project is a simple database entity (multiproject_project) that has two main required fields:
 * **name** - project name, visible in Project select when creating a location, e.g. Test Project
-* **slug** - project 'alias', used in backend actions, the best to avoid white characters, e.g. test-project
+* **slug** - project 'alias', used in backend actions, should not contain any special characters except '-', e.g. test-project
 
 Project entry can be added directly to the database but more convenient method is to call the API that will create appropriate entry in database:
 
@@ -86,8 +86,8 @@ Examples:
 Project assignment requires three main fields:
 
 * **project** - uuid of Project to which we want to assign the object
-* **objectClass** - full path to the object class we want to assign
-* **objectId** - uuid of the object we want to assign
+* **objectClass** - fully qualified class name
+* **objectId** - object's ID, usually UUID
 
  
 API for creating entry in database:
