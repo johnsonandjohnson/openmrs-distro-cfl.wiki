@@ -62,7 +62,8 @@ _HTTP Method:_ GET
 
 There are three ways how different things can be assigned to the project:
 
-* **New app/extension id with project slug suffix, used for:**
+### * **New app/extension id with project slug suffix, used for:**
+
      - tiles
      - registration forms
      - widgets on patient dashboard
@@ -70,8 +71,8 @@ There are three ways how different things can be assigned to the project:
 
 Examples:
 
-    - main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
-    - main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
+- main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
+- main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
 
 * **New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:**
      - programs
