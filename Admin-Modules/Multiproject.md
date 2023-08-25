@@ -64,24 +64,24 @@ There are three ways how different things can be assigned to the project:
 
 ### 1. New app/extension id with project slug suffix, used for:
 
-     - tiles
-     - registration forms
-     - widgets on patient dashboard
-     - aplication logos
+ - tiles
+ - registration forms
+ - widgets on patient dashboard
+ - aplication logos
 
 _Examples:_
 
-- main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
-- main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
+- main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient**.test-project**' then this app will be visible for users assigned to project with test-project slug.
+- main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext**.test-project**' then this app will be visible for users assigned to project with test-project slug.
 
 ### 2. New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
 
-     - programs
-     - patient flags
-     - visit statuses
-     - visit times
-     - visit types
-     - messages templates
+ - programs
+ - patient flags
+ - visit statuses
+ - visit times
+ - visit types
+ - messages templates
  
 **If any object of a given class has no assignment then it will be available for each project.**
  
@@ -112,17 +112,17 @@ _Result:_
 
 ### 3. New global properties with project slug suffix, used for following GPs:
 
-    - visits.extraSchedulingInformationEnabled
-    - visits.holidayWeekdays
-    - visits.upcoming-visits-limit
-    - visits.past-visits-limit
-    - visits.visit-form-uris
-    - message.daysToCallBeforeVisit.default
-    - visits.shouldCreateFirstVisit
-    - visits.shouldCreateFutureVisit
-    - messages.shouldSendReminderViaSms
-    - messages.shouldSendReminderViaCall
-    - messages.shouldSendReminderViaWhatsApp
+- visits.extraSchedulingInformationEnabled
+- visits.holidayWeekdays
+- visits.upcoming-visits-limit
+- visits.past-visits-limit
+- visits.visit-form-uris
+- message.daysToCallBeforeVisit.default
+- visits.shouldCreateFirstVisit
+- visits.shouldCreateFutureVisit
+- messages.shouldSendReminderViaSms
+- messages.shouldSendReminderViaCall
+- messages.shouldSendReminderViaWhatsApp
 
 _Example:_
 
