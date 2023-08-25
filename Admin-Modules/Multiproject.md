@@ -11,7 +11,7 @@ Multiproject is a module that allows making a lot of configurable things in appl
 
 The main idea of this approach is having multiple implementations on one server and different configuration for each of them.
 
-Example:
+_Example:_
 
 We want to have Impl_A and Impl_B on one instance. Each of them wants to have different registration form. 
 
@@ -62,19 +62,19 @@ _HTTP Method:_ GET
 
 There are three ways how different things can be assigned to the project:
 
-### New app/extension id with project slug suffix, used for:
+### 1. New app/extension id with project slug suffix, used for:
 
      - tiles
      - registration forms
      - widgets on patient dashboard
      - aplication logos
 
-Examples:
+_Examples:_
 
 - main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
 - main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
 
-### New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
+### 2. New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
 
      - programs
      - patient flags
@@ -106,11 +106,11 @@ _Example JSON Body:_
         "objectId": "786f87d2-15be-11ee-91ba-0242ac130005"
     }
  
-Result: 
+_Result:_ 
 
-Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
+**Visit time** with **786f87d2-15be-11ee-91ba-0242ac130005** uuid will be visible for users assigned to Project with **59edb919-7e5b-454d-b6d5-91db9906072**2 uuid.
 
-### New global properties with project slug suffix, used for following GPs:
+### 3. New global properties with project slug suffix, used for following GPs:
 
     - visits.extraSchedulingInformationEnabled
     - visits.holidayWeekdays
@@ -124,6 +124,6 @@ Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for us
     - messages.shouldSendReminderViaCall
     - messages.shouldSendReminderViaWhatsApp
 
-Example:
+_Example:_
 
 visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
