@@ -126,4 +126,4 @@ _Result:_
 
 _Example:_
 
-visits.extraSchedulingInformationEnabled.test-project - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
+visits.extraSchedulingInformationEnabled**.test-project** - this GP will be used for users assigned to Project with test-project slug. If does not exist then basic 'visits.extraSchedulingInformationEnabled' GP will be used
