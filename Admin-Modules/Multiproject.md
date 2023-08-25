@@ -62,7 +62,7 @@ _HTTP Method:_ GET
 
 There are three ways how different things can be assigned to the project:
 
-# * New app/extension id with project slug suffix, used for:
+### New app/extension id with project slug suffix, used for:
 
      - tiles
      - registration forms
@@ -74,7 +74,8 @@ Examples:
 - main registration form app called 'cflui.registerPatient' is used by default. If you create app called 'cflui.registerPatient.test-project' then this app will be visible for users assigned to project with test-project slug.
 - main CfL app logo is defined in app extensions called 'cfl.openmrs.logo.ext'. If you create app extension called 'cfl.openmrs.logo.ext.test-project' then this app will be visible for users assigned to project with test-project slug.
 
-* **New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:**
+### New entries in multiproject_project_assignment database table where we configure which object of which class will be assigned to which project, used for:
+
      - programs
      - patient flags
      - visit statuses
@@ -109,7 +110,8 @@ Result:
 
 Visit time with 786f87d2-15be-11ee-91ba-0242ac130005 uuid will be visible for users assigned to Project with 59edb919-7e5b-454d-b6d5-91db99060722 uuid.
 
-* **New global properties with project slug suffix, used for following GPs:**
+### New global properties with project slug suffix, used for following GPs:
+
     - visits.extraSchedulingInformationEnabled
     - visits.holidayWeekdays
     - visits.upcoming-visits-limit
