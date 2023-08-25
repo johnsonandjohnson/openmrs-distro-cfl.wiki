@@ -62,8 +62,7 @@ _HTTP Method:_ GET
 
 There are three ways how different things can be assigned to the project:
 
-# 
-* New app/extension id with project slug suffix, used for:
+# * New app/extension id with project slug suffix, used for:
 
      - tiles
      - registration forms
