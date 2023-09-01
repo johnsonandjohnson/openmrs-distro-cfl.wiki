@@ -28,7 +28,9 @@ After that, you are being redirected to the page where you can provide all of th
 
 [[/uploads/adminlocation1_3.PNG]]
 
-After logging out and logging in again, added locations should be available on the location dropdown list on the top right bar. It should also be available from other features using locations like e.g: manage visits or visits overview if a suitable location tag is added.
+Next, assign the newly added location to proper users. To see how existing User Accounts can be edited see [here](Admin-User-Accounts-and-Roles.md#edit-user-account), or [here](Admin-User-Accounts-and-Roles.md#add-user-account) to see how to add a new User Account.
+
+After logging out and logging in using the User Account with new, assigned location, the added locations should be available on the location dropdown list on the top right bar. It should also be available from other features using locations like e.g: manage visits or visits overview if a suitable location tag is added.
 
 [[/uploads/adminlocation1_4.png]]
 
