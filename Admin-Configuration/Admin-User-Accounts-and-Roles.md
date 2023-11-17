@@ -31,9 +31,9 @@ In the "User Account Details"" section, "Username", "Locations", "User Role" and
 
 [[/uploads/adminaccount1_2.png]]
 
-Username must be between 2 and 50 characters and only letters, digits, '.', '-', and '_' are allowed.
-It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox. This location will determine to which location this user can login and view visits.
-The user role will determine the type of account.
+* Username must be between 2 and 50 characters and only letters, digits, '.', '-', and '_' are allowed.
+* It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox. This location will determine to which location this user can login and view visits.
+* The user role will determine the type of account. One user can only be linked to one user role.
 
 |     |  User Role |
 | --- | --- |
