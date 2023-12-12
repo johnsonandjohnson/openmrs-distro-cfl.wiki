@@ -55,37 +55,41 @@
 |	Admin UI Module	|	adminui	|	1.3.0	|
 |	Allergy UI Module	|	allergyui	|	1.8.3-SNAPSHOT	|
 |	App Framework Module	|	appframework	|	2.15.0-SNAPSHOT	|
+|   Appointments    |   appointments    |   1.6.0-SNAPSHOT  |
 |	App UI Module	|	appui	|	1.13.0-SNAPSHOT	|
 |	Attachments	|	attachments	|	2.4.0	|
 |	Calculation	|	calculation	|	1.2	|
-|	Core Apps Module	|	coreapps	|	1.29.0	|
+|   Cohort  |   cohort  |   3.1.0-SNAPSHOT |
+|	Core Apps Module	|	coreapps	|	1.39.0	|
 |	Data Exchange Module	|	dataexchange	|	1.3.4	|
-|	EMR API Module	|	emrapi	|	1.29.0-SNAPSHOT	|
+|	EMR API Module	|	emrapi	|	1.34.0	|
 |	Event Module	|	event	|	2.9.0-SNAPSHOT	|
-|	FHIR Module	|	fhir	|	1.20.0	|
+|	FHIR Module	|	fhir2	|	1.11.0	|
 |	Form Entry App Module	|	formentryapp	|	1.4.2	|
 |	HTML Form Entry	|	htmlformentry	|	4.0.1-cfl.1 (Custom Connect for Life™ fork!)	|
 |	HTML Form Entry UI Framework Integration Module	|	htmlformentryui	|	2.0.0-SNAPSHOT	|
 |	HTML Widgets	|	htmlwidgets	|	1.10.0	|
-|	ID Generation	|	idgen	|	4.5.0	|
+|	ID Generation	|	idgen	|	4.7.0	|
 |	Legacy UI Module	|	legacyui	|	1.6.0	|
 |	Location Based Access Control	|	locationbasedaccess	|	0.3.0-SNAPSHOT	|
 |	Metadata Deploy	|	metadatadeploy	|	1.11.0	|
-|	Metadata Mapping	|	metadatamapping	|	1.3.4	|
+|	Metadata Mapping	|	metadatamapping	|	1.4.0	|
 |	Metadata Sharing	|	metadatasharing	|	1.6.0	|
+|   O3   Forms   |  o3forms |   2.2.0 |
 |	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
 |	Open Web Apps Module	|	owa	|	1.10.0	|
-|	OpenMRS UI Framework	|	uiframework	|	3.19.0	|
-|	Patient Flags Module	|	patientflags	|	3.0.3-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	OpenMRS UI Framework	|	uiframework	|	3.22.1	|
+|	Patient Flags Module	|	patientflags	|	3.0.5-cfl.1 (Custom Connect for Life™ fork!)	|
 |	Provider Management Module	|	providermanagement	|	2.10.0	|
 |	Registration App Module	|	registrationapp	|	1.20.0-SNAPSHOT	|
 |	Registration Core Module	|	registrationcore	|	1.9.0	|
 |	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
-|	Reporting REST	|	reportingrest	|	1.11.0	|
-|	Reporting UI Module	|	reportingui	|	1.6.0	|
-|	Rest Web Services OMOD	|	webservices.rest	|	2.29.1-SNAPSHOT (Custom Connect for Life™ fork!)	|
+|	Reporting REST	|	reportingrest	|	1.12.0	|
+|	Reporting UI Module	|	reportingui	|	1.12.0	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.41.0.756cd3 (Custom Connect for Life™ fork!)	|
 |	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
+|   Spa |   spa   | 1.0.9-SNAPSHOT |
 |	UI Commons Module	|	uicommons	|	2.14.0-SNAPSHOT	|
 |	UI Library Module	|	uilibrary	|	2.0.6	|
 
