@@ -28,7 +28,13 @@
 
 #### Changes
 
-1. Visits
+1. Released new Files module.
+2. Released new Multiproject module.
+3. Added infrastructure for handling multiple projects in OpenMRS.
+4. Implemented new Visit Overview redesign.
+5. Moved translations from FE to BE side.
+4. Performance improvements related to HTML forms.
+5. Various small fixes and improvements.
 
 #### Connect for Life modules
 
