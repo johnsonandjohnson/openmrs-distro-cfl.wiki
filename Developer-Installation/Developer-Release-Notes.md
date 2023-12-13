@@ -85,8 +85,8 @@
 |	Registration Core Module	|	registrationcore	|	1.9.0	|
 |	Reporting	|	reporting	|	1.21.0-SNAPSHOT (Custom Connect for Life™ fork!)	|
 |	Reporting Compatibility	|	reportingcompatibility	|	2.0.6	|
-|	Reporting REST	|	reportingrest	|	1.12.0	|
-|	Reporting UI Module	|	reportingui	|	1.12.0	|
+|	Reporting REST	|	reportingrest	|	1.12.0-SNAPSHOT	|
+|	Reporting UI Module	|	reportingui	|	1.12.0-SNAPSHOT	|
 |	Rest Web Services OMOD	|	webservices.rest	|	2.41.0.756cd3 (Custom Connect for Life™ fork!)	|
 |	Serialization Xstream	|	serialization.xstream	|	0.2.14	|
 |   Spa |   spa   | 1.0.9-SNAPSHOT |
@@ -412,8 +412,9 @@
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://github.com/johnsonandjohnson/openmrs-module-callflows)
 
-#### 1.1.13
-_Maintenance release_
+#### 1.1.13 (CfL v8.0)
+1. Fix: Recognized usage of Transactions in callflow services
+2. Fix: Fixed incorrect recall jobs created because of concurrent calls limit
 
 #### 1.1.12 (CfL v7.0)
 1. Fix: Fixed some DB connection leaks
@@ -447,8 +448,9 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
 
-#### 1.2.1
-_Maintenance release_
+#### 1.2.1 (CfL v8.0)
+1. New: Allowed to use logical values in visualization graphs
+2. New: Added some common translations
 
 #### 1.2.0 (CfL v7.0)
 1. New: Added API for locations base chart report data
@@ -472,8 +474,15 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
 
-#### 1.4.2
-_Maintenance release_
+#### 1.5.0 (CfL v8.0)
+1. New: Integrated with multiproject module
+2. New: Added common translations for multiple modules usage
+3. New: Minor adjustments to allow project based logo
+4. New: Added security headers to allow use FE components from external sources 
+5. New: Added latest version of Program Form
+6. New: Various code quality improvements
+7. Fix: Fixed invisible drug details in Program form
+8. Fix: Fixed issue with incorrect redirect on manage account page table
 
 #### 1.4.1 (CfL v7.0)
 1. New: Redirecting to patient dashboard after saving program form
@@ -529,8 +538,13 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://github.com/johnsonandjohnson/openmrs-module-cfl-core)
 
-#### 1.11.2
-_Maintenance release_
+#### 1.12.0 (CfL v8.0)
+1. New: Made some pages translatable
+2. New: Added cleanup job to automatic removal for old tasks
+3. New: Added some missing attributes for default configuration
+4. New: Various code quality improvements
+5. Fix: Retain identifiers preferred flag
+6. Fix: Improved Refill Visit Note and Medical Visit Note logic
 
 #### 1.11.1 (CfL v7.0)
 1. Fix: Fixed race condition in Welcome Message vs Create default templates for patient
@@ -587,8 +601,14 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/johnsonandjohnson/openmrs-owa-cfl)
 
-#### 1.9.1
-_Maintenance release_
+#### 1.9.2 (CfL v8.0)
+1. New: Made multiple UI components translatable using BE translations
+2. New: Added support for multiple columns configuration for multiproject 
+3. New: Added support for patient flags overview configuration for multiproject 
+4. New: Adapted conditions page to latest core apps/emr api module changes
+5. New: Various code quality improvements
+6. Fix: Fixed some FE build issue
+7. Fix: Fixed non coded condition label on manage condition page
 
 #### 1.9.0 (CfL v7.0)
 1. Fix: Some fixes and improvements on Manage Notification Configuration page
@@ -648,8 +668,8 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://github.com/johnsonandjohnson/openmrs-module-etllite)
 
-#### 1.1.11
-_Maintenance release_
+#### 1.1.11 (CfL v8.0)
+1. Fix: Fixed some FE build issue
 
 #### 1.1.10 (CfL v7.0)
 -
@@ -679,15 +699,17 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-files](https://github.com/johnsonandjohnson/openmrs-module-files)
 
-#### 1.0.0
-_Maintenance release_
+#### 1.0.0 (CfL v8.0)
+1. New: New released module. Files module facilitates upload/download files into OpenMRS database
 
 ### Messages
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://github.com/johnsonandjohnson/openmrs-module-messages)
 
-#### 1.7.1
-_Maintenance release_
+#### 1.8.1  (CfL v8.0)
+1. New: Added ActorService to OpenMRS context
+2. New: Adapted messages module FE to use BE translations
+3. New: Adapted to new Spring version
 
 #### 1.7.0 (CfL v7.0)
 1. Fix: Avoiding reading all task definitions
@@ -730,15 +752,19 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-multiproject](https://github.com/johnsonandjohnson/openmrs-module-multiproject)
 
-#### 1.0.0
-_Maintenance release_
+#### 1.0.0 (CfL v8.0)
+1. New: New released module. The OpenMRS Multi-Project module deliver simplified multi-tenancy solution for an OpenMRS platform.
+    This module alone does not provide any functions out-of-the-box, it contains utilities to apply multi-project idea to any
+     OpenMRS distribution.
+2. New: Added infrastructure for handling multiple projects in OpenMRS
 
 ### SMS
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.com/johnsonandjohnson/openmrs-module-sms)
 
-#### 1.3.1
-_Maintenance release_
+#### 1.3.1 (CfL v8.0)
+1. Fix: Fixed some FE build issue
+2. Fix: Workaround config serialization in SMS controllers
 
 #### 1.3.0 (CfL v7.0)
 1. New: Optimized way of searching SMS records
@@ -784,8 +810,14 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://github.com/johnsonandjohnson/openmrs-module-visits)
 
-#### 1.4.1
-_Maintenance release_
+#### 1.4.1 (CfL v8.0)
+1. New: Added some common translations
+2. New: Implemented new Visit Overview redesign
+3. New: Blocked deleting a visit when data is already entered
+4. New: Various code quality improvements
+5. New: Adapted to new Spring version
+6. Fix: Improved visit widget on patient dashboard
+7. Fix: Fixed some FE build issue
 
 #### 1.4.0 (CfL v7.0)
 -
