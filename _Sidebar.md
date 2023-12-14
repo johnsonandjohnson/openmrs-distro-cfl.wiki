@@ -34,6 +34,7 @@
 * [[Visits|Admin-Visits]]
 * [[Patient Flags Overview|Admin-Patient-Flags-Overview]]
 * [[Multiproject|Multiproject]]
+* [[Patient Header|Patient-Header]]
 </details>
 
 <details>
