@@ -419,8 +419,10 @@
 Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://github.com/johnsonandjohnson/openmrs-module-callflows)
 
 #### 1.1.13 (CfL v8.0)
-1. Fix: Recognized usage of Transactions in callflow services
-2. Fix: Fixed incorrect recall jobs created because of concurrent calls limit
+1. New: Adapted to new Spring version
+2. Fix: Recognized usage of Transactions in callflow services
+3. Fix: Fixed incorrect recall jobs created because of concurrent calls limit
+4. Fix: Fixed some FE build issue
 
 #### 1.1.12 (CfL v7.0)
 1. Fix: Fixed some DB connection leaks
@@ -485,10 +487,9 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.c
 2. New: Added common translations for multiple modules usage
 3. New: Minor adjustments to allow project based logo
 4. New: Added security headers to allow use FE components from external sources 
-5. New: Added latest version of Program Form
+5. New: Updated Program Form version
 6. New: Various code quality improvements
-7. Fix: Fixed invisible drug details in Program form
-8. Fix: Fixed issue with incorrect redirect on manage account page table
+7. Fix: Fixed issue with incorrect redirect on manage account page table
 
 #### 1.4.1 (CfL v7.0)
 1. New: Redirecting to patient dashboard after saving program form
@@ -609,8 +610,8 @@ Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/
 
 #### 1.9.2 (CfL v8.0)
 1. New: Made multiple UI components translatable using BE translations
-2. New: Added support for multiple columns configuration for multiproject 
-3. New: Added support for patient flags overview configuration for multiproject 
+2. New: Added support for multiple columns in Find Patient section configuration for multiproject 
+3. New: Added support for columns in Patient Flags Overview section configuration for multiproject 
 4. New: Adapted conditions page to latest core apps/emr api module changes
 5. New: Various code quality improvements
 6. Fix: Fixed some FE build issue
@@ -759,10 +760,7 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://git
 Link: [https://github.com/johnsonandjohnson/openmrs-module-multiproject](https://github.com/johnsonandjohnson/openmrs-module-multiproject)
 
 #### 1.0.0 (CfL v8.0)
-1. New: New released module. The OpenMRS Multi-Project module deliver simplified multi-tenancy solution for an OpenMRS platform.
-    This module alone does not provide any functions out-of-the-box, it contains utilities to apply multi-project idea to any
-     OpenMRS distribution.
-2. New: Added infrastructure for handling multiple projects in OpenMRS
+1. New: Added infrastructure for handling multiple projects in OpenMRS
 
 ### SMS
 
