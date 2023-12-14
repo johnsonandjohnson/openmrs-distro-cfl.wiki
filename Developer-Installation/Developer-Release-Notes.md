@@ -610,12 +610,11 @@ Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/
 
 #### 1.9.2 (CfL v8.0)
 1. New: Made multiple UI components translatable using BE translations
-2. New: Added support for multiple columns in Find Patient section configuration for multiproject 
-3. New: Added support for columns in Patient Flags Overview section configuration for multiproject 
-4. New: Adapted conditions page to latest core apps/emr api module changes
-5. New: Various code quality improvements
-6. Fix: Fixed some FE build issue
-7. Fix: Fixed non coded condition label on manage condition page
+2. New: Added multiproject support for displayed columns in results table in Find Patient and Patient Flags Overview pages 
+3. New: Adapted conditions page to latest core apps/emr api module changes
+4. New: Various code quality improvements
+5. Fix: Fixed some FE build issue
+6. Fix: Fixed non coded condition label on manage condition page
 
 #### 1.9.0 (CfL v7.0)
 1. Fix: Some fixes and improvements on Manage Notification Configuration page
