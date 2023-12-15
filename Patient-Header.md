@@ -24,7 +24,7 @@ The header consists of two parts:
 
 ## Basic template of the app definition
 
-The configuration is done in the app definition **cfl.configurablePatientHeader**. Apart from the few standard fields in each app definition, a **config** section with **titleFields** and **attributeFields** sections is required, so the basic structure of app definition might looks like this:
+The configuration is done in the app definition **cfl.configurablePatientHeader**. Apart from the few standard fields in each app definition, a **config** section with **titleFields** and **attributeFields** sections is required, so the basic structure of app definition might look like this:
 
 `{
    "id":"cfl.configurablePatientHeader",
