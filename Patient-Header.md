@@ -27,31 +27,33 @@ The header consists of two parts:
 The configuration is done in the app definition **cfl.configurablePatientHeader**. Apart from the few standard fields in each app definition, a **config** section with **titleFields** and **attributeFields** sections is required, so the basic structure of app definition might look like this:
 
 `{
-   "id":"cfl.configurablePatientHeader",
-   
-   "description":"Used to configure fields/buttons displayed in patient header",
-   
-   "extensions":[
-   
-      {
-      
-         "id":"cfl.configurablePatientHeader.customHeader"
-         
-      }
-      
-   ],
-   
-   "config":{
-   
-      "titleFields":[
-         
-      ],
-      "attributeFields":[
-         
-      ]
-      
-   }
-   
+
+"id":"cfl.configurablePatientHeader",
+
+"description":"Used to configure fields/buttons displayed in patient header",
+
+"extensions":[
+
+{
+
+"id":"cfl.configurablePatientHeader.customHeader"
+
+}
+
+],
+
+"config":{
+
+"titleFields":[
+
+],
+
+"attributeFields":[
+
+]
+
+}
+
 }`
 
 Above configuration will display an empty patient header:
