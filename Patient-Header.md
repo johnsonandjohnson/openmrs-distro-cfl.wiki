@@ -256,6 +256,7 @@ will display:
 }`
 
 will display:
+
 [[/uploads/patientHeader3.png]]
 
 
@@ -354,6 +355,7 @@ will display:
 }`
 
 will display:
+
 [[/uploads/patientHeader4.png]]
 
 
