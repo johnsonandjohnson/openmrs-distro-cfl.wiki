@@ -182,8 +182,11 @@ Above buttons can be shown/hidden via properties in the config section (so outsi
 
 }`
 
+
 will display:
+
 [[/uploads/patientHeader2.png]]
+
 
 `{
    "id":"cfl.configurablePatientHeader",
