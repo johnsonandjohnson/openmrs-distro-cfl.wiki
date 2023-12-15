@@ -55,6 +55,7 @@ Each field configuration is a regular JSON object that consists of a few keys an
 
 * **label** - defines label displayed in patient header, this value usually will be empty in titleFields section and mainly used in attributeFields section, static text or translation key can be used here
 * **name** - defines property name from backend used to fetch data, it will almost always be used, but may be empty, it can be any Person Attribute, Patient Identifier or any patient-related field (_addresses,birthdate,voidReason,activeAttributes,patientId,personDateCreated,dateVoided,uuid,birthdateEstimated,deathdateEstimated,voidedBy,changedBy,familyName,personDateChanged,voided,id,activeIdentifiers,personDateVoided,personAddress,personCreator,givenName,allergyStatus,person,personVoidReason,birthdateFromAge,personId,causeOfDeath,isPatient,gender,attributeMap,dead,allAttributeMap,dateCreated,patient,deathDate,personChangedBy,birthDateTime,class,dateChanged,creator,identifiers,personVoided,personName,patientIdentifier,names,causeOfDeathNonCoded,personVoidedBy,attributes,birthtime,middleName,age_). 
+
 Please be aware that it requires some technical knowledge to know what and in what form these fields contain (some fields can be empty or may contain values that are not displayable)
 * **type** - may be empty, if empty then default value **text** is used, possible values:
     * text - defines that fetched value will be displayed as it is
