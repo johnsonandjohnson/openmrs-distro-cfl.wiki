@@ -77,7 +77,8 @@ Above buttons can be shown/hidden via properties in the config section (so outsi
 
 ## Configuration examples and its results
 
-`{
+`
+{
    "id":"cfl.configurablePatientHeader",
    "description":"Used to provide patient header UI extensions",
    "extensions":[
@@ -123,7 +124,8 @@ Above buttons can be shown/hidden via properties in the config section (so outsi
       "deleteButtonOnPatientDashboardVisible":true,
       "updateStatusButtonVisible":false
    }
-}`
+}
+`
 
 will display:
 [[/uploads/patientHeader2.png]]
