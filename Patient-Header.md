@@ -66,10 +66,10 @@ Each field configuration is a regular JSON object that consists of a few keys an
 * **label** - defines label displayed in patient header, this value usually will be empty in titleFields section and mainly used in attributeFields section, static text or translation key can be used here
 * **name** - defines property name from backend used to fetch data, it will almost always be used, but may be empty, it can be any Person Attribute, Patient Identifier or any patient-related field (addresses,birthdate,voidReason,activeAttributes,patientId,personDateCreated,dateVoided,uuid,birthdateEstimated,deathdateEstimated,voidedBy,changedBy,familyName,personDateChanged,voided,id,activeIdentifiers,personDateVoided,personAddress,personCreator,givenName,allergyStatus,person,personVoidReason,birthdateFromAge,personId,causeOfDeath,isPatient,gender,attributeMap,dead,allAttributeMap,dateCreated,patient,deathDate,personChangedBy,birthDateTime,class,dateChanged,creator,identifiers,personVoided,personName,patientIdentifier,names,causeOfDeathNonCoded,personVoidedBy,attributes,birthtime,middleName,age). Please be aware that it requires some technical knowledge to know what and in what form these fields contain (some fields can be empty or may contain values that are not displayable)
 * **type** - may be empty, if empty then default value **text** is used, possible values:
- _text_ - defines that fetched value will be displayed as it is
- _date_ - defines that fetched value is a date
- _location_ - defines that fetched value contains a location uuid
- _static_ - defines that we just want to display some hardcoded value, this only works together with the ‘value’ key, in this case the ‘name’ key is not used (so may be empty)
+    * text - defines that fetched value will be displayed as it is
+    * date - defines that fetched value is a date
+    * location - defines that fetched value contains a location uuid
+    * static - defines that we just want to display some hardcoded value, this only works together with the ‘value’ key, in this case the ‘name’ key is not used (so may be empty)
 * **mainTitleField** - possible values: true/false, can be omitted, only needed for titleFields section, defines whether fetched value should be displayed in main data or extra data subsection, default value: false
 * **format** - works only together with ‘date’ key, defines the date format in which the value is displayed
 * **value** - works only together with ‘static’ key, displays defined value
@@ -85,13 +85,12 @@ How to configure them?
 
 Above buttons can be shown/hidden via properties in the config section (so outside of the tittleFields and attributeFields sections):
 
-* **deleteButtonOnPatientDashboardVisible** - defines whether the delete button is visible or not in the patient header _on the patient dahsboard_, default value: false
+* **deleteButtonOnPatientDashboardVisible** - defines whether the delete button is visible or not in the patient header **on the patient dahsboard**, default value: false
 * **updateStatusButtonVisible** - defines whether the update status button is visible or not in the patient header, default value: false
 
 ## Configuration examples and its results
 
-`
-{
+`{
    "id":"cfl.configurablePatientHeader",
    "description":"Used to provide patient header UI extensions",
    "extensions":[
@@ -137,8 +136,7 @@ Above buttons can be shown/hidden via properties in the config section (so outsi
       "deleteButtonOnPatientDashboardVisible":true,
       "updateStatusButtonVisible":false
    }
-}
-`
+}`
 
 will display:
 [[/uploads/patientHeader2.png]]
