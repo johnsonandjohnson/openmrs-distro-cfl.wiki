@@ -91,51 +91,95 @@ Above buttons can be shown/hidden via properties in the config section (so outsi
 ## Configuration examples and its results
 
 `{
-   "id":"cfl.configurablePatientHeader",
-   "description":"Used to provide patient header UI extensions",
-   "extensions":[
-      {
-         "id":"cfl.patientDashboard.secondLineFragments.customHeader",
-         "extensionPointId":"cfl.patientHeader.fragments",
-         "extensionParams":{
-            "provider":"cflcore",
-            "fragment":"patientHeaderCfL"
-         }
-      }
-   ],
-   "config":{
-      "titleFields":[
-         {
-            "label":"",
-            "name":"givenName",
-            "type":"text",
-            "mainTitleField":true
-         },
-         {
-            "label":"",
-            "name":"familyName",
-            "type":"text",
-            "mainTitleField":true
-         },
-         {
-            "label":"",
-            "name":"age",
-            "type":"text",
-            "mainTitleField":false
-         },
-         {
-            "label":"",
-            "name":"gender",
-            "type":"text",
-            "mainTitleField":false
-         }
-      ],
-      "attributeFields":[
-         
-      ],
-      "deleteButtonOnPatientDashboardVisible":true,
-      "updateStatusButtonVisible":false
-   }
+
+"id":"cfl.configurablePatientHeader",
+
+"description":"Used to provide patient header UI extensions",
+
+"extensions":[
+
+{
+
+"id":"cfl.patientDashboard.secondLineFragments.customHeader",
+
+"extensionPointId":"cfl.patientHeader.fragments",
+
+"extensionParams":{
+
+"provider":"cflcore",
+
+"fragment":"patientHeaderCfL"
+
+}
+
+}
+
+],
+
+"config":{
+
+"titleFields":[
+
+{
+
+"label":"",
+
+"name":"givenName",
+
+"type":"text",
+
+"mainTitleField":true
+
+},
+
+{
+
+"label":"",
+
+"name":"familyName",
+
+"type":"text",
+
+"mainTitleField":true
+
+},
+
+{
+
+"label":"",
+
+"name":"age",
+
+"type":"text",
+
+"mainTitleField":false
+
+},
+
+{
+
+"label":"",
+
+"name":"gender",
+
+"type":"text",
+
+"mainTitleField":false
+
+}
+
+],
+
+"attributeFields":[
+
+],
+
+"deleteButtonOnPatientDashboardVisible":true,
+
+"updateStatusButtonVisible":false
+
+}
+
 }`
 
 will display:
