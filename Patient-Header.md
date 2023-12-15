@@ -18,8 +18,8 @@ A patient header is available on every patient-related page. It contains some pa
 The header consists of two parts:
 
 * Title section - This is the most eye-catching section, it might consist of two sub-sections:
-  *Main data we want to display - Usually it will be patient name/patient identifier. 
-  *Extra data that we want to display next to the main data, e.g. age, gender.
+    * Main data we want to display - Usually it will be patient name/patient identifier. 
+    * Extra data that we want to display next to the main data, e.g. age, gender.
 * Attributes section - This is a section displayed below the title section. Attributes in this section will be displayed in Label: Value pattern, e.g. Identifier: 1A42D3. The attributes are displayed in a column, with a maximum of 4 attributes below the other. If more attributes are shown they will be shown in the next column(s), again with a maximum of 4
 
 ## Basic template of the app definition
