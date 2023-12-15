@@ -28,20 +28,30 @@ The configuration is done in the app definition **cfl.configurablePatientHeader*
 
 `{
    "id":"cfl.configurablePatientHeader",
+   
    "description":"Used to configure fields/buttons displayed in patient header",
+   
    "extensions":[
+   
       {
+      
          "id":"cfl.configurablePatientHeader.customHeader"
+         
       }
+      
    ],
+   
    "config":{
+   
       "titleFields":[
          
       ],
       "attributeFields":[
          
       ]
+      
    }
+   
 }`
 
 Above configuration will display an empty patient header:
