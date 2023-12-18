@@ -1,4 +1,4 @@
-# Configurable Patient Header
+# Patient Header
 
 ## Table of contents
 
