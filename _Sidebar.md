@@ -26,15 +26,15 @@
 * [[Dashboards|Admin-Dashboards]]
 * [[ETL Lite|Admin-ETL-Lite]]
 * [[Messages|Admin-Messages]]
+* [[Multiproject|Admin-Multiproject]]
+* [[Patient Flags Overview|Admin-Patient-Flags-Overview]]
+* [[Patient Header|Admin-Patient-Header]]
 * [[Programs|Admin-Programs]]
 * [[Registration|Admin-Registration]]
 * [[Reports|Admin-Reports]]
 * [[Search|Admin-Search]]
 * [[SMS|Admin-SMS]]
 * [[Visits|Admin-Visits]]
-* [[Patient Flags Overview|Admin-Patient-Flags-Overview]]
-* [[Multiproject|Admin-Multiproject]]
-* [[Patient Header|Patient-Header]]
 </details>
 
 <details>
@@ -49,8 +49,8 @@
 <summary>Modules</summary>
 
 * [[Allergies|User-Allergies]]
-* [[Conditions|User-Conditions]]
 * [[Charts|User-Charts]]
+* [[Conditions|User-Conditions]]
 * [[Dashboards|User-Dashboards]]
 * [[Messages|User-Messages]]
 * [[Programs|User-Programs]]
