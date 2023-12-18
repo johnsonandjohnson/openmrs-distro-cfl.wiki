@@ -32,3 +32,4 @@ Developer-Governance/CfL_Governance_Board.md: Developer-Governance/Governance.md
 Developer-Governance/Terms-Of-Use.md: Developer-Governance/Software-Terms-Of-Use.md
 Admin-Modules/Multiproject.md: Admin-Modules/Admin-Multiproject.md
 Patient-Header.md: Admin-Patient-Header.md
+Admin-Patient-Header.md: Admin-Modules/Admin-Patient-Header.md
