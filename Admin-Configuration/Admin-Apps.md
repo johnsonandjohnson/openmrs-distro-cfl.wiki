@@ -4,7 +4,7 @@
 
 * [Introduction](#introduction)
 * [Added apps](#added-apps)
-* [Enable/Disable apps](#enabledisable-apps)
+* [Enable-Disable apps](#enable-disable-apps)
 * [Add app](#add-app)
 * [Edit apps](#edit-apps)
 * [Delete apps](#delete-apps)
@@ -53,7 +53,7 @@ Below you can find a list of the built-in apps provided with implementation.
 | callflowsapp.basicCallflows | This app adds a Call Flows button under the System Administration subpage |
 | cfl.conditions | This app adds conditions widget on the patient dashboard |
 
-## Enable/Disable apps
+## Enable-Disable apps
 
 Apps can be enabled by clicking the "Play" icon and, on the other side, can be disabled by clicking the "Stop" icon. Information about app status is displayed in the table.
 
