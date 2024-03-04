@@ -11,7 +11,7 @@
 
 ## Homepage
 
-# New Documentation for Reports 3.X can be found here: https://openmrs.atlassian.net/wiki/spaces/projects/pages/26938882/Reports+3.X
+## New Documentation for Reports 3.X can be found here: https://openmrs.atlassian.net/wiki/spaces/projects/pages/26938882/Reports+3.X
 
 The reporting page can be found using the following path from the home page:
 Home -> Report.
