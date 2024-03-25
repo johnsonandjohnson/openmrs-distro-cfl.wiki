@@ -550,7 +550,7 @@ For call, you need to pass the Call Flow name of the message voicefile. This fil
 
 For SMS, WhatsApp and WhatsApp, you need to input the text you want to send.
 
-[[/uploads/adhocConfig2a.png]]
+[[/uploads/adhocConfig2b.png]]
 
 ### Target patients
 
