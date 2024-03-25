@@ -548,9 +548,9 @@ For channel you can pick SMS and/or WhatsApp and/or call.
 
 For call, you need to pass the Call Flow name of the message voicefile. This file will then be used for the call.
 
-For SMS, WhatsApp and WhatsApp, you need to input the text using a velocity template.
+For SMS, WhatsApp and WhatsApp, you need to input the text you want to send.
 
-[[/uploads/adhocConfig2.png]]
+[[/uploads/adhocConfig2a.png]]
 
 ### Target patients
 
