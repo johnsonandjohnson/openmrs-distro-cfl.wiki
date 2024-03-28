@@ -2,8 +2,7 @@
 
 ## Table of contents
 
-* [Uuid of the report](#uuid-of-the-report)
-* [Create Global Properties](#create-global-properties)
+* [Configuration of the report](#configuration-of-the-report)
 * [Add Data Visualization links to Metadata Apps configuration](#add-data-visualization-links-to-metadata-apps-configuration)
 * [Manage Data Visualization Configuration](#manage-data-visualization-configuration)
     * [An example of a line chart configuration](#an-example-of-a-line-chart-configuration)
@@ -13,43 +12,13 @@
 * [Configure permissions for charts](#configure-permissions-for-charts)
 * [Location-based chart data](#location-based-chart-data)
 
-## Uuid of the report
-To configure the report for data visualization (charts), you need to know the report's uuid.
+## Configuration of the report
+To configure data visualization (charts), you need to have at least one report configured in Report Administration
 
 1. The reporting administration can be found using the following path from the home page:
 System Administration -> Advanced Administration -> Manage Report Definitions section -> Report Administration link.
 
 	[[/uploads/Reports_Nav1.png]]
-
-2. Select the previously created report and click the edit icon.
-
-	[[/uploads/Edit_Report_Administration.png]]
-
-3. The report's uuid will be in the url.
-
-## Create Global Properties
-
-Create global property named cflui.reportsForDataVisualizationConfiguration.uuid.list that contain the report uuids that you want to configure for data visualization.
-
-1. From Home page enter System Administration.
-
-	[[/uploads/System_Administration.png]]
-
-2. Then enter Manage Global Properties.
-
-	[[/uploads/Manage_Global_Properties.png]]
-
-3. Search for cflui.reportsForDataVisualizationConfiguration.uuid.list if such global property already exists. If such global property exist, edit it by clicking on the pencil icon. If it doesn't exist, click the Add New Global Property button at the top of the page.
-
-4. The global property name should be exactly cflui.reportsForDataVisualizationConfiguration.uuid.list.
-
-5. The description is optional.
-
-6. Value should contain the report uuids.
-
-	[[/uploads/Add_New_Global_Property_reportsForDataVisualizationConfiguration.png]]
-
-7. Click Save button.
  
 ## Add Data Visualization links to Metadata Apps configuration
 
@@ -119,7 +88,7 @@ Manage Data Visualization Configuration page is used to configure selected repor
 
 	[[/uploads/Select_Report_Data_Visualization_Configuration.png]]
 
-4. Click the expand button to see details.
+4. Click the expand button to see details (all report which are configured in Reports Administration).
 
 5. Chart title is pre-filled by default and is the same as report name. It is possible to change it.
 
