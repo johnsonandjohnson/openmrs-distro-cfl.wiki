@@ -4,17 +4,6 @@
 
 * [Introduction](#introduction)
 * [Manage global properties](#manage-global-properties)
-    * [cfl.supportedActorType / cfl.supportedActorType.actorPosition / cfl.supportedActorTypeName](#cfl-supportedactortype-cfl-supportedactortype-actorposition-cfl-supportedactortypename)
-    * [cfl.person.attribute.identifier](#cfl-person-attribute-identifier)
-    * [cfl.reportingui.reports](#cfl-reportingui-reports)
-    * [cfl.person.identifier.source](#cfl-person-identifier-source)
-    * [cfl.environment](#cfl-environment)
-    * [security.allowedFailedLoginsBeforeLockout](#security-allowedfailedloginsbeforelockout)
-    * [security.unlockAccountWaitingTime](#security-unlockaccountwaitingtime)
-    * [cfl.captchaEnable](#cfl-captchaenable)
-    * [google.recaptcha.secret.key](#google-recaptcha-secret-key)
-    * [google.recaptcha.site.key](#google-recaptcha-site-key)
-    * [google.recaptcha.max.failed.attempts](#google-recaptcha-max-failed-attempts)
 
 ## Introduction
 
@@ -24,7 +13,7 @@ More information about Global Properties in OpenMRS can be found [here](https://
 
 ## Manage global properties
 
-### cfl.supportedActorType / cfl.supportedActorType.actorPosition / cfl.supportedActorTypeName
+cfl.supportedActorType / cfl.supportedActorType.actorPosition / cfl.supportedActorTypeName
 
 These properties are responsible for Caregiver/Patient relationship. "cfl.supportedActorType” property should have the same uuid as Caregiver/Patient relationship. "cfl.supportedActorType.actorPosition” should have value "A” as the caregiver is on "A” side of the relationship. "cfl.supportedActorTypeName” should have value "Caregiver”.
 
