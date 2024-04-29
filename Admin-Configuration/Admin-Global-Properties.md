@@ -534,7 +534,7 @@ Comma separated list of relationship types used to control the list of possible 
 
 _Example:_
 
-<relationshipTypeUuid>:<directionOfRelationship>,<secondRelationshipTypeUuid>:<directionOfRelationship>
+relationshipTypeUuid:directionOfRelationship,secondRelationshipTypeUuid:directionOfRelationship
 
 ### messages.benchmarkPeriod
 
