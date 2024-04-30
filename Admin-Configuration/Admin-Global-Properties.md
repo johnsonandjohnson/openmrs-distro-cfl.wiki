@@ -4,6 +4,9 @@
 
 * [Introduction](#introduction)
 * [Manage global properties](#manage-global-properties)
+* | GP Name | GP Name | GP Name |
+  | :---:   | :---:   | :---:   |
+  | [cfl.adHocMessage.ui.configuration](#cfl.adHocMessage.ui.configuration)    | val2    | val3    |
 
 ## Introduction
 
