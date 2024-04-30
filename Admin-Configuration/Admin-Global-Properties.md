@@ -4,7 +4,7 @@
 
 * [Introduction](#introduction)
 
-  |GP Name| GP Name|
+  |Global property name| Global property name|
   |:---  | :--- |
   |[cfl.adHocMessage.ui.configuration](#cfladHocMessageuiconfiguration)|[cfl.captchaEnable](#cflcaptchaEnable)
   |[cfl.creationPatientTemplatesAfterRegistration](#cflcreationPatientTemplatesAfterRegistration)|[cfl.distro.bootstrapped](#cfldistrobootstrapped)|
