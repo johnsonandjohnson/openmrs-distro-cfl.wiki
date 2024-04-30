@@ -172,7 +172,7 @@ _Example:_
 
 Patient identifier type by which searching for patients on flags overview page is performed
 
-_Example: _
+_Example:_
 
 OpenMRS ID
 
