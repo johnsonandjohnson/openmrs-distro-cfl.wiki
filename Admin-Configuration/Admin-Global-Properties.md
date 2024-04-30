@@ -546,12 +546,527 @@ _Example:_
 
 ### messages.callConfig
 
-The string value representing the default value of call configuration used to make calls. It is used when call task itself does not contain call config from some reason.
+The string value representing the default value of call configuration used to make calls. It is used when call task itself does not contain config from some reason.
 
 _Example:_
 
 nexmo
 
+### messages.concept.attributeType.answerRegex.uuid
 
+The UUID of Concept Attribute Type with Answer Regex. The Answer Regex Concept attribute stores Regex used to determine if the message represented by given Concept is an answer to the sent message. Used in Interactive Text Response feature.
 
-TBC..
+_Example:_
+
+f91156bb-07c8-4c1c-8e3a-3a1f9534d416
+
+### messages.concept.attributeType.imageUrl.uuid
+
+The UUID of Concept Attribute Type with image URL to send as message. Used in Interactive Text Response feature.
+
+_Example:_
+
+f8843b18-6f1b-4d2d-b9fe-fcd02c70f16d
+
+### messages.concept.attributeType.messageText.uuid
+
+The UUID of Concept Attribute Type with message text. Used in Interactive Text Response feature.
+
+_Example:_
+
+b87966bf-9093-47dd-9e02-d00ffba7a60f
+
+### messages.concept.attributeType.providerTemplateName.uuid
+
+The UUID of Concept Attribute Type with message provider name of with template of the message defined by Concept. The template name is optional and informs system that instead sending the message text directly it should send the template name and resolved parameters, the provider will build the final message text. Used in Interactive Text Response feature.
+
+_Example:_
+
+02ee6afb-3ede-4d8d-8534-6236a8d275fd
+
+### messages.concept.defaultITRMessage.uuid
+
+The UUID of Concept with default ITR message. The default message is sent whenever no other Concept's Answer Regex fits the sent message. Used in Interactive Text Response feature.
+
+_Example:_
+
+be771b6b-06e1-11ef-86a0-0242ac120002
+
+### messages.cutOffScoreForAdherenceTrend
+
+Used to specify a percentage cut-off score for adherence trend.
+
+_Example:_
+
+5
+
+### messages.cutOffScoreForHighMediumAdherenceLevel
+
+Used to specify a percentage cut-off score for High-Medium adherence level
+
+_Example:_
+
+90
+
+### messages.cutOffScoreForMediumLowAdherenceLevel
+
+Used to specify a percentage cut-off score for Medium-Low adherence level
+
+_Example:_
+
+70
+
+### messages.dailyAdherenceQuestion.uuid
+
+The UUID of Concept which represents a question of actor responses with daily adherence data. The Actor Responses with this Concept are taken into account during calculation of Adherence Feedback for an Adherence report daily.
+
+_Example:_
+
+e387f386-15fd-4ddd-8460-effa47cd4a11
+
+### messages.defaultFlow
+
+The string value representing the default value of call flow used to make calls. Usually it will be MainFlow.
+
+_Example:_
+
+MainFlow
+
+### messages.defaultUserTimezone
+
+The timezone which represents end user timezone. The message module events and best contact time are interpreted with this timezone.
+
+_Example:_
+
+Europe/Brussels
+
+### messages.maxNumberOfAttempts
+
+Used to determine the number of maximum attempts that can be taken for failing ScheduledServices. After exceeding the number of retries, services will be denied rescheduling next task. Changing this value will not influence on tasks which already exceeded the counter. In the primary approach, it is designed to be used by the strategy FailedMessageReschedulingStrategy.
+
+_Example:_
+
+3
+
+### messages.messageDeliveryJobInterval
+
+The integer value represents the interval (in seconds) of launching the job which will schedule tasks for the upcoming messages. A server reboot is required to effect changes.
+
+_Example:_
+
+86400
+
+### messages.messageDeliveryJobStartTime
+
+Time in format HH:mm (24-hour format, system timezone) that determines start time of Message Delivery job. If there is no value configured then default value will be used: 00:15. To apply the changes server restart is required.
+
+_Example:_
+
+00:15
+
+### messages.notificationTemplate.adherence-feedback
+
+The notification template (used for text messages like SMS/WhatsApp) for adherence feedback message type.
+
+_Example:_
+
+`
+#set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
+#set ($openmrs_id = $uuidClazz.randomUUID().toString())
+#set($logFactory = $openmrsContext.loadClass("org.apache.commons.logging.LogFactory"))
+#set($log = $logFactory.getLog("org.openmrs.scheduler.tasks.TaskThreadedInitializationWrapper"))
+
+#set($af = $adherenceFeedbackService.getAdherenceFeedback($patient.getId(), $actor.getId()))
+#set($daf = $af.get("Adherence report daily"))
+#set($waf = $af.get("Adherence report weekly"))
+
+#set($adhLevel = '')
+#set($adhTrend = '')
+#if($daf.getNumberOfDays() > 0)
+  ##daily adherence
+  #set($adhLevel = $daf.getAdherenceLevel())
+  #set($adhTrend = $daf.getAdherenceTrend())
+#else
+  ##weekly adherence
+  #set($adhLevel = $waf.getAdherenceLevel())
+  #set($adhTrend = $waf.getAdherenceTrend())
+#end
+
+#set($textToRead = "")
+#if($patient.getId().equals($actor.getId()))
+  #set($textToRead = "Your adherence for past week is $adhLevel and compare to last week your adherence trend is $adhTrend")
+#else
+  #set($textToRead = "Your patient's adherence for past week is $adhLevel and compare to last week your patient's adherence trend is $adhTrend")
+#end
+{ message:"$textToRead", openmrs_id:"$openmrs_id" }
+`
+
+### messages.notificationTemplate.adherence-report-daily
+
+The notification template (used for text messages like SMS/WhatsApp) for adherence report daily message type.
+
+_Example:_
+
+`
+#set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
+#set ($openmrs_id = $uuidClazz.randomUUID().toString())
+#set ($patientName = $patient.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
+#set ($caregiverName = $actor.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
+#set($textToRead = "")
+#if($patient.getId().equals($actor.getId()))
+ #set($textToRead = "Hello $patientName, Your dosage is scheduled to be taken now. Please take your dosage.")
+#else
+ #set($textToRead = "Hello $caregiverName, Your patient's dosage is scheduled to be taken now.")
+#end
+{ message:"$textToRead", openmrs_id:"$openmrs_id" }
+`
+
+### messages.notificationTemplate.adherence-report-weekly
+
+The notification template (used for text messages like SMS/WhatsApp) for adherence report weekly message type.
+
+_Example:_
+
+`
+#set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
+#set ($openmrs_id = $uuidClazz.randomUUID().toString())
+#set ($patientName = $patient.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
+#set ($caregiverName = $actor.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
+#set($textToRead = "")
+#if($patient.getId().equals($actor.getId()))
+ #set($textToRead = "Hello $patientName, Your dosage is scheduled to be taken. Please take your dosage as prescribed.")
+#else
+ #set($textToRead = "Hello $caregiverName, Your patient's dosage is scheduled to be taken.")
+#end
+{ message:"$textToRead", openmrs_id:"$openmrs_id" }
+`
+
+### messages.notificationTemplate.health-tip
+
+The notification template (used for text messages like SMS/WhatsApp) for health tip message type.
+
+_Example:_
+
+`
+#set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
+#set ($openmrs_id = $uuidClazz.randomUUID().toString())
+#set ($healthTip = $healthTipService.getNextHealthTipToPlay($patient.getId(), $actor.getId(), ""))
+#set ($localeClass = $conceptDAO.getClass().forName("java.util.Locale"))
+#set ($healthTipText = $healthTip.getDescription().getDescription())
+{ message:"$healthTipText", openmrs_id:"$openmrs_id"}
+#set ($dummy = $messagesService.registerResponse($actor.getId(), $patient.getId(), $message_group_id, 'SCHEDULED_SERVICE_GROUP', $healthTip.getId(), '', 55191, '', $DateUtil.now()))
+`
+
+### messages.notificationTemplate.injectedServices
+
+Comma-separated values which represent the map of services which should be injected into the messaging notification template.
+
+_Example:_
+
+patientService:patientService,cflPersonService:cflPersonService,messagesService:messages.messagingService,personService:personService,personDAO:personDAO,conceptDAO:conceptDAO,locationService:locationService,messagingGroupService:messages.messagingGroupService,openmrsContext:context,patientTemplateService:messages.patientTemplateService,healthTipService:messages.healthTipService,adherenceFeedbackService:messages.adherenceFeedbackService
+
+### messages.notificationTemplate.visit-reminder
+
+The notification template (used for text messages like SMS/WhatsApp) for visit reminder message type.
+
+_Example:_
+
+`
+#set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
+#set ($openmrs_id = $uuidClazz.randomUUID().toString())
+#set ($integerClazz = $openmrsContext.loadClass('java.lang.Integer'))
+#set ($stringClazz = $openmrsContext.loadClass('java.lang.String'))
+#set ($simpleDateFormat = $openmrsContext.loadClass('java.text.SimpleDateFormat').getDeclaredConstructor($stringClazz).newInstance('yyyy-MM-dd'))
+#set ($visitTypeIdInteger = $integerClazz.parseInt($visitTypeId))
+#set ($visitPurpose = $openmrsContext.getVisitService().getVisitType($visitTypeIdInteger).getName())
+#set ($patientName = $patient.getGivenName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
+#set ($caregiverName = $actor.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
+
+#set($dengueClinicUuid="a1cd1595-cfdf-43d9-a796-f44c3ac1097e")
+#set($patientLocationUuid=$patient.getAttribute("LocationAttribute").getValue())
+
+#if($dengueClinicUuid.equals($patientLocationUuid))
+  #set ($originalDateFormat = $openmrsContext.loadClass('java.text.SimpleDateFormat').getDeclaredConstructor($stringClazz).newInstance('yyyy-MM-dd'))
+  #set ($targetDateFormat = $openmrsContext.loadClass('java.text.SimpleDateFormat').getDeclaredConstructor($stringClazz).newInstance('dd/MM/yyyy'))
+  #set ($visitDateTime=$targetDateFormat.format($originalDateFormat.parse($dateStarted)))
+{ message: "af4d2772_03fb_4b19_8310_8aebc3aee1b1:missed_visit_reminder_v1", parameterValuesArray:"[{\"default\":\"$patientName\"},{\"default\":\"$visitDateTime\"}]", locale:"pt_BR",config:"DengueNexmo" }
+#else
+  #set($textToRead1 = "")
+  #if($patient.getId().equals($actor.getId()))
+    #set($textToRead1 = "Hello $patientName, You have a")
+  #else
+    #set($textToRead1 = "Hello $caregiverName, Your patient has a")
+  #end
+  #if($timeStarted)
+    #set($visitTime = " at $timeStarted")
+  #else
+    #set($visitTime = "")
+  #end
+  #set($textToRead2 = "visit scheduled for $simpleDateFormat.format($simpleDateFormat.parse($dateStarted))$visitTime for the purpose of $visitPurpose.")
+{ message:"$textToRead1 $textToRead2", openmrs_id:"$openmrs_id" }
+#end
+`
+
+### messages.notificationTemplate.welcome-message
+
+The notification template (used for text messages like SMS/WhatsApp) for welcome message type.
+
+`
+#set($dengueClinicUuid="a1cd1595-cfdf-43d9-a796-f44c3ac1097e")
+#set($patientName=$patient.getGivenName())
+#set($patientLocationUuid=$patient.getAttribute("LocationAttribute").getValue())
+#if($dengueClinicUuid.equals($patientLocationUuid))
+{ message: "af4d2772_03fb_4b19_8310_8aebc3aee1b1:hello_message_v3", parameterValuesArray:"[{\"default\":\"$patientName\"}]", locale:"pt_BR",config:"DengueNexmo"}
+#else
+{ message: "Hello in CFL Development server, default SMS provider",config:"DefaultNexmo"}
+#end
+`
+
+### messages.reschedulingStrategy
+
+Used to determine the name of the Spring Bean which should be used to handle the reschedule logic. The value could represent multiple strategies. Each of them is dedicated to a specific channel type. The particular bean is represented by channel name and bean name separated by a colon. If the system supports multiple channels next entries must be separated by a comma. Example of usage: 'channelType1:beanName1,channelType2:beanName2'.
+
+_Example:_
+
+SMS:messages.failedAndPendingMessagesReschedulingStrategy,Call:messages.failedAndPendingMessagesReschedulingStrategy
+
+### messages.serviceResultsHandlers
+
+Used to determine the name of the Spring Bean which should be used to handle the service results. The value could represent multiple handlers. Each of them is dedicated to a specific channel type. The particular bean is represented by channel name and bean name separated by a colon. If the system supports multiple channels next entries must be separated by a comma. Example of usage: 'channelType1:beanName1,channelType2:beanName2'.
+
+_Example:_
+
+SMS:messages.smsServiceResultHandlerService,Call:messages.callFlowServiceResultHandlerService,WhatsApp:messages.whatsAppServiceResultHandlerService
+
+### messages.shouldSendReminderViaCall
+
+Determines whether visit reminder with Call channel should be configured automatically after patient registration
+
+_Example:_
+
+false
+
+### messages.shouldSendReminderViaSms
+
+Determines whether visit reminder with SMS channel should be configured automatically after patient registration
+
+_Example:_
+
+true
+
+### messages.shouldSendReminderViaWhatsApp
+
+Determines whether visit reminder with WhatsApp channel should be configured automatically after patient registration
+
+_Example:_
+
+true
+
+### messages.smsConfig
+
+The string value representing the default value of sms configuration used to send sms. It is used when SMS task itself does not contain config from some reason.
+
+_Example:_
+
+nexmoSMS
+
+### messages.statusesEndingCallflow
+
+Comma-separated values which points statuses describing call which have ended flow in the Callflow module.
+
+_Example:_
+
+ANSWERED,UNANSWERED,MACHINE,BUSY,CANCELLED,FAILED,REJECTED,NO_ANSWER,TIMEOUT,COMPLETED,UNKNOWN
+
+### messages.timeIntervalToNextReschedule
+
+Used to determine the time (in seconds) when the task for retry will be scheduled. The retry time will be set according to the time when the system gets registerAttempt response from the service plus the number of second expressed in the value of this property.
+
+_Example:_
+
+900
+
+### messages.weeklyAdherenceQuestion.uuid
+
+The UUID of Concept which represents a question of actor responses with weekly adherence data. The Actor Responses with this Concept are taken into account during calculation of Adherence Feedback for an Adherence report weekly.
+
+_Example:_
+
+e1b9b42d-5901-4f34-b1c7-af53e238cba2
+
+### messages.whatsAppConfig
+
+The string value representing the default value of WhatsApp configuration used to send WhatsApp messages. It is used when WhatsApp task itself does not contain config from some reason.
+
+_Example:_
+
+nexmoWhatsApp
+
+### metadatadeploy.bundle.version.org.openmrs.module.*
+
+Global properties with this prefix define which version of default code is currently uploaded on server. Values are generated automatically - shouldn't be changed manually.
+
+### sms.defaultUserTimezone
+
+The timezone which represents end user timezone. The SMS module use this value to interpreted time on UI.
+
+_Example:_
+
+Etc/GMT
+
+### sms.incoming.message.handlers.disabled
+
+Specifies if all incoming message handlers have to be disabled. Disabling all handlers, means any SMS/WhatsApp communication coming to the system is going to be ignored (the audit is still performed, the incoming messages are saved in DB!).
+
+_Example:_
+
+false
+
+### sms.scheduledMessagesDetails
+
+JSON configuration for scheduling SMSon predefined interval. Each object consist of following fields:
+* name - name of scheduled message job
+* description - description of scheduled message job
+* reportUuid - uuid of report from which data will be fetched needed for proper sending of SMSes
+* cronExpression - expression which describes frequency with which SMSes will be sent. How to generate proper expression you can check here - https://www.freeformatter.com/cron-expression-generator-quartz.html.
+
+_Example:_
+
+`
+[
+   {
+      "name":"Raport number one",
+      "description":"Description of raport number one",
+      "reportUuid":"86792f05-38c4-462e-bab2-4985b8978e93",
+      "cronExpression":"0 */15 * ? * *"
+   },
+   {
+      "name":"Raport number two",
+      "description":"Description of raport number two",
+      "reportUuid":"66cd9ec0-4a20-11ed-b136-0242ac140002",
+      "cronExpression":"0 0 0 * * ?"
+   }
+]
+`
+
+### sms.velocity-template.context.beans.map
+
+The Global Parameter with a map of Spring beans which are added to all Apache Velocity contexts for all evaluations done in SMS module. Including, the default evaluation of automatic SMS response. The value is a comma separated list of entries, where each entry follows pattern: "<name>:<bean_name_or_class_name>", the bean is going to be available for usage in Velocity Templates under a 'name'.
+
+_Example:_
+
+patientService:patientService,cflPersonService:cflPersonService,messagesService:messages.messagingService,personService:personService,personDAO:personDAO,conceptDAO:conceptDAO,locationService:locationService
+
+### visits.encounterDatetimeValidation
+
+Used to control if encounter datetime should be validated. By default OpenMRS doesn't support adding encounter if its date isn't between visit start and end date. This GP can be used to turn off this default validation. When the value is set to false then the custom EnterHtmlFormFragment is used to override the encounter validation in emr api and additionally OpenMRS core encounter validator is overridden. Possible values: true, false.
+
+_Example:_
+
+false
+
+### visits.extraSchedulingInformationEnabled
+
+Used to determine if additional information (e.g. warning that visit will be scheduled on one of holiday day) should be visible when scheduling a visit.
+
+_Example:_
+
+true
+
+### visits.isMissedVisitChangerShouldBeCreated
+
+Used to determine if Missed Visits Status Changer task should be created during module startup. Changes will be applied the next time the module is restarted. If task already exists and GP value is false it will not remove task during next server restart - it has to be removed manually. Possible values: true, false
+
+_Example:_
+
+false
+
+### visits.minimumVisitDelayToAutomaticallyMarkItAsMissed
+
+The number of days after which missed visits should be automatically marked as missed.
+
+_Example:_
+
+1
+
+### visits.outsideDateWindowInformationEnabled
+
+Used to determine if additional information about falling outside the permitted visit date should be displayed
+
+_Example:_
+
+true
+
+### visits.past-visits-limit
+
+Determines number of past visits displayed on the patient dashboard visits widget.
+
+_Example:_
+
+5
+
+### visits.shouldCreateFirstVisit
+
+Determines whether first visit should be created automatically after patient registration.
+
+_Example:_
+
+true
+
+### visits.shouldCreateFutureVisit
+
+Determines whether future visits should be created automatically after updating visit to occurred status.
+
+_Example:_
+
+true
+
+### visits.upcoming-visits-limit
+
+Determines number of upcoming visits displayed on the patient dashboard visits widget.
+
+_Example:_
+
+10
+
+### visits.visit-form-uris
+
+The URI templates which leads to current visit form. The value of this property is a JSON map. The map allows to specify URIs based on the visit type. The key in the map could be visitTypeUuid or visitTypeName or 'default'. The value is a nested JSON map which could consists of 2 entries - 'create' and 'edit' URI templates. The template could consists of {{patientId}},{{encounterId}} and {{visitId}} variables which will be replaced if URLs are used. Note:
+* If invalid URI is set, no form will be used
+* If URI is no specified, the form from 'default' settings will be used
+* If specific and default URIs are not defined, no form will be used
+
+_Example:_
+
+`
+{
+  "Medicine refill": {
+    "create": "/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&formUuid=9819ecd1-bf3e-4258-80c7-881feb1cb638",
+    "edit": "/htmlformentryui/htmlform/editHtmlFormWithStandardUi.page?patientId={{patientId}}&encounterId={{encounterId}}"
+  },
+  "Sputum collection": {
+    "create": "/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&formUuid=aa5f120a-04ec-11e3-8780-2b40bef9a44b",
+    "edit": "/htmlformentryui/htmlform/editHtmlFormWithStandardUi.page?patientId={{patientId}}&encounterId={{encounterId}}"
+  },
+  "Facility Visit": {
+    "create": "/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&formUuid=k65f120a-04ec-11e3-8780-2b40bef9a44b",
+    "edit": "/htmlformentryui/htmlform/editHtmlFormWithStandardUi.page?patientId={{patientId}}&encounterId={{encounterId}}"
+  }
+}
+`
+
+### visits.visit-times
+
+Comma separated list of visit types used to schedule a visit.
+
+_Example:_
+
+Morning,Afternoon,Evening
+
+### visits.visitTypesWithTimeWindow
+
+Comma separated list of visit type uuids used to determine which should have time window defined.
+
+_Example:_
+
+329f34f8-3962-4acf-9ba0-ac7ab645e991,32dca5d9-a13d-4945-89f4-fdc91045054a,248b0b5f-afaa-4b71-8414-88b99bbb6482
