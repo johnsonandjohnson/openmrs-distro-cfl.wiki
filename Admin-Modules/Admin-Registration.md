@@ -541,7 +541,7 @@ To access the global property, click “Manage Global Properties” button on th
 
 [[/uploads/int2.11.png]]
 
-Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row.
+Next, find [message.consent.validation](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messageconsentvalidation) on the list and click the "pen" icon in the property’s row.
 
 [[/uploads/int2.12.png]]
 
