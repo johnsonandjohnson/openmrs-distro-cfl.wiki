@@ -639,3 +639,4 @@ Example of whole template configuration:
     "from"
   ]
 }
+```
