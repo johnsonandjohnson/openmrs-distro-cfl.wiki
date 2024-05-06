@@ -112,17 +112,18 @@ _Result:_
 
 ### 3. New global properties with project slug suffix, used for following GPs:
 
-- visits.extraSchedulingInformationEnabled
-- visits.holidayWeekdays
-- visits.upcoming-visits-limit
-- visits.past-visits-limit
-- visits.visit-form-uris
-- message.daysToCallBeforeVisit.default
-- visits.shouldCreateFirstVisit
-- visits.shouldCreateFutureVisit
-- messages.shouldSendReminderViaSms
-- messages.shouldSendReminderViaCall
-- messages.shouldSendReminderViaWhatsApp
+- [visits.extraSchedulingInformationEnabled](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsextraSchedulingInformationEnabled)
+- [visits.outsideDateWindowInformationEnabled](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsoutsideDateWindowInformationEnabled)
+- [visits.visitTypesWithTimeWindow](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsvisitTypesWithTimeWindow)
+- [visits.upcoming-visits-limit](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsupcoming-visits-limit)
+- [visits.past-visits-limit](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitspast-visits-limit)
+- [visits.visit-form-uris](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsvisit-form-uris)
+- [message.daysToCallBeforeVisit.default](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagedaysToCallBeforeVisitdefault)
+- [visits.shouldCreateFirstVisit](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsshouldCreateFirstVisit)
+- [visits.shouldCreateFutureVisit](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsshouldCreateFutureVisit)
+- [messages.shouldSendReminderViaSms](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesshouldSendReminderViaSms)
+- [messages.shouldSendReminderViaCall](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesshouldSendReminderViaCall)
+- [messages.shouldSendReminderViaWhatsApp](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesshouldSendReminderViaWhatsApp)
 
 _Example:_
 
