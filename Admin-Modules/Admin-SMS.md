@@ -20,6 +20,8 @@
     * [Scheduling SMSes based on data fetched from SQL Data set](#scheduling-smses-based-on-data-fetched-from-sql-data-set)
     * [Scheduling SMSes on a predefined interval](#scheduling-smses-on-a-predefined-interval)
 
+* [Support for JWT tokens obtained from API](#support-for-jwt-tokens-obtained-from-api)
+
 ## Introduction
 
 The SMS Module was created to enable and track SMS sending for OpenMRS users.
@@ -525,3 +527,115 @@ Application provides feature for scheduling SMSes with a given frequency. To do 
 * Configure [sms.scheduledMessagesDetails](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#smsscheduledMessagesDetails) global property with appropriate values.
 
 After saving global property two (in this case) new jobs are created and scheduled to run on the nearest date according to cron expression. After executing job, next date is automatically calculated and job is scheduled for this date etc. When [sms.scheduledMessagesDetails](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#smsscheduledMessagesDetails) global property is updated, old jobs are removed and re-created based on new data in GP. When the server is restarted, the jobs are activated automatically so restarting the server will not break anything. 
+
+## Support for JWT tokens obtained from API
+
+Different SMS providers require different methods of authentication to allow you to send SMS. This paragraph describes how to configure SMS template/config when provider requires JWT (JSON Web Token) authentication. You can learn more about JWT [here](https://jwt.io/introduction). 
+
+In short when any service requires JWT authentication, client has to send JSON Web token to server in 'Authorization' header of request to confirm that user is eligible to do some requests. **To get such token we need to API that will provide us token.** (example can be [Future Dynamic Innovations SMS Gateway API](https://fdisms.docs.apiary.io/#reference/0/api-authentication))
+
+Basic structure of configuration template we described in [How to build a JSON configuration template](#how-to-build-a-json-configuration-template) point. To support JWT authentication configuration template (outgoing section) will be a little more extended:
+
+* Property **hasAuthentication** has to be set to **true**
+* Property **authenticationSchema** has to be set set to **JWT**
+* New section **authentication** has to be added. It consists of two sections:
+  
+  * **request** section that consists of following fields:
+    * _urlPath_ - API endpoint that returns token
+    * _queryParameters_ - key/value map of URL query parameters
+    * _bodyParameters_ - key/value map of body parameters
+    * _headerParameters_ - key/value map of header parameters
+    * _type_ - HTTP request method
+    * _jsonContentType_ - determines if application/json is a Content-type header
+    * _overrideUserAgent_ - name of User-Agent header
+  * **response** section that consists of following fields:
+    * _successStatus_ - determines which status is a success status
+    * _successResponse_ - name of field/key regex that should be included in response to verify whether response is a success response, usually it will be name of field that contains token value
+    * _extractAuthenticationToken_ - field/key regex that contains token value
+    * _extractExpiresAt_ - field/key regex that contains expired date
+    * _expiresAtFormat_ - format of expired date
+
+Example of whole template configuration:
+```yaml
+{
+  "outgoing": {
+    "request": {
+      "urlPath": "https://messaging.fdibiz.com/api/v1/mt/single",
+      "recipientsSeparator": null,
+      "queryParameters": {},
+      "bodyParameters": {
+        "msisdn": "\"[recipients]\"",
+        "message": "\"[message]\"",
+        "msgRef": "\"[openMrsId]\"",
+        "sender_id": "\"[from]\""
+      },
+      "headerParameters": {},
+      "type": "POST",
+      "jsonContentType": true,
+      "overrideUserAgent": "CfL/6.0"
+    },
+    "response": {
+      "multiLineRecipientResponse": true,
+      "singleRecipientResponse": true,
+      "successStatus": "200",
+      "successResponse": ".*\"gatewayRef\"\\s*:\\s*\"([0-9a-z,-]*)",
+      "extractSingleSuccessMessageId": ".*\"gatewayRef\"\\s*:\\s*\"([0-9a-z,-]*)",
+      "extractSingleFailureMessage": null,
+      "extractGeneralFailureMessage": ".*\"message\"\\s*:\\s*\"([^\"]+)\".*",
+      "extractSuccessMessageIdAndRecipient": null,
+      "extractFailureMessageAndRecipient": null,
+      "extractProviderStatus": null,
+      "headerMessageId": null
+    },
+    "hasAuthentication": true,
+    "authenticationSchema": "JWT",
+    "exponentialBackOffRetries": true,
+    "millisecondsBetweenMessages": 500,
+    "maxSmsSize": 400,
+    "maxRecipient": 1,
+    "recipientSeparator": ",",
+    "authentication": {
+      "request": {
+        "urlPath": "https://messaging.fdibiz.com/api/v1/auth/",
+        "queryParameters": {},
+        "bodyParameters": {
+          "api_username": "\"[api_username]\"",
+          "api_password": "\"[api_password]\""
+        },
+        "headerParameters": {},
+        "type": "POST",
+        "jsonContentType": true,
+        "overrideUserAgent": "CfL/6.0"
+      },
+      "response": {
+        "successStatus": "200",
+        "successResponse": ".*\"access_token\":\\s*\"([^\"]+)\".*",
+        "extractAuthenticationToken": ".*\"access_token\":\\s*\"([^\"]+)\".*",
+        "extractExpiresAt": ".*\"expires_at\":\\s*\"([^\"]+)\".*",
+        "expiresAtFormat": "yyyy-MM-dd'T'HH:mm:ssVV"
+      }
+    }
+  },
+  "status": {
+    "messageIdKey": "message_uuid",
+    "statusKey": "status",
+    "statusSuccess": "delivered|submitted|read",
+    "statusFailure": "rejected|undeliverable"
+  },
+  "incoming": {
+    "messageKey": "message",
+    "messageRegex": ".*\"text\":\"(.*?)\"",
+    "senderKey": "from",
+    "senderRegex": ".*\"number\":\"([0-9a-z,-]*)",
+    "recipientKey": "to",
+    "recipientRegex": ".*\"number\":\"([0-9a-z,-]*)",
+    "timestampKey": "timestamp",
+    "msgIdKey": "message_uuid"
+  },
+  "name": "Future Dynamic Innovations SMS v0.4",
+  "configurables": [
+    "api_username",
+    "api_password",
+    "from"
+  ]
+}
