@@ -77,7 +77,7 @@ JSON array configuration of filters available on Adhoc Messages Page. Each filte
 
 _Example:_
 
-`
+```yaml
 [
    {
       "label":"cfl.adHocMessage.patientAddress.country",
@@ -148,7 +148,7 @@ _Example:_
       }
    }
 ]
-`
+```
 ### cfl.captchaEnable
 
 This property is responsible for determining whether captcha should appear on the login page or not.
@@ -385,8 +385,8 @@ true
 Stores JSON configuration about vaccination programs
 
 _Example:_
-
-`[
+```yaml
+[
    {
       "name":"Dengue",
       "numberOfDose":12,
@@ -501,8 +501,8 @@ _Example:_
          }
       ]
    }
-]`
-
+]
+```
 
 ### cflui.reportsDataVisualizationConfiguration
 
@@ -753,7 +753,7 @@ The notification template (used for text messages like SMS/WhatsApp) for adheren
 
 _Example:_
 
-`
+```yaml
 #set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
 #set ($openmrs_id = $uuidClazz.randomUUID().toString())
 #set ($patientName = $patient.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
@@ -765,7 +765,7 @@ _Example:_
  #set($textToRead = "Hello $caregiverName, Your patient's dosage is scheduled to be taken now.")
 #end
 { message:"$textToRead", openmrs_id:"$openmrs_id" }
-`
+```
 
 ### messages.notificationTemplate.adherence-report-weekly
 
@@ -773,7 +773,7 @@ The notification template (used for text messages like SMS/WhatsApp) for adheren
 
 _Example:_
 
-`
+```yaml
 #set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
 #set ($openmrs_id = $uuidClazz.randomUUID().toString())
 #set ($patientName = $patient.getPersonName().toString().replaceAll("[^A-Za-z0-9 ']"," "))
@@ -785,7 +785,7 @@ _Example:_
  #set($textToRead = "Hello $caregiverName, Your patient's dosage is scheduled to be taken.")
 #end
 { message:"$textToRead", openmrs_id:"$openmrs_id" }
-`
+```
 
 ### messages.notificationTemplate.health-tip
 
@@ -793,7 +793,7 @@ The notification template (used for text messages like SMS/WhatsApp) for health 
 
 _Example:_
 
-`
+```yaml
 #set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
 #set ($openmrs_id = $uuidClazz.randomUUID().toString())
 #set ($healthTip = $healthTipService.getNextHealthTipToPlay($patient.getId(), $actor.getId(), ""))
@@ -801,15 +801,16 @@ _Example:_
 #set ($healthTipText = $healthTip.getDescription().getDescription())
 { message:"$healthTipText", openmrs_id:"$openmrs_id"}
 #set ($dummy = $messagesService.registerResponse($actor.getId(), $patient.getId(), $message_group_id, 'SCHEDULED_SERVICE_GROUP', $healthTip.getId(), '', 55191, '', $DateUtil.now()))
-`
+```
 
 ### messages.notificationTemplate.injectedServices
 
 Comma-separated values which represent the map of services which should be injected into the messaging notification template.
 
 _Example:_
-
+```yanl
 patientService:patientService,cflPersonService:cflPersonService,messagesService:messages.messagingService,personService:personService,personDAO:personDAO,conceptDAO:conceptDAO,locationService:locationService,messagingGroupService:messages.messagingGroupService,openmrsContext:context,patientTemplateService:messages.patientTemplateService,healthTipService:messages.healthTipService,adherenceFeedbackService:messages.adherenceFeedbackService
+```
 
 ### messages.notificationTemplate.visit-reminder
 
@@ -817,7 +818,7 @@ The notification template (used for text messages like SMS/WhatsApp) for visit r
 
 _Example:_
 
-`
+```yaml
 #set ($uuidClazz = $openmrsContext.loadClass('java.util.UUID'))
 #set ($openmrs_id = $uuidClazz.randomUUID().toString())
 #set ($integerClazz = $openmrsContext.loadClass('java.lang.Integer'))
@@ -851,13 +852,13 @@ _Example:_
   #set($textToRead2 = "visit scheduled for $simpleDateFormat.format($simpleDateFormat.parse($dateStarted))$visitTime for the purpose of $visitPurpose.")
 { message:"$textToRead1 $textToRead2", openmrs_id:"$openmrs_id" }
 #end
-`
+```
 
 ### messages.notificationTemplate.welcome-message
 
 The notification template (used for text messages like SMS/WhatsApp) for welcome message type.
 
-`
+```yaml
 #set($dengueClinicUuid="a1cd1595-cfdf-43d9-a796-f44c3ac1097e")
 #set($patientName=$patient.getGivenName())
 #set($patientLocationUuid=$patient.getAttribute("LocationAttribute").getValue())
@@ -866,7 +867,7 @@ The notification template (used for text messages like SMS/WhatsApp) for welcome
 #else
 { message: "Hello in CFL Development server, default SMS provider",config:"DefaultNexmo"}
 #end
-`
+```
 
 ### messages.reschedulingStrategy
 
@@ -978,7 +979,7 @@ JSON configuration for scheduling SMSon predefined interval. Each object consist
 
 _Example:_
 
-`
+```yaml
 [
    {
       "name":"Raport number one",
@@ -993,7 +994,7 @@ _Example:_
       "cronExpression":"0 0 0 * * ?"
    }
 ]
-`
+```
 
 ### sms.velocity-template.context.beans.map
 
@@ -1084,7 +1085,7 @@ The URI templates which leads to current visit form. The value of this property 
 
 _Example:_
 
-`
+```yaml
 {
   "Medicine refill": {
     "create": "/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&formUuid=9819ecd1-bf3e-4258-80c7-881feb1cb638",
@@ -1099,7 +1100,7 @@ _Example:_
     "edit": "/htmlformentryui/htmlform/editHtmlFormWithStandardUi.page?patientId={{patientId}}&encounterId={{encounterId}}"
   }
 }
-`
+```
 
 ### visits.visit-times
 
