@@ -245,7 +245,7 @@ The `messageContext` reference is an object with following properties:
 * receivedAt - a Java Date object of a date when the message was received
 * providerMessageId - an ID of the message as provided by the SMS provider
 
-Additionally, any service configured by the global parameter: `sms.velocity-template.context.beans.map`. The global parameter description has more details.
+Additionally, any service configured by the global parameter: [sms.velocity-template.context.beans.map](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#smsvelocity-templatecontextbeansmap). The global parameter description has more details.
 
 ##### Simple Example
 
@@ -263,7 +263,7 @@ To any message received by the system, a following message will be sent:
 
 The example below shows the script with different response text depending on whether the sender's phone number is registered in the system or not.
  
-The global parameter `sms.velocity-template.context.beans.map` must be used to configure `cflPersonService` to be added to the Velocity context:
+The global parameter [sms.velocity-template.context.beans.map](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#smsvelocity-templatecontextbeansmap) must be used to configure `cflPersonService` to be added to the Velocity context:
 
     cflPersonService:cflPersonService
 
