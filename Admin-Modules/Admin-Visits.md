@@ -79,11 +79,7 @@ The default available visit times consist of:
 * Afternoon
 * Evening
 
-Dropdown options for visit times can be edited by the global property “visits.visit-times”. The value includes a comma-separated list of visit times. Those types are available on the visit time dropdown on scheduling and editing visit pages for patients.
-
-Exemplary value:
-
-	Morning,Afternoon,Evening
+Dropdown options for visit times can be edited by the global property [visits.visit-times](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsvisit-times).
 	
 [[/uploads/vis5.8.png]]
 
