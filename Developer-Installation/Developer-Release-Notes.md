@@ -560,7 +560,7 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://git
 4. New: Added some common translations
 
 #### 1.10.0 (CfL v6.0)
-1. New: Added visit time to cfl.vaccines information
+1. New: Added visit time to [cfl.vaccines](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#cflvaccines) information
 2. New: Saving patient location in the background if not present in registration form
 3. Fix: Skipping creating new best contact time if already exits
 4. Fix: Fixed creating duplicated visits when visit note is submitted
