@@ -128,34 +128,15 @@ Below the list of global properties that need to be edited to change the desired
 
 **Note:** The status name needs to be implemented in both global properties above, in the same spelling for this feature to work.
 
-To change the amount of days to mark a visit as missed, the value of the global property “visits.minimumVisitDelayToAutomaticallyMarkItAsMissed” needs to be changed. The input should consist of integers, for example: 
+To change the amount of days to mark a visit as missed, the value of the global property [visits.minimumVisitDelayToAutomaticallyMarkItAsMissed](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsminimumVisitDelayToAutomaticallyMarkItAsMissed) needs to be changed. The input should consist of integers, for example: 
 
 	5
 	
 ## Visit notes availability
 
-To enable visit notes availability (stethoscope icon on the manage visit page for patient), the right global properties should be set.
+To enable visit notes availability (stethoscope icon on the manage visit page for patient), the [visits.visit-form-uris](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsvisit-form-uris) global property should be configured.
 
 [[/uploads/vis5.13.png]]
-
-The first global property, “visits.visit-form-uri", should have a value with the URI leading to current visit form, which consists of patient and visit uuid.
-
-Exemplary value input for “visits.visit-form-uri" global property:
-
-	/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&definitionUiResource=referenceapplication:htmlforms/simpleVisitNote.xml
-	
-The second global property, “visits.visit-form-uris“, should be implemented with the URI templates leading to current visit form. The value of this property is a JSON map. This map allows to specify URIs based on the visit type. 
-
-The key in the map could be visitTypeUuid or visitTypeName or 'default'. The value is a nested JSON map which could consists of 2 entries -'create' and 'edit' URI templates. The template could consist of {{patientId}},{{encounterId}} and {{visitId}} variables which will be replaced if URLs are used. 
-
-**Note:** 
-* If invalid URI is set, no form will be used
-* If URI is not specified, the form from 'default' settings will be used
-* If specific and default URIs are not defined, no form will be used
-
-Exemplary input for “visits.visit-form-uris“ global property:
-
-	{'Medicine refill':{'create':'/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&definitionUiResource=cfl:htmlforms/cfl-medicine-refill.xml'},'Sputum collection':{'create':'/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&definitionUiResource=cfl:htmlforms/cfl-sputum-visit-note.xml'},'default':{'create':'/htmlformentryui/htmlform/enterHtmlFormWithStandardUi.page?patientId={{patientId}}&visitId={{visitId}}&definitionUiResource=cfl:htmlforms/cfl-visit-note.xml','edit':'/htmlformentryui/htmlform/editHtmlFormWithStandardUi.page?patientId={{patientId}}&encounterId={{encounterId}}'}}
 	
 ## Actual date validation
 
