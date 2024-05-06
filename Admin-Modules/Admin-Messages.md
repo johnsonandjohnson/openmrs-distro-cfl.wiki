@@ -71,7 +71,7 @@ According to the default settings set by the application administrator for adher
 
 ### Time zone
 
-The time zone is depicted in a 24hour format and is customizable by the “messages.defaultUserTimezone” global OpenMRS property. This information is displayed below the patient and caregiver header on the "Calendar Overview" page, "Manage Messages" page and "Messages Settings" page.
+The time zone is depicted in a 24hour format and is customizable by the [messages.defaultUserTimezone](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesdefaultUserTimezone) global OpenMRS property. This information is displayed below the patient and caregiver header on the "Calendar Overview" page, "Manage Messages" page and "Messages Settings" page.
 
 ### Flow and content of messages
 
@@ -83,141 +83,17 @@ Composing SMS/WhatsApp flows is available through global properties. All of the 
 
 The following bulleted list presents the list of Global Properties used by default by the "Messages" module.
 
-* **messages.notificationTemplate.injectedServices**
+* [messages.notificationTemplate.injectedServices](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplateinjectedServices)
 
-*Description:*
-
-List of Spring beans which can be used in the SMS Velocity template in order to create an SMS content. These beans can be used to retrieve information included in SMS messages, for example, patient’s name, etc. These services can then be used by referring to them by their name.
-
-*Property format:*
-
-	"<name>:<bean name>,...”
-
-*Default value:*
-
-	patientService:patientService,cflPersonService:cflPersonService,messagesService:messages.messagingService,personService:personService,personDAO:personDAO,conceptDAO:conceptDAO,locationService:locationService,messagingGroupService:messages.messagingGroupService,openmrsContext:context,patientTemplateService:messages.patientTemplateService
+* [messages.notificationTemplate.adherence-feedback](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplateadherence-feedback)
 	
-*Example of using:*
-
-Assume that this is the value of the global property: *“patSer:patientService”*, where *“patSer”* is the user-friendly name which can be used in the velocity template and *“patientService”* is the ID of the Spring Bean component.
-
-The service defined in that way can be used in the velocity template. For instance:
-
-	Hello patient with ID 7, your age is $patSer.getPatient(7).getAge()
+* [messages.notificationTemplate.adherence-report-daily](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplateadherence-report-daily)
 	
-**Note:** The above can be replaced with:
-
-	Hello patient this message is sent to, your age is $patient.getAge()
+* [messages.notificationTemplate.adherence-report-weekly](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplateadherence-report-weekly)
 	
-This is because the variable $patientid is always set to the patient being targeted in the message.
-
-* **messages.notificationTemplate.adherence-feedback**
-
-*Description:*
-
-Responsible for presenting calculated adherence feedback. This property takes a velocity templates as the value. The output of that template will be used as a notification message.
-
-*Property format:*
-
-	Velocity template
+* [messages.notificationTemplate.health-tip](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplatehealth-tip)
 	
-*Default value:*
-
-	#set($adfLevel= $ADHERENCE_LEVEL)
-	#set($adfTrend= $ADHERENCE_TREND)
-	#set($textToRead= "")
-	#if($patient.getId().equals($actor.getId()))
-		#set($textToRead= "Your adherence for past week is $adfLeveland compare to last week your adherence trend is $adfTrend")
-	#else
-		#set($textToRead= "Your patient's adherence for past week is $adfLeveland compare to last week your patient's adherence trend is $adfTrend")
-	#end
-	$textToRead
-	
-* **messages.notificationTemplate.adherence-report-daily**
-
-*Description:*
-
-Responsible for the daily pill reminder message. This property takes a velocity templates as the value. The output of that template will be used as a notification message.
-
-*Property format:*
-
-	Velocity template
-	
-*Default value:*
-
-	#set($textToRead= "")
-	#if($patient.getId().equals($actor.getId())) 
-		#set($textToRead= "Hello $patient.getPersonName().toString(), Your dosage is scheduled to be taken now. Please take your dosage.")
-	#else
-		#set($textToRead= "Hello $actor.getPersonName().toString(), Your patient's dosage is scheduled to be taken now. ")
-	#end
-	$textToRead
-	
-* **messages.notificationTemplate.adherence-report-weekly**
-
-*Description:*
-
-Responsible for weekly pill reminder message. This property takes a velocity templates as the value. The output of that template will be used as anotification message.
-
-*Property format:*
-
-	Velocity template
-	
-*Default value:*
-
-	#set($textToRead= "")
-	#if($patient.getId().equals($actor.getId()))
-		#set($textToRead= "Hello $patient.getPersonName().toString(), Your dosage is scheduled to be taken. Please take your dosage as prescribed.")
-	#else
-		#set($textToRead= "Hello $actor.getPersonName().toString(), Your patient's dosage is scheduled to be taken.")
-	#end
-	$textToRead
-	
-* **messages.notificationTemplate.health-tip**
-
-*Description:*
-
-Responsible for presenting a health tip from the category chosen for the person. Id of the health tip is available as **$HEALTH_TIP_ID**, more information can be retrieved through the usage of beans (see default value below). This property takes a velocity templates as the value. The output of that template will be used as a notification message.
-
-*Property format:*
-
-	Velocity template
-	
-*Default value:*
-
-	#set($healthTipId= $HEALTH_TIP_ID.split(',').get(0))
-	#set($healthTipId= $Integer.parseInt($healthTipId))
-	#set($healthTip= $conceptDAO.getConcept($healthTipId))
-	#set($localeClass= $conceptDAO.getClass().forName("java.util.Locale"))
-	#set($healthTipText= $healthTip.getDescription().getDescription())$healthTipText
-	#set($dummy= $messagesService.registerResponse($personId, $personId, $message_group_id, 'SCHEDULED_SERVICE_GROUP', $healthTipId, '', 165270, '', $DateUtil.now()))
-	
-* **messages.notificationTemplate.visit-reminder**
-
-*Description:*
-
-Responsible for the message used for reminding about scheduled Visits. This property takes a velocity templates as the value. The output of that template will be used as a notification message.
-
-*Property format:*
-
-	Velocity template
-	
-*Default value:*
-
-	#set($integerClazz= $openmrsContext.loadClass('java.lang.Integer'))
-	#set($stringClazz= $openmrsContext.loadClass('java.lang.String'))
-	#set($simpleDateFormat= $openmrsContext.loadClass('java.text.SimpleDateFormat').getDeclaredConstructor($stringClazz).newInstance('yyyy-MM-dd'))
-	#set($visitTypeIdInteger= $integerClazz.parseInt($visitTypeId))
-	#set($visitPurpose= $openmrsContext.getVisitService().getVisitType($visitTypeIdInteger).getName())
-	#set($textToRead1= "")
-	#if($patient.getId().equals($actor.getId()))
-		#set($textToRead1= "Hello $patient.getPersonName().toString(), You have a")
-	#else
-		#set($textToRead1= "Hello $actor.getPersonName().toString(), Your patient has a")
-	#end
-	#set($textToRead2= "visit scheduled for $simpleDateFormat.format($simpleDateFormat.parse($dateStarted)) for the purpose of $visitPurpose.")
-	$textToRead1
-	$textToRead2
+* [messages.notificationTemplate.visit-reminder](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplatevisit-reminder)
 	
 Other properties can be defined for other templates defined in the system.
 
@@ -256,7 +132,7 @@ FROM openmrs.messages_template;
 ```
 The columns to set with their descriptions:
 
-* **uuid** -r required by OpenMRS, UUID of the entry, unique, e.g. uuid()
+* **uuid** - required by OpenMRS, UUID of the entry, unique, e.g. uuid()
 * **creator** - required by OpenMRS, id of the user that created this entry, e.g. 1 (admin)
 * **service_query** - value of the query. More about query construction is explained further in this document.
 * **service_query_type** - type of the query, right now has to be ‘SQL’ (different engines for messages might be added in the future).
@@ -508,7 +384,7 @@ With defined SQL put in the database, to create a fully working service, followi
 
 * Create call flow in the call flows designer
 * Create global properties defining the SMS/WhatsApp content of message (see examples of existing services)
-* Update the “messages.notificationTemplate.injectedServices” global property
+* Update the [messages.notificationTemplate.injectedServices](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesnotificationTemplateinjectedServices) global property
 
 ### Consent validation
 
@@ -518,7 +394,7 @@ To access the global property, click “Manage Global Properties” button on th
 
 [[/uploads/int2.11.png]]
 
-Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row.
+Next, find [message.consent.validation](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messageconsentvalidation) on the list and click the "pen" icon in the property’s row.
 
 [[/uploads/int2.12.png]]
 
@@ -546,7 +422,7 @@ First you have to define when you want to send the message. Choose a date from t
 
 For channel you can pick SMS and/or WhatsApp and/or call.
 
-For call, you need to pass the Call Flow name of the message voicefile. This file will then be used for the call.
+For call, you need to pass the Call Flow name of the message voice file. This file will then be used for the call.
 
 For SMS, WhatsApp and WhatsApp, you need to input the text you want to send.
 
@@ -602,13 +478,13 @@ If a number, that doesn't exist in Connect For Life™, sends a message to the p
 
 ### Message from number that is recognized
 
-If a number, that is present in Connect For Life™, sends a message, the message sent will be valided to the defined respons script to see which answer the system will send back. There are two options:
+If a number, that is present in Connect For Life™, sends a message, the message sent will be validated to the defined response script to see which answer the system will send back. There are two options:
 
-1. Answer that is not part of the defined respons script
-2. Answer that is recognised in the defined respons script
+1. Answer that is not part of the defined response script
+2. Answer that is recognized in the defined response script
 
-If an answer is not recognised in the defined respons script, a standard default answer will be send together with the menu so the user knows which starting responses get accepted by the respons script. 
+If an answer is not recognized in the defined response script, a standard default answer will be send together with the menu so the user knows which starting responses get accepted by the response script. 
 
-If the answer is recognised, the linked respons will be send back to the user.
+If the answer is recognized, the linked response will be send back to the user.
 
 [[/uploads/messagetwoway1_2.png]]
