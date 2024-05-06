@@ -17,7 +17,7 @@ To access the global property, click “Manage Global Properties” button on th
 
 [[/uploads/int2.11.png]]
 
-Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row.
+Next, find [message.consent.validation](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messageconsentvalidation) on the list and click the "pen" icon in the property’s row.
 
 [[/uploads/int2.12.png]]
 
@@ -78,14 +78,14 @@ Below the exemplary adherence feedback graph that can emerge from added app.
 ## Visits widget
 
 The number of visits displayed on "Visits" dashboard is customizable and can be done by global properties:
-* "visits.upcoming-visits-limit": Defines the number of upcoming visits displayed on the widget, including today’s date, the default value is 2.
-* "visits.past-visits-limit": Defines the number of past visits displayed on the widget, with both “occurred” and “missed” statuses, the default value is 1.
+* [visits.upcoming-visits-limit](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsupcoming-visits-limit)
+* [visits.past-visits-limit](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitspast-visits-limit)
 
 Both mentioned global properties values have to be expressed in integers.
 
 ## Messages widget
 
-On the "Messages" widget the information about time zone is displayed. The time zone can be changed by “messages.defaultUserTimezone” global property.
+On the "Messages" widget the information about time zone is displayed. The time zone can be changed by [messages.defaultUserTimezone](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesdefaultUserTimezone) global property.
 
 See the [[Messages module|Admin-Messages]] documentation for further information.
 
@@ -93,28 +93,9 @@ See the [[Messages module|Admin-Messages]] documentation for further information
 
 Status appearance can be customized by global properties as well.
 
-By “message.personStatus.configuration” global property, the colors of the status field are customizable. The default values of this global property are:
-
-	[
-		{
-			"name": "NO_CONSENT",
-			"style": "background-color: #EEA616; border-color: #EEA616; color: #f5f5f5;"  },
-		{
-			"name": "ACTIVATED",
-			"style": "background-color: #51a351; border-color: #51a351; color: #f5f5f5;"  },
-		{
-			"name": "DEACTIVATED",
-			"style": "background-color: #f23722; border-color: #f23722; color: #f5f5f5;"  },
-		{
-			"name": "MISSING_VALUE",
-			"style": "background-color: #EEA616; border-color: #EEA616; color: #f5f5f5;" }
-	]
+By [message.personStatus.configuration](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagepersonStatusconfiguration) global property, the colors of the status field are customizable. 
 	
-By “message.personStatus.reason.values” global property, the list of deactivation reasons can be changed. In the value field, a comma separated list of reasons should be provided.
-
-Exemplary valued field input:
-
-	Deceased,Temporary pause,On vacation,Transferred,Other
+By [message.personStatus.reason.values](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagepersonStatusreasonvalues) global property, the list of deactivation reasons can be changed.
 	
 ## Concepts
 
