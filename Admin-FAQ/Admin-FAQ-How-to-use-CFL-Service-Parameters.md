@@ -80,10 +80,10 @@ This is a feedback report about the patient’s adherence. In general, the idea 
 
 * **ADHERENCE_LEVEL** – level of adherence of the patient, either *LOW*, *MEDIUM* or *HIGH*
 * **ADHERENCE_TREND** – the trend of adherence, either *STABLE*, *RISING* or *FALLING*
-* **ADHERENCE_LEVEL_CUT_OFF_SCORE_MEDIUM_LOW** – this is the value of the global OpenMRS property *messages.cutOffScoreForMediumLowAdherenceLevel*
-* **ADHERENCE_LEVEL_CUT_OFF_SCORE_HIGH_MEDIUM** – this is the value of the global OpenMRS property *messages.cutOffScoreForHighMediumAdherenceLevel*
-* **ADHERENCE_TREND_CUT_OFF_SCORE** – this is the value of the global OpenMRS property *messages.cutOffScoreForAdherenceTrend*, this controls how we determine whether adherence is rising or falling 
-* **BENCHMARK_PERIOD** – this is the value of the global OpenMRS property *messages.benchmarkPeriod*, means the period we look at to gauge adherence
+* **ADHERENCE_LEVEL_CUT_OFF_SCORE_MEDIUM_LOW** – this is the value of the global OpenMRS property [messages.cutOffScoreForMediumLowAdherenceLevel](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagescutOffScoreForMediumLowAdherenceLevel)
+* **ADHERENCE_LEVEL_CUT_OFF_SCORE_HIGH_MEDIUM** – this is the value of the global OpenMRS property [messages.cutOffScoreForHighMediumAdherenceLevel](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagescutOffScoreForHighMediumAdherenceLevel)
+* **ADHERENCE_TREND_CUT_OFF_SCORE** – this is the value of the global OpenMRS property [messages.cutOffScoreForAdherenceTrend](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagescutOffScoreForAdherenceTrend), this controls how we determine whether adherence is rising or falling 
+* **BENCHMARK_PERIOD** – this is the value of the global OpenMRS property [messages.benchmarkPeriod](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#messagesbenchmarkPeriod), means the period we look at to gauge adherence
 * **NUMBER_OF_DAYS_USER_GAVE_YES_RESPONSE** – the number of days for which we got the *YES* response from the actor (meaning he adhered)
 * **NUMBER_OF_DAYS_USER_GAVE_RESPONSE** - the number of days for which we got the *NO* response from the actor (meaning he didn't adhere)
 * **ADHERENCE_LEVEL_BENCHMARK_PERIOD_AGO** – adherence level from a benchmark period ago
