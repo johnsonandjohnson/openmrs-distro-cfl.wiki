@@ -175,7 +175,7 @@ The medication list available from the dropdown on the "Medicine refill visit no
 
 ## Displaying extra information during (re)scheduling visit
 
-When we schedule a new or reschedule an existing visit we fill in the form, save the visit and the visit is created/updated right away. Connect for Life™ also provides an additional feature for displaying some extra information during (re)scheduling a visit. The extra information will indicate when the preceding visit and the next visit is planned, if the (re)scheduled visit date is on a day the clinic is closed for visits and if the (re)scheduled visit date is already assigned to exisiting visit. To enable this feature set the value of **visits.extraSchedulingInformationEnabled** global property to true. 
+When we schedule a new or reschedule an existing visit we fill in the form, save the visit and the visit is created/updated right away. Connect for Life™ also provides an additional feature for displaying some extra information during (re)scheduling a visit. The extra information will indicate when the preceding visit and the next visit is planned, if the (re)scheduled visit date is on a day the clinic is closed for visits and if the (re)scheduled visit date is already assigned to exisiting visit. To enable this feature set the value of [visits.extraSchedulingInformationEnabled](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsextraSchedulingInformationEnabled) global property to true. 
 
 When we (re)schedule a visit, we will get a new pop-up with extra information. For each visit we will see the following message:
 
@@ -206,7 +206,7 @@ and if the duplicated visit date is on a day when clinic is closed for visits, w
 
 How to configure the days a clinic is closed for visits?
 
-Set the **visits.holidayWeekdays** global property with appropriate values. Default values are Saturday and Sunday. 
+During creating/editing a location you can configure weekdays or specific dates when clinic is closed.
 
 Example of a message:
 
