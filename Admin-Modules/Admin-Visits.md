@@ -163,7 +163,7 @@ Exemplary input for “visits.visit-form-uris“ global property:
 	
 ## Actual date validation
 
-By default, the actual visit date on visit note page cannot be set in the past. This validation can be turned off by changing the global property “visits.encounterDatetimeValidation” from “true” to “false”.
+By default, the actual visit date on visit note page cannot be set in the past. This validation can be turned off by changing the global property [visits.encounterDatetimeValidation](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#visitsencounterDatetimeValidation) from “true” to “false”.
 
 ## Enabling non-coded diagnoses
 
