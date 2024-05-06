@@ -522,30 +522,6 @@ To schedule/send SMSes based on data from JSON file we need to call appropriate 
 Application provides feature for scheduling SMSes with a given frequency. To do this we need to configure two main things: 
 
 * Create data set definition where we have to define query that will return proper data. How to create a data set and how the query should look like you can see in [above point](#scheduling-smses-based-on-data-fetched-from-sql-data-set). One important thing here is mentioned query contains 'Contact time' in result. The main goal of this feature is sending SMSes on a predefined interval so hard-coded 'Contact time' does not make sense in this context. We can skip 'Contact time' in query or leave it as it is but this value will be ignored because 'Contact time' will be fetched from cron expression from global property configuration (described in next point).
-* Configure **sms.scheduledMessagesDetails** global property with appropriate values. This property must be in the following form:
-    
-    [
-        {
-          "name":"Raport number one",
-          "description":"Description of raport number one",
-          "reportUuid":"86792f05-38c4-462e-bab2-4985b8978e93",
-          "cronExpression":"0 */15 * ? * *"
-        },
-        {
-          "name":"Raport number two",
-          "description":"Description of raport number two",
-          "reportUuid":"66cd9ec0-4a20-11ed-b136-0242ac140002",
-          "cronExpression":"0 0 0 * * ?"
-       }
-    ]
-    
+* Configure [sms.scheduledMessagesDetails](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#smsscheduledMessagesDetails) global property with appropriate values.
 
-**name** - name of scheduled message job
-
-**description** - description of scheduled message job
-
-**reportUuid** - uuid of report from which data will be fetched needed for proper sending of SMSes. Where to get this uuid you can find [here](#scheduling-smses-based-on-data-fetched-from-sql-data-set) 
-
-**cronExpression** - expression which describes frequency with which SMSes will be sent. How to generate proper expression you can check here - https://www.freeformatter.com/cron-expression-generator-quartz.html. For example 0 */15 * ? * * means 'every 15 minutes of every hour starting at 00 minute and 00 second', 0 0 0 * * ? means every day at midnight. 
-
-After saving global property two (in this case) new jobs are created and scheduled to run on the nearest date according to cron expression. After executing job, next date is automatically calculated and job is scheduled for this date etc. When **sms.scheduledMessagesDetails** global property is updated, old jobs are removed and re-created based on new data in GP. When the server is restarted, the jobs are activated automatically so restarting the server will not break anything. 
+After saving global property two (in this case) new jobs are created and scheduled to run on the nearest date according to cron expression. After executing job, next date is automatically calculated and job is scheduled for this date etc. When [sms.scheduledMessagesDetails](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki/Admin-Global-Properties#smsscheduledMessagesDetails) global property is updated, old jobs are removed and re-created based on new data in GP. When the server is restarted, the jobs are activated automatically so restarting the server will not break anything. 
