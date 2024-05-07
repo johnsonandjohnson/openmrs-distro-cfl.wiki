@@ -655,73 +655,73 @@ Connect for Life application contains some default call flows that are ready to 
 
 This is the entry point of each call. It consists of several nodes:
    
-  * entry - it retrieves data passed to the callflow context (e.g. phone number, actorId, refKey, messages, params) and sets several number of new variables (e.g. callId, pinAttempts, maxPinAttempt, sourceId, sourceType, personStatus etc.) needed in further stages of call connection. If patient with given actorId is found, the call is forwarded to 'PinFlow' flow, otherwise to the exit node
-  * main - sets variables for storing information about number of no input and invalid input (noInputCount, invalidCount). Checks also if any message still needs to be played, if yes, call is forwarded to 'OutgoingFlow.entry' flow, otherwise to 'goodbye' node
-  * exit - this is the last step of call, nothing special happens here
-  * no-input - it plays/reads text with information that user did not provide input and increases counter of appropriate variables
-  * goodbye - this node plays/reads goodbye message and forwards call to 'exit' node
+  * **entry** - it retrieves data passed to the callflow context (e.g. phone number, actorId, refKey, messages, params) and sets several number of new variables (e.g. callId, pinAttempts, maxPinAttempt, sourceId, sourceType, personStatus etc.) needed in further stages of call connection. If patient with given actorId is found, the call is forwarded to 'PinFlow' flow, otherwise to the exit node
+  * **main** - sets variables for storing information about number of no input and invalid input (noInputCount, invalidCount). Checks also if any message still needs to be played, if yes, call is forwarded to 'OutgoingFlow.entry' flow, otherwise to 'goodbye' node
+  * **exit** - this is the last step of call, nothing special happens here
+  * **no-input** - it plays/reads text with information that user did not provide input and increases counter of appropriate variables
+  * **goodbye** - this node plays/reads goodbye message and forwards call to 'exit' node
 
 ### Pin Flow
 
 This is flow which handles PIN code logic. It usually consists of 3 nodes:
 
-  * validate-pin - it plays intro music and waits for user input. Then it validates user input and forwards call to appropriate node, if everything is fine, call is forwarded to MainFlow.main flow, if PIN is invalid, call is forwarded to 'invalid-pin' node, if user reaches the maximum number (usually 3) of attempts for providing correct PIN user is redirected to 'blocked-pin' node.
-  * invalid-pin - it plays/reads text that PIN code is incorrect, please enter a valid PIN, and call is forwarded back to the 'validate-pin' node
-  * blocked-pin - it plays/reads text about reaching maximum number of attempts for providing PIN and handles any extra logic if needed
+  * **validate-pin** - it plays intro music and waits for user input. Then it validates user input and forwards call to appropriate node, if everything is fine, call is forwarded to MainFlow.main flow, if PIN is invalid, call is forwarded to 'invalid-pin' node, if user reaches the maximum number (usually 3) of attempts for providing correct PIN user is redirected to 'blocked-pin' node.
+  * **invalid-pin** - it plays/reads text that PIN code is incorrect, please enter a valid PIN, and call is forwarded back to the 'validate-pin' node
+  * **blocked-pin** - it plays/reads text about reaching maximum number of attempts for providing PIN and handles any extra logic if needed
 
 ### Outgoing Flow
 
 This is 'intermediate' flow that forwards call to appropriate flow based on type of message and also handles invalid input from user. It consists of 3 nodes:
 
-  * entry - checks current message and forwards call to appropriate flow, e.g. if message name = 'Adherence Report daily' then let's go to the AdherenceReportDaily flow etc. When all messages have been played, call is forwarded to 'MainFlow.goodbye' flow.
-  * invalid-input - it plays/reads text that user provided wrong input during messages that expect some feedback from user e.g. in AdherenceReportDaily or AdherenceReportWeekly. If user reaches maximum number (usually 3) of attempts for providing input, call is forwarded to 'remove-first-message' node
-  * remove-first-message - it plays/reads text that system did not receive any valid input and call is forwarded to 'entry' node and call plays next messages (if there are any left)
+  * **entry** - checks current message and forwards call to appropriate flow, e.g. if message name = 'Adherence Report daily' then let's go to the AdherenceReportDaily flow etc. When all messages have been played, call is forwarded to 'MainFlow.goodbye' flow.
+  * **invalid-input** - it plays/reads text that user provided wrong input during messages that expect some feedback from user e.g. in AdherenceReportDaily or AdherenceReportWeekly. If user reaches maximum number (usually 3) of attempts for providing input, call is forwarded to 'remove-first-message' node
+  * **remove-first-message** - it plays/reads text that system did not receive any valid input and call is forwarded to 'entry' node and call plays next messages (if there are any left)
 
 ### Welcome Message Flow
 
 It handles logic of Welcome message call. It consists of 4 nodes:
-  * entry - it makes sure that current message is a welcome message and forwards call to play-welcome node
-  * play-welcome - it plays/reads text of welcome message, performs some backend actions like registering attempt of scheduled service and forwards flow to 'repeat-message' node
-  * repeat-message - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-welcome' node, otherwise to 'end' node
-  * end - it forwards call to 'OutgoingFlow.entry' flow
+  * **entry** - it makes sure that current message is a welcome message and forwards call to play-welcome node
+  * **play-welcome** - it plays/reads text of welcome message, performs some backend actions like registering attempt of scheduled service and forwards flow to 'repeat-message' node
+  * **repeat-message** - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-welcome' node, otherwise to 'end' node
+  * **end** - it forwards call to 'OutgoingFlow.entry' flow
 
 ### Adherence Report Daily Flow
 
 It handles logic of Adherence Report Daily flow. It consists of 3 nodes:
-  * entry - it sets some variables like invalidCount and noInputCount and forwards call to 'adherence-question' node
-  * adherence-question - it plays/reads adherence question and waits for user input. Example adherence daily question can be 'If you took you medication press 1, if not press 3'. Then it validates the input and forwards call to appropriate flow/node - when user input is empty call is forwarded to 'MainFlow.no-input' flow, if user input is incorrect call is forwarded to 'OutgoingFlow.invalid-input' flow, if user input is correct call is forwarded to 'user-response' node
-  * user-response - it plays/reads text with thanking user for the input and performs some backend actions like registering actor response (it saves actor response with adherence question concept, question text and user response concept). After that call is forwarded to 'OutgoingFlow.entry' flow
+  * **entry** - it sets some variables like invalidCount and noInputCount and forwards call to 'adherence-question' node
+  * **adherence-question** - it plays/reads adherence question and waits for user input. Example adherence daily question can be 'If you took you medication press 1, if not press 3'. Then it validates the input and forwards call to appropriate flow/node - when user input is empty call is forwarded to 'MainFlow.no-input' flow, if user input is incorrect call is forwarded to 'OutgoingFlow.invalid-input' flow, if user input is correct call is forwarded to 'user-response' node
+  * **user-response** - it plays/reads text with thanking user for the input and performs some backend actions like registering actor response (it saves actor response with adherence question concept, question text and user response concept). After that call is forwarded to 'OutgoingFlow.entry' flow
 
 ### Adherence Report Weekly Flow
 
 It handles logic of Adherence Report Weekly flow. It consists of 3 nodes:
 
-  * entry - it sets some variables like invalidCount and noInputCount and forwards call to 'adherence-weekly-question' node
-  * adherence-weekly-question - it plays/reads adherence question and waits for user input. Example adherene weekly question can be 'In last week how many days did you miss your medication? Press the appropriate number on the phone keypad'. When user input is empty call is forwarded to 'MainFlow.no-input' flow, otherwise to 'user-response' node
-  * user-response - it plays/reads text with thanking user for the input and performs some backend actions like registering actor response (it saves actor response with adherence weekly question concept, question text and user response text). After that call is forwarded to 'OutgoingFlow.entry' flow
+  * **entry** - it sets some variables like invalidCount and noInputCount and forwards call to 'adherence-weekly-question' node
+  * **adherence-weekly-question** - it plays/reads adherence question and waits for user input. Example adherene weekly question can be 'In last week how many days did you miss your medication? Press the appropriate number on the phone keypad'. When user input is empty call is forwarded to 'MainFlow.no-input' flow, otherwise to 'user-response' node
+  * **user-response** - it plays/reads text with thanking user for the input and performs some backend actions like registering actor response (it saves actor response with adherence weekly question concept, question text and user response text). After that call is forwarded to 'OutgoingFlow.entry' flow
 
 ### Adherence Feedback Flow
 
 It handles logic of Adherence Report Weekly flow. It consists of 4 nodes:
 
-  * entry - it calls special AdherenceFeedback service to fetch results about patient adherence level and adherence trend. After that call is forwarded to 'play-adherence-feedback' node
-  * play-adherence-feedback - it plays/reads text informing patient about his/her adherence level/trend using data fetched in 'entry' node. After that if performs some backend actions like registering attempt of scheduled service and call is forwarded to 'repeat-message' flow
-  * repeat-message - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-adherence-feedback' node, otherwise to 'end' node
+  * **entry** - it calls special AdherenceFeedback service to fetch results about patient adherence level and adherence trend. After that call is forwarded to 'play-adherence-feedback' node
+  * **play-adherence-feedback** - it plays/reads text informing patient about his/her adherence level/trend using data fetched in 'entry' node. After that if performs some backend actions like registering attempt of scheduled service and call is forwarded to 'repeat-message' flow
+  * **repeat-message** - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-adherence-feedback' node, otherwise to 'end' node
 
 ### Visit Reminder Flow
 
 It handles logic of Visit Reminder flow. It consists of 4 nodes:
   
-  * entry - it extracts all required data that needs to be played/read like visit date, time, location etc. Then call is forwarded to 'play-reminder' node
-  * play-reminder - it plays/reads text with visit reminder. After that some backend actions are performed like registering attempt of scheduled service and call is forwarded to 'repeat-message' node
-  * repeat-message - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-reminder' node, otherwise to 'end' node
-  * end - it forwards call to 'OutgoingFlow.entry' flow
+  * **entry** - it extracts all required data that needs to be played/read like visit date, time, location etc. Then call is forwarded to 'play-reminder' node
+  * **play-reminder** - it plays/reads text with visit reminder. After that some backend actions are performed like registering attempt of scheduled service and call is forwarded to 'repeat-message' node
+  * **repeat-message** - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-reminder' node, otherwise to 'end' node
+  * **end** - it forwards call to 'OutgoingFlow.entry' flow
 
 ### Health Tip Flow
 
 It handles logic of Health Tip flow. It consists of 4 nodes:
 
-  * entry - it calls special HealthTip service to fetch health tip that should be played for patient. After that call is forwarded to 'play-tip' node
-  * play-tip - it plays/reads content of health tip concept and performs some backend actions are performed like registering actor response (it saves actor response with health tip question concept [usually it is 'Which health was played?'] and health tip concept that has been already played for patient). After that call is forwarded to 'repeat-message' node.
-  * repeat-message - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-tip' node, otherwise to 'end' node
-  * end - it forwards call to 'OutgoingFlow.entry' flow
+  * **entry** - it calls special HealthTip service to fetch health tip that should be played for patient. After that call is forwarded to 'play-tip' node
+  * **play-tip** - it plays/reads content of health tip concept and performs some backend actions are performed like registering actor response (it saves actor response with health tip question concept [usually it is 'Which health was played?'] and health tip concept that has been already played for patient). After that call is forwarded to 'repeat-message' node.
+  * **repeat-message** - it plays/reads text about repeating message and waits for user input. If user pressed correct number on phone keypad, call is forwarded once again to 'play-tip' node, otherwise to 'end' node
+  * **end** - it forwards call to 'OutgoingFlow.entry' flow
