@@ -3,6 +3,7 @@
 ## Table of contents
 
 * [Distributions](#distributions)
+    * [Release 9](#release-9)
     * [Release 8](#release-8)
     * [Release 7](#release-7)
     * [Release 6](#release-6)
@@ -23,6 +24,80 @@
     * [Visits](#visits)
 
 ## Distributions
+
+### Release 9
+
+#### Changes
+
+1. Upgraded omrs-core to v2.4.6 and MySQL to v8.2
+2. Upgraded Apache Tomcat to v9.0.89
+3. Fixes and adjustments after upgrading omrs-core 
+4. Added Reports 3.x
+5. Made configurable patient header
+6. Improved Charts performance, supporting multiple filters
+7. Various small fixes and improvements
+
+#### Connect for Life modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	Callflows module	|	callflows	|	1.1.14	|
+|	CfL Charts Module	|	cflcharts	|	1.3.0	|
+|	CfL Config Module	|	cfl	|	1.6.1	|
+|	CfL Core Module	|	cflcore	|	1.13.1	|
+|	CfL OWA	|	cfl-owa	|	1.10.0	|
+|	ETL Lite	|	etllite	|	1.1.12	|
+|   Files module |	files	|	1.0.0	|
+|	Messages module	|	messages	|	1.9.0	|
+|   Multiproject module	|	multiproject	|	1.0.2	|
+|	SMS module	|	sms	|	1.3.2	|
+|	Visits Module	|	visits	|	1.7.1	|
+
+#### OpenMRS modules
+
+|	Description	|	Name	|	Version	|
+|	----	|	----	|	----	|
+|	OpenMRS Core	|	openmrs-core	|	2.4.6-cfl.3 (Custom Connect for Life™ fork!)	|
+|	Address Hierarchy	|	addresshierarchy	|	2.15.1	|
+|	Admin UI Module	|	adminui	|	1.6.0	|
+|	Allergy UI Module	|	allergyui	|	1.8.6-SNAPSHOT	|
+|	App Framework Module	|	appframework	|	2.17.0	|
+|   Appointments    |   appointments    |   1.6.0-SNAPSHOT  |
+|	App UI Module	|	appui	|	1.16.0	|
+|	Calculation	|	calculation	|	1.3.0	|
+|   Cohort  |   cohort  |   3.1.0-SNAPSHOT |
+|	Core Apps Module	|	coreapps	|	1.39.0	|
+|	EMR API Module	|	emrapi	|	1.34.0	|
+|	Event Module	|	event	|	2.10.0	|
+|	FHIR Module	|	fhir2	|	1.11.0	|
+|	Form Entry App Module	|	formentryapp	|	1.4.3	|
+|	HTML Form Entry	|	htmlformentry	|	4.0.1-cfl.1 (Custom Connect for Life™ fork!)	|
+|	HTML Form Entry UI Framework Integration Module	|	htmlformentryui	|	2.0.0-SNAPSHOT	|
+|	HTML Widgets	|	htmlwidgets	|	1.11.0	|
+|	ID Generation	|	idgen	|	4.9.0	|
+|	Legacy UI Module	|	legacyui	|	1.16.0	|
+|	Location Based Access Control	|	locationbasedaccess	|	0.3.0-SNAPSHOT	|
+|	Metadata Deploy	|	metadatadeploy	|	1.13.0	|
+|	Metadata Mapping	|	metadatamapping	|	1.6.0	|
+|	Metadata Sharing	|	metadatasharing	|	1.9.0	|
+|   O3   Forms   |  o3forms |   2.2.0 |
+|	Open Concept Lab Module	|	openconceptlab	|	2.0.0-SNAPSHOT	|
+|	Open Web Apps Module	|	owa	|	1.15.0-SNAPSHOT	|
+|	Patient Flags Module	|	patientflags	|	3.0.4-cfl.1 (Custom Connect for Life™ fork!)	|
+|	Provider Management Module	|	providermanagement	|	2.14.0	|
+|	Queue	|	queue	|	1.0.0-SNAPSHOT	|
+|	Registration App Module	|	registrationapp	|	1.25.0	|
+|	Registration Core Module	|	registrationcore	|	1.12.0	|
+|	Reporting	|	reporting	|	1.25.0-cfl.2 (Custom Connect for Life™ fork!)	|
+|	Reporting Compatibility	|	reportingcompatibility	|	2.0.9	|
+|	Reporting REST	|	reportingrest	|	1.14.0-cfl.2 (Custom Connect for Life™ fork!)	|
+|	Reporting UI Module	|	reportingui	|	1.12.0-SNAPSHOT	|
+|	Serialization Xstream	|	serialization.xstream	|	0.2.16	|
+|   Spa |   spa   | 1.0.9-SNAPSHOT |
+|	UI Commons Module	|	uicommons	|	2.23.0	|
+|	OpenMRS UI Framework	|	uiframework	|	3.23.0	|
+|	UI Library Module	|	uilibrary	|	2.0.7	|
+|	Rest Web Services OMOD	|	webservices.rest	|	2.41.0-cfl.3.bf03af (Custom Connect for Life™ fork!)	|
 
 ### Release 8
 
@@ -418,6 +493,11 @@
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://github.com/johnsonandjohnson/openmrs-module-callflows)
 
+#### 1.1.14 (CfL v9.0)
+1. Fix: Fixed bug with saving providers
+2. Fix: Fixed issue with transaction after OpenMRS upgrade (v2.4)
+3. New: Improved callflows fetching - only non-retired (instead of all)
+
 #### 1.1.13 (CfL v8.0)
 1. New: Adapted to new Spring version
 2. Fix: Recognized usage of Transactions in callflow services
@@ -448,13 +528,23 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-callflows](https://gi
 #### 1.1.6
 1. Fix: Multiple delivery attempts created for a call in some cases
 2. New: Authentication can be enabled via Callflow provider configuration
-3. New: Callflow provider's request body becomes directly editeable
+3. New: Callflow provider's request body becomes directly editable
 
 #### 1.1.5 (CfL v3.0)
 
 ### CfL Charts
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://github.com/johnsonandjohnson/openmrs-module-charts)
+
+#### 1.3.0 (CfL v9.0)
+1. New: Support multiple filters
+2. New: Added option to use percentages in bar chart
+3. New: Improved info messages when no reports or reports data available
+4. New: Changed way of fetching reports in configuration page - all available reports are fetched (instead ones configured in GP)
+5. New: Changed way of fetching reports in visualization page - fetching report when needed (instead of all reports)
+6. New: Added possibility to change order of charts
+7. New: Improved button styles
+8. New: Some smaller fixes and code quality improvements
 
 #### 1.2.1 (CfL v8.0)
 1. New: Allowed to use logical values in visualization graphs
@@ -481,6 +571,17 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-charts](https://githu
 ### CfL Config
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.com/johnsonandjohnson/openmrs-module-cfl)
+
+#### 1.6.1 (CfL v9.0)
+1. New: Improved breadcrumb navigation
+2. New: Added/corrected some translations
+3. New: Moved 'Configure Metadata' tile to 'System Adminstration'
+4. New: Removed unnecessary roles, created default analyst user
+5. New: Added new GPs for multi-project support
+6. New: Moved some old zip packages to default module
+7. Fix: Added workaround fix for mandatory password change after login (page is broken after OpenMRS 2.4 upgrade)
+8. New: Improved button styles
+9. New: Some smaller fixes and code quality improvements
 
 #### 1.5.0 (CfL v8.0)
 1. New: Integrated with multiproject module
@@ -545,6 +646,17 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl](https://github.c
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://github.com/johnsonandjohnson/openmrs-module-cfl-core)
 
+#### 1.13.1 (CfL v9.0)
+1. New: Added configurable patient header to OpenMRS pages
+2. Fix: Some fixes needed to use OpenMRS 2.4
+3. New: Removed code that has been moved to messages module
+4. New: Saving best contact time when ommited during patient registration
+5. New: Removed update status button from patient header
+6. New: Adjusted changes related to default user timezone GP
+7. Fix: Added workaround for failing Refill Visit note saving
+8. New: Improved button styles
+9. New: Some smaller fixes and code quality improvements
+
 #### 1.12.0 (CfL v8.0)
 1. New: Made some pages translatable
 2. New: Added cleanup job to automatic removal for old tasks
@@ -607,6 +719,19 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://git
 ### CfL OWA
 
 Link: [https://github.com/johnsonandjohnson/openmrs-owa-cfl](https://github.com/johnsonandjohnson/openmrs-owa-cfl)
+
+#### 1.10.0 (CfL v9.0)
+1. New: Added configurable patient header to Condition pages
+2. New: Improvements to birthday registration fields
+3. Fix: Adapted to API changes after OpenMRS (2.4) upgrade
+4. New: Navigating to home page when location is changed
+5. New: Added support for default flag in Flags Overview page
+6. Fix: Fixed registration form using only keyboard
+7. New: Added possibility to limit user roles available in roles select
+8. New: Added location closed dates and weekdays fields to location page
+9. New: Improved datepicker look and feel to keep consistency with the rest of application
+10. New: Improved button styles
+11. New: Some smaller fixes and code quality improvements
 
 #### 1.9.2 (CfL v8.0)
 1. New: Made multiple UI components translatable using BE translations
@@ -674,6 +799,9 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://github.com/johnsonandjohnson/openmrs-module-etllite)
 
+#### 1.1.12 (CfL v9.0)
+1. New: Added prettifier config 
+
 #### 1.1.11 (CfL v8.0)
 1. Fix: Fixed some FE build issue
 
@@ -705,12 +833,23 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-etllite](https://gith
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-files](https://github.com/johnsonandjohnson/openmrs-module-files)
 
-#### 1.0.0 (CfL v8.0)
+#### 1.0.0 (CfL v8.0, v9.0)
 1. New: New released module. Files module facilitates upload/download files into OpenMRS database
 
 ### Messages
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://github.com/johnsonandjohnson/openmrs-module-messages)
+
+#### 1.9.0  (CfL v9.0)
+1. New: Added configurable patient header to Message pages
+2. New: Made 'Best Contact Time' widget editable on patient dashboard
+3. Fix: Some fixes needed to use OpenMRS 2.4
+4. New: Made the pencil configurable in widget on patient dashboard
+5. New: Moved some code from cflcore module
+6. Fix: Adjusted some things for multi-project work
+7. New: Improved datepicker look and feel to keep consistency with the rest of application
+8. New: Improved button styles
+9. New: Some smaller fixes and code quality improvements
 
 #### 1.8.1  (CfL v8.0)
 1. New: Added ActorService to OpenMRS context
@@ -758,12 +897,21 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-messages](https://git
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-multiproject](https://github.com/johnsonandjohnson/openmrs-module-multiproject)
 
+#### 1.0.2 (CfL v9.0)
+1. New: Supporting assigning object to more than one project
+2. New: Added AOP classes that listen to global property methods
+3. New: Added AOP class for supporting user apps with project suffix
+4. New: Some smaller fixes and code quality improvements
+
 #### 1.0.0 (CfL v8.0)
 1. New: Added infrastructure for handling multiple projects in OpenMRS
 
 ### SMS
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-sms](https://github.com/johnsonandjohnson/openmrs-module-sms)
+
+#### 1.3.2 (CfL v9.0)
+1. Fix: Fixed validation on Send SMS page 
 
 #### 1.3.1 (CfL v8.0)
 1. Fix: Fixed some FE build issue
@@ -812,6 +960,18 @@ _Maintenance release_
 ### Visits
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://github.com/johnsonandjohnson/openmrs-module-visits)
+
+#### 1.7.1 (CfL v9.0)
+1. New: Added configurable patient header to Visits pages
+2. New: Excluded visits for voided patients in general visits overview page
+3. New: Support default sorting for visit overview pages
+4. New: Made pencil icon configurable in visits widget on patient dashboard
+5. New: Made action icons configurable in visits overview pages 
+6. New: Added information message about visit date outside date window
+7. New: Removed unnecessary holiday weekdays GP (replaced by days off per clinic)
+8. New: Improved datepicker look and feel to keep consistency with the rest of application
+9. New: Improved button styles
+10. New: Some smaller fixes and code quality improvements
 
 #### 1.6.0 (CfL v8.0)
 1. New: Added some common translations
