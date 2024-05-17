@@ -813,7 +813,7 @@ _Maintenance release_
 
 Link: [https://github.com/johnsonandjohnson/openmrs-module-visits](https://github.com/johnsonandjohnson/openmrs-module-visits)
 
-#### 1.4.1 (CfL v8.0)
+#### 1.6.0 (CfL v8.0)
 1. New: Added some common translations
 2. New: Implemented new Visit Overview redesign
 3. New: Blocked deleting a visit when data is already entered
