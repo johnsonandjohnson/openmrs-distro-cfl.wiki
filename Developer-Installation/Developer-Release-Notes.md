@@ -15,6 +15,7 @@
     * [CfL Charts](#cfl-charts)
     * [CfL Config](#cfl-config)
     * [CfL Core](#cfl-core) 
+    * [CfL Default](#cfl-default) 
     * [CfL OWA](#cfl-owa)
     * [ETL Lite](#etl-lite)
     * [Files](#files)
@@ -45,6 +46,7 @@
 |	CfL Charts Module	|	cflcharts	|	1.3.0	|
 |	CfL Config Module	|	cfl	|	1.6.1	|
 |	CfL Core Module	|	cflcore	|	1.13.1	|
+|	CfL Default Module	|	cfldefault	|	1.3.2	|
 |	CfL OWA	|	cfl-owa	|	1.10.0	|
 |	ETL Lite	|	etllite	|	1.1.12	|
 |   Files module |	files	|	1.0.0	|
@@ -715,6 +717,14 @@ Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-core](https://git
 4. New: Added build-in REST API documentation page
 
 #### 1.8.2 (CfL v3.0)
+
+### CfL Default
+
+Link: [https://github.com/johnsonandjohnson/openmrs-module-cfl-default](https://github.com/johnsonandjohnson/openmrs-module-cfl-default)
+
+#### 1.3.2 (CfL v9.0)
+
+CfL Default module contains default configuration for Connect for Life app. This module is not required to run the application correctly, but it is very useful when starting the application first time to fill the app with the default configuration.
 
 ### CfL OWA
 
