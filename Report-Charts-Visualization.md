@@ -21,11 +21,11 @@ The Manage Data Visualization page maps the configuration of your reports from M
 
 2. The dashboard consists of three main tabs: (But it is possible to configure more) 
 
-    Monthly Visit Compliance - Displays the number of visits per month categorized by visit status.
+    **Monthly Visit Compliance** - Displays the number of visits per month categorized by visit status.
 
-    Patients Adherence Per Month (Values in %) - Displays Patients adherence of calls during last month.
+    **Patients Adherence Per Month (Values in %)** - Displays Patients adherence of calls during last month.
 
-    Patients Cumulative - Displays Patients Cumulative.
+    **Patients Cumulative** - Displays Patients Cumulative.
 
 ![Screenshot(94)](https://github.com/johnsonandjohnson/openmrs-distro-cfl/assets/85225519/7f84e8ee-7542-4bf4-b741-006cde53db42)
 
