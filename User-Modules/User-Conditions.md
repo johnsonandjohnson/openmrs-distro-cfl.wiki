@@ -7,7 +7,7 @@
 
 ## Introduction
 
-The "Conditions" module helps the user to assess the health of the patient. It can help the user to choose the right medication and treatment.
+The "Conditions" module in the OpenMRS Distro CFL system allows healthcare providers to manage patient conditions effectively. This feature is crucial for maintaining accurate and up-to-date patient health records. This guide is intended for healthcare professionals using the OpenMRS system.
 
 ## Guide
 
@@ -68,3 +68,14 @@ The basic set of conditions consists of those presented below:
 Non-coded conditions can be provided as well, if needed. It will be presented in quotation marks on the widget.
 
 [[/uploads/int4.9.png]]
+
+
+## Tips and Troubleshooting
+* For non-coded conditions, use detailed descriptions.
+* Ensure conditions are regularly updated.
+
+
+## Additional Resources
+[OpenMRS Wiki](https://openmrs.atlassian.net/wiki/spaces/docs/overview)
+
+[User Manual](https://github.com/johnsonandjohnson/openmrs-distro-cfl/wiki)
